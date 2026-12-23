@@ -1,475 +1,227 @@
-<!DOCTYPE html>
-<html lang="es" style="scroll-behavior: smooth;">
+<!doctype html>
+<html lang="es">
 <head>
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PXFZKWMN');</script>
-<!-- End Google Tag Manager -->
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3RSJ5SW9WS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-3RSJ5SW9WS');
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot-On | Automatización de WhatsApp con IA</title>
-    <meta name="description" content="Bot-On automatiza la atención comercial por WhatsApp con inteligencia artificial. Responde consultas, cotiza productos y servicios, registra pedidos en un CRM y recibe comprobantes de pago para revisión humana.">
-    
-<!-- Datos estructurados de la organización Bot-On -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://bot-on.online/#organization",
-  "name": "Bot-On",
-  "alternateName": "Bot-On",
-  "url": "https://bot-on.online/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png"
-  },
-  "description": "Emprendimiento colombiano de automatización comercial por WhatsApp con inteligencia artificial para atender consultas, cotizar, registrar pedidos en un CRM y recibir comprobantes de pago para revisión humana.",
-  "sameAs": [
-    "https://www.instagram.com/botonhub/"
-  ]
-}
-</script>
-
-    <!-- Google Fonts: Plus Jakarta Sans -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome para Íconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS Estático y Seguro -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
-    
-</script>
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        
-        /* Colores Corporativos Bot-On */
-        .text-brand-500 { color: #14b8a6; }
-        .text-brand-600 { color: #0d9488; }
-        .text-brand-700 { color: #0f766e; }
-        .bg-brand-50 { background-color: #f0fdfa; }
-        .bg-brand-100 { background-color: #ccfbf1; }
-        .bg-brand-200 { background-color: #99f6e4; }
-        .bg-brand-500 { background-color: #14b8a6; }
-        .bg-brand-600 { background-color: #0d9488; }
-        .bg-brand-700 { background-color: #0f766e; }
-        .border-brand-100 { border-color: #ccfbf1; }
-        .border-brand-200 { border-color: #99f6e4; }
-        .border-brand-500 { border-color: #14b8a6; }
-        .hover\:text-brand-600:hover { color: #0d9488; }
-        .hover\:bg-brand-600:hover { background-color: #0d9488; }
-        .hover\:bg-brand-700:hover { background-color: #0f766e; }
-        .hover\:border-brand-200:hover { border-color: #99f6e4; }
-        /* Estilos Especiales */
-        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(226, 232, 240, 0.8); }
-        .gradient-text { background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero-bg { background: radial-gradient(circle at top right, #f0fdfa 0%, #ffffff 100%); }
-        .shadow-soft { box-shadow: 0 20px 40px -15px rgba(13, 148, 136, 0.1); }
-        
-        /* Animaciones */
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
-        }
-        .animate-float { animation: float 6s ease-in-out infinite; }
-        @keyframes blob {
-            0% { transform: translate(0px, 0px) scale(1); }
-            33% { transform: translate(30px, -50px) scale(1.1); }
-            66% { transform: translate(-20px, 20px) scale(0.9); }
-            100% { transform: translate(0px, 0px) scale(1); }
-        }
-        .animate-blob { animation: blob 7s infinite; }
-        .animation-delay-2000 { animation-delay: 2s; }
-    </style>
-    <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1527264716117584');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1527264716117584&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PXFZKWMN');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3RSJ5SW9WS"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3RSJ5SW9WS');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0d">
+  <title>Bot-⏻n — Tu operación, en otro nivel</title>
+  <meta name="description" content="Automatiza la atención por WhatsApp, organiza pedidos y conecta tu operación con CRM, logística y ERP. Conoce el ecosistema Bot-⏻n.">
+  <link rel="canonical" href="https://bot-on.online/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bot-⏻n — Tu operación, en otro nivel">
+  <meta property="og:description" content="Inteligencia artificial para atender, vender y organizar tu operación comercial.">
+  <meta property="og:url" content="https://bot-on.online/">
+  <meta property="og:image" content="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png">
+  <link rel="icon" href="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Meta Pixel -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1527264716117584');fbq('track','PageView');</script>
+  <style>
+    :root{--bg:#080b0d;--panel:#101619;--panel2:#141d20;--line:rgba(196,224,219,.12);--text:#f2f7f5;--muted:#9aa9a5;--mint:#64f5cf;--mint2:#19c9a5;--blue:#86aaff;--max:1200px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;font-size:11px;color:var(--mint)}.muted{color:var(--muted)}.accent{color:var(--mint)}.section{padding:120px 0;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:22px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--mint)}.section-head{max-width:720px;margin-bottom:54px}.section-head h2{font-size:clamp(34px,5vw,60px);line-height:1.06;letter-spacing:-.055em;margin:0 0 20px;font-weight:700}.section-head p{font-size:17px;max-width:600px;color:var(--muted);margin:0}
+    .progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--mint2),var(--mint));z-index:1000;box-shadow:0 0 16px var(--mint)}
+    .nav{position:fixed;z-index:100;top:0;left:0;right:0;border-bottom:1px solid transparent;transition:.35s ease;padding:18px 0}.nav.scrolled{background:rgba(8,11,13,.82);backdrop-filter:blur(18px);border-color:var(--line);padding:12px 0}.nav-inner{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.06em}.brand img{width:34px;height:34px;border-radius:50%;border:1px solid rgba(100,245,207,.5)}.brand-mark{color:var(--mint)}.nav-links{display:flex;align-items:center;gap:34px;font-size:13px;color:#b9c5c1}.nav-links a:not(.btn):hover{color:var(--mint)}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:white;border-radius:12px;padding:9px 12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;border:1px solid transparent;border-radius:999px;padding:14px 21px;font-size:13px;font-weight:800;transition:transform .25s,border-color .25s,background .25s;cursor:pointer}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--mint);color:#062019;box-shadow:0 0 34px rgba(100,245,207,.16)}.btn-primary:hover{background:#a0ffe5;box-shadow:0 0 42px rgba(100,245,207,.28)}.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}.btn-ghost:hover{border-color:rgba(100,245,207,.55)}.arrow{font-size:17px;line-height:1}
+    .hero{min-height:790px;padding:170px 0 95px;display:flex;align-items:center;position:relative;isolation:isolate}.hero:after{content:"";position:absolute;width:760px;height:760px;right:-230px;top:10px;border-radius:50%;background:radial-gradient(circle,rgba(22,201,165,.15),rgba(22,201,165,.035) 42%,transparent 70%);z-index:-1;filter:blur(12px);animation:breath 8s ease-in-out infinite alternate}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:60px;align-items:center}.hero h1{font-size:clamp(52px,7vw,88px);line-height:.99;letter-spacing:-.075em;margin:0 0 26px;font-weight:800;max-width:720px}.hero h1 span{color:var(--mint);display:block}.hero-copy{font-size:18px;color:#a9b7b2;max-width:570px;margin:0 0 34px}.hero-actions{display:flex;flex-wrap:wrap;gap:13px}.hero-note{display:flex;align-items:center;gap:12px;margin-top:36px;color:#879792;font-size:12px}.pulse{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 6px rgba(100,245,207,.1);animation:pulse 2s infinite}
+    .visual-stage{position:relative;min-height:520px;display:grid;place-items:center}.orbit{position:absolute;width:470px;height:470px;border:1px solid rgba(100,245,207,.13);border-radius:50%;animation:spin 36s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 20px var(--mint)}.orbit:before{top:52px;left:76px}.orbit:after{bottom:70px;right:36px;width:5px;height:5px}.orbit-two{width:370px;height:370px;border-style:dashed;opacity:.45;animation-direction:reverse;animation-duration:48s}.phone{width:min(310px,78%);height:470px;border:1px solid rgba(210,255,244,.22);border-radius:34px;background:linear-gradient(145deg,#172326,#0b1012 70%);padding:13px;position:relative;z-index:2;box-shadow:0 38px 100px rgba(0,0,0,.55),0 0 70px rgba(25,201,165,.12);transform:rotate(-5deg);animation:float 7s ease-in-out infinite}.phone-screen{height:100%;border-radius:24px;overflow:hidden;background:#0c1517;position:relative}.phone-top{height:52px;background:#10201e;display:flex;align-items:center;padding:0 14px;gap:9px;border-bottom:1px solid rgba(255,255,255,.06)}.phone-top img{width:27px;height:27px;border-radius:50%}.phone-top strong{font-size:10px;display:block}.phone-top small{font-size:9px;color:var(--mint)}.chat{padding:16px 12px;display:flex;flex-direction:column;gap:12px}.bubble{font-size:10px;line-height:1.5;padding:11px 12px;border-radius:13px;max-width:88%;background:#1b292a;color:#dce9e5}.bubble.out{align-self:flex-end;background:#154c41;color:#eafff8;border-bottom-right-radius:4px}.bubble.in{border-bottom-left-radius:4px}.bubble-label{font-family:"DM Mono";font-size:8px;color:var(--mint);margin-bottom:5px;display:block}.typing{display:flex;gap:4px;padding:10px 12px;background:#1b292a;border-radius:14px;width:max-content}.typing i{width:4px;height:4px;border-radius:50%;background:#9db5ae;animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}.float-card{position:absolute;z-index:3;background:rgba(17,28,29,.88);border:1px solid rgba(100,245,207,.2);backdrop-filter:blur(15px);border-radius:14px;padding:14px 16px;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:float 6s ease-in-out infinite}.float-card.one{left:-6px;top:80px}.float-card.two{right:-15px;bottom:74px;animation-delay:-2.5s}.float-card strong{display:block;font-size:13px}.float-card small{font-size:10px;color:var(--muted)}.mini-icon{color:var(--mint);font-size:17px;margin-bottom:5px}
+    .ticker{border-block:1px solid var(--line);background:rgba(255,255,255,.018);overflow:hidden}.ticker-track{display:flex;gap:48px;align-items:center;width:max-content;padding:21px 0;animation:marquee 32s linear infinite}.ticker span{font-family:"DM Mono";font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#82928d;white-space:nowrap}.ticker b{color:var(--mint);font-weight:400;margin-right:12px}
+    .manifesto{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px;align-items:start}.manifesto .section-head{margin:0}.manifesto-copy{font-size:clamp(24px,3.4vw,42px);line-height:1.24;letter-spacing:-.045em;color:#e5eeea}.manifesto-copy em{font-style:normal;color:#71817b}
+    .feature-list{border-top:1px solid var(--line)}.feature{display:grid;grid-template-columns:70px 1fr 1fr;gap:24px;padding:32px 0;border-bottom:1px solid var(--line);align-items:start;transition:padding .3s}.feature:hover{padding-left:12px}.feature-num{font-family:"DM Mono";font-size:12px;color:var(--mint);padding-top:7px}.feature h3{font-size:22px;letter-spacing:-.04em;margin:0}.feature p{font-size:14px;color:var(--muted);margin:3px 0 0;max-width:430px}
+    .showcase{background:linear-gradient(180deg,transparent,rgba(20,35,34,.35),transparent)}.showcase-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.show-card{grid-column:span 4;min-height:350px;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));position:relative;overflow:hidden;transition:transform .35s,border-color .35s}.show-card:hover{transform:translateY(-8px);border-color:rgba(100,245,207,.38)}.show-card.wide{grid-column:span 7}.show-card.tall{grid-column:span 5}.card-index{font-family:"DM Mono";font-size:10px;color:var(--mint)}.show-card h3{font-size:25px;letter-spacing:-.05em;margin:14px 0 9px}.show-card p{font-size:13px;color:var(--muted);max-width:360px;margin:0}.card-visual{position:absolute;left:20px;right:20px;bottom:18px;height:145px;border-radius:13px;overflow:hidden;background:#08100f;border:1px solid rgba(255,255,255,.08)}.card-visual video{width:100%;height:100%;object-fit:cover;opacity:.86}.card-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,11,13,.22),transparent 70%);pointer-events:none}.visual-dashboard{position:absolute;inset:0;padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.metric{border:1px solid rgba(100,245,207,.14);border-radius:8px;background:rgba(18,36,34,.7);padding:10px}.metric small{display:block;color:#91a49d;font-size:8px}.metric strong{font-size:18px;color:var(--mint)}.bars{grid-column:1/-1;display:flex;align-items:end;gap:7px;padding:0 8px 4px}.bars i{display:block;flex:1;background:linear-gradient(0deg,#148e78,var(--mint));border-radius:4px 4px 0 0;opacity:.8}.flow{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px}.flow-node{border:1px solid rgba(100,245,207,.3);background:#10201e;padding:12px;border-radius:10px;font-size:9px;text-align:center;color:#d9fff3}.flow-arrow{color:var(--mint)}
+    .industries{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.industry{padding:25px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.018);min-height:180px;transition:.3s}.industry:hover{background:rgba(100,245,207,.05);border-color:rgba(100,245,207,.3);transform:translateY(-5px)}.industry .icon{font-size:21px;color:var(--mint)}.industry h3{font-size:16px;margin:18px 0 7px}.industry p{font-size:12px;color:var(--muted);margin:0}
+    .workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}.workflow:before{content:"";position:absolute;top:27px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--mint),transparent);opacity:.45}.step{position:relative;padding:0 22px 0 0}.step-dot{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(100,245,207,.4);background:#0d1717;color:var(--mint);font-family:"DM Mono";font-size:12px;position:relative;z-index:1;box-shadow:0 0 25px rgba(100,245,207,.08)}.step h3{font-size:17px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);max-width:230px;margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:42px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(circle at 10% 0%,rgba(100,245,207,.08),transparent 45%),#0d1315}.about h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.06em;margin:0 0 20px}.about p{font-size:14px;color:var(--muted)}.about-note{padding:22px;border-left:2px solid var(--mint);background:rgba(100,245,207,.045);font-size:12px;color:#c2d1cb;margin-top:22px}.about-visual{min-height:280px;position:relative;display:grid;place-items:center}.core{width:180px;height:180px;border-radius:50%;border:1px solid rgba(100,245,207,.35);display:grid;place-items:center;position:relative;box-shadow:0 0 80px rgba(100,245,207,.12),inset 0 0 40px rgba(100,245,207,.08)}.core:before,.core:after{content:"";position:absolute;inset:-25px;border:1px solid rgba(100,245,207,.16);border-radius:50%;animation:spin 22s linear infinite}.core:after{inset:-55px;border-style:dashed;animation-direction:reverse;animation-duration:38s}.core img{width:78px;height:78px;border-radius:50%}.core-label{position:absolute;bottom:16px;font-family:"DM Mono";font-size:9px;letter-spacing:.15em;color:var(--mint)}
+    .cta{padding:110px 0;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,rgba(25,201,165,.19),transparent 58%)}.cta .wrap{position:relative}.cta h2{font-size:clamp(40px,7vw,76px);letter-spacing:-.07em;line-height:1.02;max-width:850px;margin:0 auto 22px}.cta p{color:var(--muted);max-width:560px;margin:0 auto 30px}.cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .footer{border-top:1px solid var(--line);padding:48px 0 26px;background:#07090a}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px}.footer p,.footer a{font-size:12px;color:#82918c}.footer a:hover{color:var(--mint)}.footer h4{font-size:12px;color:#e8f0ed;margin:0 0 14px}.footer-links{display:grid;gap:10px}.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:38px;padding-top:20px;font-size:10px;color:#697873}.footer-bottom a{font-size:10px}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.12s}.delay-2{transition-delay:.24s}.delay-3{transition-delay:.36s}
+    @keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(100,245,207,0)}}@keyframes breath{to{transform:scale(1.15);opacity:.7}}@keyframes marquee{to{transform:translateX(-50%)}}@keyframes dot{0%,80%,100%{transform:translateY(0);opacity:.5}40%{transform:translateY(-4px);opacity:1}}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:25px}.hero{padding-top:145px}.hero-copy{max-width:650px}.visual-stage{min-height:490px}.manifesto{grid-template-columns:1fr;gap:30px}.show-card,.show-card.wide,.show-card.tall{grid-column:span 6}.industries{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:20px}.about-visual{min-height:240px}.workflow{grid-template-columns:repeat(2,1fr);gap:35px}.workflow:before{display:none}}
+    @media(max-width:640px){.wrap{width:min(var(--max),calc(100% - 36px))}.section{padding:82px 0}.nav-links{display:none;position:absolute;top:65px;left:18px;right:18px;padding:20px;background:rgba(10,16,17,.97);border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.nav-links .btn{width:100%}.menu-toggle{display:block}.hero{min-height:0;padding:130px 0 70px}.hero h1{font-size:clamp(47px,14vw,68px)}.hero-copy{font-size:15px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.visual-stage{min-height:420px;transform:scale(.9);margin:-10px -20px}.orbit{width:340px;height:340px}.orbit-two{width:270px;height:270px}.phone{height:405px;width:265px}.float-card.one{left:0;top:45px}.float-card.two{right:0;bottom:38px}.section-head{margin-bottom:36px}.section-head p{font-size:15px}.feature{grid-template-columns:34px 1fr;gap:12px;padding:25px 0}.feature p{grid-column:2}.feature h3{font-size:19px}.showcase-grid{display:block}.show-card,.show-card.wide,.show-card.tall{min-height:335px;margin-bottom:14px}.industries{grid-template-columns:1fr 1fr;gap:9px}.industry{padding:18px 14px;min-height:170px}.workflow{grid-template-columns:1fr 1fr;gap:28px 18px}.step{padding:0}.step p{font-size:12px}.about{padding:25px 20px}.about-visual{min-height:210px}.core{width:145px;height:145px}.cta{padding:80px 0}.footer-grid{grid-template-columns:1fr 1fr;gap:30px}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column}.ticker-track{gap:30px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
+  </script>
 </head>
-<body class="text-gray-800 antialiased bg-white">
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXFZKWMN"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-    <!-- NAVEGACIÓN -->
-    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 py-4" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-12">
-                <div class="flex items-center gap-3" style="gap: 12px;">
-                    <img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt="Bot-On Logo" class="h-10 w-10 rounded-full border-2 border-brand-500 shadow-sm">
-                    <span class="font-extrabold text-2xl tracking-tight text-gray-900">Bot-On.</span>
-                </div>
-                
-                <!-- Menú Desktop -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#" class="text-gray-600 hover:text-brand-600 font-medium transition-colors"></a>
-                    <a href="#soluciones" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Para Quién</a>
-                    <a href="#logistica" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Logística</a>
-                    <a href="#contacto" class="bg-gray-900 hover:bg-brand-600 text-white px-6 py-2 rounded-full font-semibold transition-all shadow-md transform hover:-translate-y-1">Agendar Demo</a>
-                </div>
-                
-                <!-- Botón Menú Móvil -->
-                <div class="md:hidden flex items-center">
-                    <button class="text-gray-600 hover:text-brand-600 focus:outline-none text-2xl">
-                        <i class="fa-solid fa-bars"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <!-- HERO SECTION -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-bg">
-        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-100 opacity-50 mix-blend-multiply filter blur-3xl animate-blob"></div>
-        <div class="absolute top-40 right-40 w-72 h-72 rounded-full bg-blue-50 opacity-50 mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
-                
-                <div class="lg:col-span-6 text-center lg:text-left mb-16 lg:mb-0">
-                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-brand-50 border border-brand-100 text-brand-700 font-semibold text-sm mb-6" style="gap: 8px;">
-                        <span class="flex h-2 w-2 relative">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-600"></span>
-                        </span>
-                        API Oficial de Meta & Google Gemini
-                    </div>
-                   <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
-    Automatización de WhatsApp con IA <br>
-    <span class="gradient-text">atiende, cotiza y gestiona pedidos | Bot-On</span>
-</h1>
-                    <h2 class="text-lg text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-    Atiende consultas, cotiza productos y servicios, registra pedidos en un CRM y recibe comprobantes de pago para revisión humana.
-</h2>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start" style="gap: 16px;">
-                        <a href="#contacto" class="bg-brand-600 hover:bg-brand-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg text-center flex items-center justify-center" style="gap: 8px;">
-                            <i class="fa-brands fa-whatsapp text-xl"></i> Cotizar para mi negocio
-                        </a>
-                        <a href="#" class="bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 px-8 py-4 rounded-full font-bold text-lg transition-all text-center flex items-center justify-center" style="gap: 8px;">
-                            <i class="fa-solid fa-play text-brand-600"></i> Ver cómo funciona
-                        </a>
-                    </div>
-                </div>
-                <!-- Mockup del Celular -->
-                <div class="lg:col-span-6 relative mx-auto w-full" style="max-width: 320px;">
-                    <div class="relative bg-gray-900 shadow-2xl overflow-hidden animate-float" style="border-radius: 2.5rem; border: 8px solid #111827; aspect-ratio: 9/19;">
-                        <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 w-40 mx-auto z-20" style="border-bottom-left-radius: 1.5rem; border-bottom-right-radius: 1.5rem;"></div>
-                        
-                        <!-- Contenedor del Video -->
-                        <div class="h-full w-full relative z-10 bg-black">
-                            <video autoplay loop muted playsinline class="w-full h-full object-cover" style="border-radius: 1.8rem;">
-                                <!-- REEMPLAZA EL NOMBRE DEL ARCHIVO AQUÍ SI ES NECESARIO -->
-                                <source src="Bot-on.mp4
-" type="video/mp4">
-                            </video>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-   <!-- BENEFICIOS CON 5 VIDEOS IA -->
-    <section id="beneficios" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-3">Nuestra Propuesta de Valor</h2>
-                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">No somos un simple "bot de botones"</h3>
-                <p class="text-lg text-gray-600">La IA entiende el lenguaje natural y ayuda a gestionar ventas y pedidos. Tu equipo conserva el control de las decisiones que requieren revisión humana.</p>
-            </div>
-            
-            <!-- Fila superior: 3 Tarjetas -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
-                <!-- Tarjeta 1 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton4.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Del Caos al Orden</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">Olvídate de obligar al cliente a escribir "1 para ventas". Nuestra IA entiende audios, negocia y recomienda productos como el mejor de tus asesores.</p>
-                </div>
-                <!-- Tarjeta 2 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="DemobotonA.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Logística Integrada</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">El pedido que la IA toma por WhatsApp aparece mágicamente en tu Panel de Despachos. Se acabaron los errores de digitación y los papeles sueltos.</p>
-                </div>
-                <!-- Tarjeta 3 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton2.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Facturación 24/7</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">No pierdas ventas de madrugada. Conectamos tu negocio a la API Oficial de Meta de forma 100% segura para despachar recibos mientras duermes.</p>
-                </div>
-            </div>
-            <!-- Fila inferior: 2 Tarjetas centradas -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto">
-                <!-- Tarjeta 4 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton5.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Control Total del Ecosistema</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">No solo adquieres un bot, obtienes un dashboard web avanzado para monitorear tendencias, métricas de retención y volumen de ventas en tiempo real.</p>
-                </div>
-                <!-- Tarjeta 5 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton1.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">El Cerebro de la Operación</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">Procesamiento cognitivo avanzado. Transformamos intenciones ambiguas en lenguaje natural directamente en formatos de datos estructurados para tu negocio.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- SOLUCIONES -->
-    <section id="soluciones" class="py-24 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-gray-700 pb-8">
-                <div class="max-w-2xl">
-                    <h2 class="font-bold tracking-wide uppercase text-sm mb-3" style="color: #5eead4;">¿Para quién es Bot-On?</h2>
-                    <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Democratizamos la Inteligencia Artificial para el Retail y las PYMES.</h3>
-                </div>
-                <p class="text-gray-400 max-w-sm mt-4 md:mt-0">Soluciones corporativas a precios accesibles para escalar tu comercio conversacional.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-bag-shopping text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Tiendas de Redes</h4>
-                    <p class="text-sm text-gray-400">Para marcas en Instagram/TikTok que pierden ventas por demoras en contestar en horas pico.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-burger text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Restaurantes</h4>
-                    <p class="text-sm text-gray-400">Dark Kitchens y locales que necesitan tomar pedidos precisos con direcciones exactas sin colapsar.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-shirt text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Moda y Calzado</h4>
-                    <p class="text-sm text-gray-400">Marcas que requieren venta consultiva (explicar medidas, colores, hormas) de forma automática.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-calendar-check text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Servicios y Citas</h4>
-                    <p class="text-sm text-gray-400">Clínicas, peluquerías o talleres que necesitan agendar o brindar soporte de primer nivel 24/7.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- LOGÍSTICA SIMULADA -->
-    <section id="logistica" class="py-24 bg-gray-50 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <div class="text-center max-w-3xl mx-auto mb-16 relative z-10">
-                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">El ecosistema que lo conecta todo</h3>
-                <p class="text-lg text-gray-600">A la izquierda la venta, a la derecha el despacho. Centraliza tu logística en nuestro Panel Web exclusivo.</p>
-            </div>
-            <div class="relative mx-auto max-w-5xl rounded-2xl shadow-2xl border border-gray-200 bg-white overflow-hidden z-10">
-                <div class="bg-gray-100 px-4 py-3 flex items-center border-b border-gray-200" style="gap: 8px;">
-                    <div class="w-3 h-3 rounded-full bg-red-400"></div>
-                    <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
-                    <div class="w-3 h-3 rounded-full bg-green-400"></div>
-                    <div class="ml-4 bg-white px-3 py-1 rounded text-xs text-gray-400 font-mono w-64 border border-gray-200 flex justify-between items-center">
-                        <span>bot-on.co/panel-despachos</span>
-                        <i class="fa-solid fa-lock text-brand-500"></i>
-                    </div>
-                </div>
-                <div class="p-6" style="background-color: #f8fafc;">
-                    <div class="flex justify-between items-center mb-6">
-                        <div class="flex items-center" style="gap: 12px;"><i class="fa-solid fa-box text-brand-600 text-2xl"></i> <span class="font-bold text-gray-800">Centro de Despachos Bot-On</span></div>
-                        <div class="bg-white border border-gray-200 px-4 py-2 rounded-full text-sm font-semibold shadow-sm"><i class="fa-solid fa-arrows-rotate text-brand-600 mr-2"></i> Sincronizando en vivo</div>
-                    </div>
-                    <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden overflow-x-auto">
-                        <table class="w-full text-left text-sm min-w-full">
-                            <thead class="bg-gray-50 border-b border-gray-200 text-gray-500 uppercase text-xs">
-                                <tr>
-                                    <th class="p-4">Pedido</th>
-                                    <th class="p-4">Cliente</th>
-                                    <th class="p-4">Artículo</th>
-                                    <th class="p-4 text-center">Estado</th>
-                                    <th class="p-4 text-center">Acción Logística</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50">
-                                    <td class="p-4 font-bold text-brand-600">#45892</td>
-                                    <td class="p-4 font-medium">Andrea Velez<br><span class="text-xs text-gray-400 font-normal"><i class="fa-solid fa-location-dot"></i> Bogotá, Colina Campestre</span></td>
-                                    <td class="p-4">Plan Platino <span class="bg-gray-200 px-2 py-1 rounded text-xs ml-2 font-bold">SaaS</span></td>
-                                    <td class="p-4 text-center"><span class="bg-gray-100 text-gray-600 border border-gray-200 px-3 py-1 rounded-full text-xs font-bold">Ingresado IA</span></td>
-                                    <td class="p-4 text-center flex justify-center" style="gap: 8px;">
-                                        <button class="bg-gray-900 text-white px-3 py-2 rounded-lg text-xs font-bold"><i class="fa-solid fa-truck"></i> Guía Nac.</button>
-                                        <button class="bg-green-100 text-green-700 px-3 py-2 rounded-lg text-xs font-bold border border-green-200"><i class="fa-brands fa-whatsapp"></i> Moto</button>
-                                    </td>
-                                </tr>
-                                <tr class="hover:bg-gray-50">
-                                    <td class="p-4 font-bold text-brand-600">#45893</td>
-                                    <td class="p-4 font-medium">Carlos Ruiz<br><span class="text-xs text-gray-400 font-normal"><i class="fa-solid fa-location-dot"></i> Envigado, El Dorado</span></td>
-                                    <td class="p-4">Plan Zafiro Pro <span class="bg-gray-200 px-2 py-1 rounded text-xs ml-2 font-bold">SaaS</span></td>
-                                    <td class="p-4 text-center"><span class="bg-green-100 text-green-700 border border-green-200 px-3 py-1 rounded-full text-xs font-bold">Despachado</span></td>
-                                    <td class="p-4 text-center">
-                                        <button class="bg-brand-500 text-white px-3 py-2 rounded-lg text-xs font-bold w-full"><i class="fa-brands fa-whatsapp"></i> Notificar Envío</button>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-            <div class="absolute top-1/2 left-0 w-64 h-64 bg-brand-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
-        </div>
-    </section>
-    <!-- SOBRE BOT-ON: identidad y alcance del servicio -->
-    <section id="sobre-bot-on" class="py-20 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-brand-50 border border-brand-100 rounded-2xl p-8 md:p-10">
-                <h2 class="text-3xl font-extrabold text-gray-900 mb-5">Sobre Bot-On</h2>
-                <p class="text-gray-700 leading-relaxed mb-4"><strong>Bot-On es un emprendimiento colombiano de automatización comercial por WhatsApp</strong>, desarrollado para ayudar a los negocios a atender consultas, cotizar productos y servicios, gestionar pedidos y organizar su información comercial.</p>
-                <p class="text-gray-700 leading-relaxed mb-4">Utiliza inteligencia artificial Gemini para responder consultas, consultar información comercial, registrar pedidos en un CRM y recibir comprobantes de pago que quedan adjuntos al pedido para su revisión.</p>
-                <p class="text-gray-700 leading-relaxed mb-4">Bot-On es un servicio operado por una persona natural bajo el nombre comercial Bot-On.</p>
-                <p class="text-gray-700 leading-relaxed"><strong>Importante:</strong> la revisión del comprobante y la confirmación del pago las realiza una persona. Bot-On no verifica ni confirma automáticamente que un pago se haya efectuado.</p>
-            </div>
-        </div>
-    </section>
-    <!-- CONTACTO Y CTA -->
-    <section id="contacto" class="py-20 bg-brand-600 relative overflow-hidden">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">¿Listo para automatizar tus ventas?</h2>
-            <p class="text-brand-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Únete a los comercios que ya están escalando sin fricción. No pagas infraestructura, solo un modelo SaaS adaptado a tu negocio.</p>
-            
-            <a href="https://wa.me/573052926015?text=Hola!%20Quiero%20una%20demo%20de%20Bot-On%20para%20mi%20negocio." target="_blank" class="inline-flex items-center justify-center bg-white text-gray-900 hover:bg-gray-50 px-8 py-4 rounded-full font-extrabold text-lg transition-all shadow-xl transform hover:scale-105" style="gap: 12px;">
-                <i class="fa-brands fa-whatsapp text-2xl text-green-500"></i> Hablemos por WhatsApp
-            </a>
-            <p class="text-brand-200 text-sm mt-6"><i class="fa-solid fa-check-circle mr-1"></i> Instalación en 72h. <i class="fa-solid fa-check-circle ml-3 mr-1"></i> Integración con tu catálogo.</p>
-        </div>
-    </section>
-    <!-- FOOTER CON ENLACES LEGALES -->
-    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div class="col-span-1 md:col-span-2">
-                <div class="flex items-center mb-4" style="gap: 8px;">
-                    <img src="https://static.wixstatic.com/media/d0ce54_cd1be3a420aa428bb4dadca634e7a259~mv2.png" alt="Bot-On Logo" class="h-8 w-8 rounded-full border border-gray-700 grayscale">
-                    <span class="font-bold text-xl text-white">Bot-On.</span>
-                </div>
-                <p class="text-sm leading-relaxed max-w-sm">Inteligencia Artificial para el comercio conversacional en Latinoamérica. Somos el puente entre la tecnología de punta y el crecimiento de tu negocio.</p>
-            </div>
-            
-            <div>
-                <h4 class="text-white font-semibold mb-4">Enlaces Rápidos</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="#beneficios" class="hover:text-brand-500 transition-colors">Beneficios</a></li>
-                    <li><a href="#soluciones" class="hover:text-brand-500 transition-colors">Casos de Uso</a></li>
-                    <li><a href="#logistica" class="hover:text-brand-500 transition-colors">Panel Logístico</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4">Legal</h4>
-                <ul class="space-y-2 text-sm">
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_521dacf869e94e73a87ae8e5cb53f1fe.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-shield-halved"></i> Política de Tratamiento de Datos
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_9c7dbfc52f0b459d9622d45696a116aa.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-file-signature"></i> Términos de Contratación
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_e930682687ec4d03ab0f2531f304912c.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-handshake"></i> Acuerdo Nivel de Servicio (SLA)
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-xs">
-            <p>&copy; 2026 Bot-On Technologies. Todos los derechos reservados.</p>
-            <div class="flex mt-4 md:mt-0" style="gap: 16px;">
-                <!-- SE ACTUALIZÓ EL ENLACE A INSTAGRAM -->
-                <a href="https://www.instagram.com/botonhub/" target="_blank" class="text-gray-400 hover:text-white transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg"><i class="fa-brands fa-linkedin"></i></a>
-            </div>
-        </div>
-    </footer>
-    <!-- NAVBAR SCRIPT -->
-    <script>
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 20) {
-                nav.classList.add('shadow-md');
-                nav.classList.remove('py-4');
-                nav.classList.add('py-2');
-            } else {
-                nav.classList.remove('shadow-md');
-                nav.classList.remove('py-2');
-                nav.classList.add('py-4');
-            }
-        });
-    </script>
-    
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXFZKWMN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1527264716117584&ev=PageView&noscript=1" alt=""></noscript>
+  <div class="progress" id="progress"></div>
+  <header class="nav" id="navbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#inicio" aria-label="Bot-⏻n, inicio"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><span>Bot-<span class="brand-mark">⏻</span>n</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#ecosistema">Ecosistema</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Nosotros</a>
+        <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Agendar demo <span class="arrow">↗</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
-<section style="max-width:1000px;margin:50px auto 40px;padding:35px 20px;text-align:center;font-family:Arial,sans-serif;color:#1f2937;box-sizing:border-box;">
-  <h2 style="font-size:clamp(25px,4vw,34px);margin:0 0 14px;font-weight:800;">
-    Conoce cómo funciona Bot-On
-  </h2>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow mono"><span class="pulse"></span> Inteligencia que mueve tu negocio</div>
+          <h1>Tu operación.<br><span>En otro nivel.</span></h1>
+          <p class="hero-copy">Conectamos conversaciones, ventas y procesos en un solo ecosistema inteligente. Atiende por WhatsApp, organiza pedidos y recupera tiempo para hacer crecer tu empresa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20cotizar%20Bot-On%20para%20mi%20negocio." target="_blank" rel="noopener">Lleva tu negocio más lejos <span class="arrow">↗</span></a>
+            <a class="btn btn-ghost" href="#ecosistema">Explorar el ecosistema <span class="arrow">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="pulse"></span><span>Atención asistida por IA · Personas al control de las decisiones clave</span></div>
+        </div>
+        <div class="visual-stage" aria-label="Demostración visual de una conversación con el asistente Bot-On">
+          <div class="orbit"></div><div class="orbit orbit-two"></div>
+          <div class="float-card one"><div class="mini-icon">✳</div><strong>Atención continua</strong><small>Tu negocio siempre conectado</small></div>
+          <div class="float-card two"><div class="mini-icon">↗</div><strong>Pedido organizado</strong><small>De la conversación al CRM</small></div>
+          <div class="phone"><div class="phone-screen">
+            <div class="phone-top"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><div><strong>Bot-⏻n Assistant</strong><small>● disponible para atender</small></div></div>
+            <div class="chat">
+              <div class="bubble in"><span class="bubble-label">BOT-⏻N · ASISTENTE IA</span>¡Hola! 👋 Bienvenido. ¿Qué producto o servicio estás buscando hoy?</div>
+              <div class="bubble out">Hola, quiero conocer las opciones y hacer un pedido.</div>
+              <div class="bubble in"><span class="bubble-label">BOT-⏻N · ASISTENTE IA</span>¡Claro! Te ayudo a encontrar la opción ideal. Cuéntame un poco más sobre lo que necesitas.</div>
+              <div class="bubble out">Perfecto. ¿Puedo enviar mis datos por aquí?</div>
+              <div class="bubble in">¡Por supuesto! Te guiaré paso a paso para registrar tu solicitud.</div>
+              <div class="typing"><i></i><i></i><i></i></div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </section>
 
-  <p style="font-size:17px;line-height:1.7;max-width:720px;margin:0 auto 28px;color:#4b5563;">
-    Descubre cómo automatizar la atención al cliente por WhatsApp y gestionar tus pedidos con inteligencia artificial.
-  </p>
+    <div class="ticker" aria-label="Soluciones Bot-On">
+      <div class="ticker-track"><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span></div>
+    </div>
 
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;">
-    <a href="https://bot-on.online/automatizacion-whatsapp-colombia.html"
-       style="display:inline-block;box-sizing:border-box;background:#166534;color:#ffffff;text-decoration:none;padding:16px 24px;border-radius:10px;font-size:16px;font-weight:700;line-height:1.4;max-width:100%;">
-      Automatización de WhatsApp
-    </a>
+    <section class="section" id="ecosistema">
+      <div class="wrap manifesto">
+        <div class="section-head reveal"><div class="eyebrow mono">No es solo automatización</div><h2>Menos tareas.<br><span class="accent">Más visión.</span></h2></div>
+        <div class="manifesto-copy reveal delay-1">La tecnología debe trabajar detrás de tu negocio, <em>conectando cada conversación con una operación más clara, organizada y preparada para crecer.</em></div>
+      </div>
+      <div class="wrap" style="margin-top:75px">
+        <div class="feature-list">
+          <article class="feature reveal"><div class="feature-num">01 / IA</div><h3>Conversaciones que avanzan</h3><p>Atiende consultas en lenguaje natural por WhatsApp y acompaña a tus clientes durante el proceso comercial.</p></article>
+          <article class="feature reveal"><div class="feature-num">02 / CRM</div><h3>Información en su lugar</h3><p>Centraliza los datos de clientes y solicitudes para que tu equipo tenga contexto y pueda dar seguimiento.</p></article>
+          <article class="feature reveal"><div class="feature-num">03 / OPS</div><h3>Pedidos conectados</h3><p>Organiza pedidos y despachos desde un panel web, reduciendo la digitación repetida y los datos dispersos.</p></article>
+          <article class="feature reveal"><div class="feature-num">04 / ERP</div><h3>Una visión de empresa</h3><p>Integra herramientas de gestión empresarial para acompañar procesos administrativos y comerciales.</p></article>
+        </div>
+      </div>
+    </section>
 
-    <a href="https://bot-on.online/como-funciona-bot-de-pagos.html"
-       style="display:inline-block;box-sizing:border-box;background:#1d4ed8;color:#ffffff;text-decoration:none;padding:16px 24px;border-radius:10px;font-size:16px;font-weight:700;line-height:1.4;max-width:100%;">
-      Cómo funciona el bot de pagos
-    </a>
-  </div>
-</section>
+    <section class="section showcase" id="soluciones">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">El ecosistema Bot-⏻n</div><h2>Todo conectado.<br><span class="accent">Todo en movimiento.</span></h2><p>Una experiencia comercial que une el primer mensaje con la gestión diaria de tu empresa.</p></div>
+        <div class="showcase-grid">
+          <article class="show-card wide reveal">
+            <span class="card-index">01 — CONVERSACIONES</span><h3>WhatsApp con inteligencia artificial</h3><p>Respuestas, orientación y captura de solicitudes con lenguaje natural, sin depender de menús rígidos.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="Bot-on.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card tall reveal delay-1">
+            <span class="card-index">02 — OPERACIÓN</span><h3>Pedidos y despachos</h3><p>Visualiza la información de los pedidos y facilita el trabajo del equipo logístico.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="DemobotonA.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card tall reveal">
+            <span class="card-index">03 — CONTROL</span><h3>CRM y seguimiento</h3><p>Conserva el contexto de cada cliente y organiza las oportunidades comerciales.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton2.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card wide reveal delay-1">
+            <span class="card-index">04 — VISIBILIDAD</span><h3>Información para decidir</h3><p>Una vista más clara de la actividad y los procesos de tu negocio.</p>
+            <div class="card-visual"><div class="visual-dashboard"><div class="metric"><small>Solicitudes</small><strong>CRM</strong></div><div class="metric"><small>Pedidos</small><strong>OPS</strong></div><div class="metric"><small>Gestión</small><strong>ERP</strong></div><div class="bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:44%"></i><i style="height:82%"></i><i style="height:66%"></i><i style="height:94%"></i><i style="height:74%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:67%"></i></div></div></div>
+          </article>
+          <article class="show-card reveal">
+            <span class="card-index">05 — DOCUMENTOS</span><h3>Comprobantes organizados</h3><p>Recibe imágenes de comprobantes y adjúntalas a los pedidos para su revisión por una persona responsable.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton5.mp4" type="video/mp4"></video></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Diseñado para tu realidad</div><h2>La tecnología se adapta<br><span class="accent">a tu negocio.</span></h2><p>Desde comercios que venden por redes sociales hasta equipos que necesitan ordenar sus procesos.</p></div>
+        <div class="industries">
+          <article class="industry reveal"><div class="icon">◈</div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
+          <article class="industry reveal delay-1"><div class="icon">⌁</div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
+          <article class="industry reveal delay-2"><div class="icon">✳</div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
+          <article class="industry reveal delay-3"><div class="icon">◷</div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Una ruta más simple</div><h2>De la conversación<br><span class="accent">a la acción.</span></h2><p>Así se conectan los principales momentos de la experiencia comercial.</p></div>
+        <div class="workflow">
+          <article class="step reveal"><div class="step-dot">01</div><h3>El cliente escribe</h3><p>Inicia una conversación por el canal de WhatsApp de tu empresa.</p></article>
+          <article class="step reveal delay-1"><div class="step-dot">02</div><h3>La IA orienta</h3><p>El asistente atiende la solicitud y consulta la información comercial disponible.</p></article>
+          <article class="step reveal delay-2"><div class="step-dot">03</div><h3>Se organiza el pedido</h3><p>Los datos correspondientes se registran para facilitar la gestión y el seguimiento.</p></article>
+          <article class="step reveal delay-3"><div class="step-dot">04</div><h3>Tu equipo continúa</h3><p>Las personas revisan comprobantes y confirman las decisiones que requieren validación.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="wrap">
+        <div class="about reveal">
+          <div><div class="eyebrow mono">Tecnología con propósito</div><h2>Construimos herramientas para que tu empresa avance.</h2><p>Bot-⏻n es una solución colombiana de automatización comercial por WhatsApp. Integra inteligencia artificial, CRM, gestión de pedidos y herramientas web para ayudar a las empresas a organizar su operación.</p><p>Trabajamos para acercar tecnología útil a negocios que quieren atender mejor y gestionar sus procesos con más claridad.</p><div class="about-note"><strong>Transparencia:</strong> Bot-⏻n recibe imágenes de comprobantes y las asocia a los pedidos. La revisión del documento y la confirmación del pago las realiza una persona responsable.</div></div>
+          <div class="about-visual"><div class="core"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt="Símbolo de Bot-On"></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:30px">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Conoce más</div><h2>Explora cada solución.</h2></div>
+        <div class="feature-list">
+          <a class="feature reveal" href="https://bot-on.online/automatizacion-whatsapp-colombia.html"><div class="feature-num">↗</div><h3>Automatización de WhatsApp</h3><p>Conoce cómo funciona la atención comercial automatizada para empresas en Colombia.</p></a>
+          <a class="feature reveal" href="https://bot-on.online/como-funciona-bot-de-pagos.html"><div class="feature-num">↗</div><h3>Cómo funciona la gestión de comprobantes</h3><p>Conoce el flujo de recepción y revisión humana de comprobantes de pago.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contacto">
+      <div class="wrap reveal">
+        <div class="eyebrow mono" style="justify-content:center">El siguiente paso empieza aquí</div>
+        <h2>Haz que tu operación <span class="accent">avance.</span></h2>
+        <p>Cuéntanos cómo funciona tu negocio y conversemos sobre las oportunidades para conectar tus procesos con Bot-⏻n.</p>
+        <div class="cta-actions"><a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Hablemos por WhatsApp <span class="arrow">↗</span></a><a class="btn btn-ghost" href="https://www.instagram.com/botonhub/" target="_blank" rel="noopener">Instagram <span class="arrow">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#inicio"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><span>Bot-<span class="brand-mark">⏻</span>n</span></a><p style="max-width:340px;margin-top:17px">Inteligencia artificial y herramientas digitales para conectar la experiencia de tus clientes con la operación de tu empresa.</p></div>
+        <div><h4>Explora</h4><div class="footer-links"><a href="#ecosistema">Ecosistema</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Sobre Bot-⏻n</a></div></div>
+        <div><h4>Información legal</h4><div class="footer-links"><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_521dacf869e94e73a87ae8e5cb53f1fe.pdf" target="_blank" rel="noopener">Política de Tratamiento de Datos ↗</a><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_9c7dbfc52f0b459d9622d45696a116aa.pdf" target="_blank" rel="noopener">Términos de Contratación ↗</a><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_e930682687ec4d03ab0f2531f304912c.pdf" target="_blank" rel="noopener">Acuerdo de Nivel de Servicio ↗</a></div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Bot-⏻n. Todos los derechos reservados.</span><span>Hecho para conectar lo que mueve tu negocio. · <a href="https://www.instagram.com/botonhub/" target="_blank" rel="noopener">@botonhub</a></span></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const nav=document.getElementById('navbar'),progress=document.getElementById('progress'),toggle=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
+      const onScroll=()=>{const y=window.scrollY,max=document.documentElement.scrollHeight-window.innerHeight;nav.classList.toggle('scrolled',y>24);progress.style.width=(max>0?y/max*100:0)+'%';};
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');toggle.textContent=open?'×':'☰';});
+      links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+      const items=document.querySelectorAll('.reveal');
+      if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'));}
+    })();
+  </script>
 </body>
 </html>
