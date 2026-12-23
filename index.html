@@ -644,38 +644,65 @@ body:not(.dark) .spatial-label{
 .hs-instagram .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
 @media(max-width:640px){.hs-instagram{left:54.5%;top:15.5%;width:19%;height:18%}}
 
-/* Visible permanentemente; mismo tamaño y expansión que Agendamiento */
+/* Instagram: módulo compacto visible; despliegue de detalle al interactuar */
 .ecosystem-hotspot.hs-instagram span{
   box-sizing:border-box;
-  width:132px;
-  min-height:70px;
-  max-height:78px;
-  padding:8px 10px;
-  gap:3px;
+  width:118px;
+  height:54px;
+  min-height:54px;
+  max-height:54px;
+  padding:7px 9px;
+  gap:4px;
   opacity:1;
   pointer-events:auto;
   left:auto;
   right:0;
-  transform:translate(0,-50%) scale(.86);
+  overflow:hidden;
   border-radius:12px;
+  transform:translate(0,-50%) scale(.86);
+  justify-content:center;
 }
 .ecosystem-hotspot.hs-instagram span b{
   font-size:11px;
   line-height:1.15;
 }
 .ecosystem-hotspot.hs-instagram span small{
-  font-size:8px;
-  line-height:1.2;
+  display:none;
 }
 .ecosystem-hotspot.hs-instagram .instagram-glyph{
-  width:15px;
-  height:15px;
-  margin-bottom:0;
+  width:17px;
+  height:17px;
+  margin:0;
 }
 .ecosystem-hotspot.hs-instagram:hover span,
 .ecosystem-hotspot.hs-instagram:focus-visible span,
 .ecosystem-hotspot.hs-instagram.is-active span{
-  transform:translate(0,-50%) translateZ(35px) scale(1.08);
+  width:min(268px,calc(100vw - 44px));
+  height:auto;
+  min-height:124px;
+  max-height:clamp(150px,24vh,220px);
+  padding:18px 20px;
+  gap:9px;
+  overflow:hidden;
+  transform:translate(0,-50%) translateZ(75px) scale(1);
+}
+.ecosystem-hotspot.hs-instagram:hover span small,
+.ecosystem-hotspot.hs-instagram:focus-visible span small,
+.ecosystem-hotspot.hs-instagram.is-active span small{
+  display:block;
+}
+.ecosystem-hotspot.hs-instagram:hover .instagram-glyph,
+.ecosystem-hotspot.hs-instagram:focus-visible .instagram-glyph,
+.ecosystem-hotspot.hs-instagram.is-active .instagram-glyph{
+  width:22px;
+  height:22px;
+}
+@media(max-width:640px){
+  .ecosystem-hotspot.hs-instagram span{width:104px;height:48px;min-height:48px;max-height:48px;padding:6px 7px}
+  .ecosystem-hotspot.hs-instagram span b{font-size:9px}
+  .ecosystem-hotspot.hs-instagram:hover span,
+  .ecosystem-hotspot.hs-instagram:focus-visible span,
+  .ecosystem-hotspot.hs-instagram.is-active span{height:auto;min-height:110px;max-height:clamp(140px,24vh,200px);padding:12px}
 }
 </style>
   <script type="application/ld+json">
