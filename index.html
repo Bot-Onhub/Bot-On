@@ -647,26 +647,35 @@ body:not(.dark) .spatial-label{
 /* Visible permanentemente; mismo tamaño y expansión que Agendamiento */
 .ecosystem-hotspot.hs-instagram span{
   box-sizing:border-box;
-  width:min(268px,calc(100vw - 44px));
-  min-height:124px;
-  max-height:clamp(150px,24vh,220px);
-  padding:18px 20px;
-  gap:5px;
+  width:132px;
+  min-height:70px;
+  max-height:78px;
+  padding:8px 10px;
+  gap:3px;
   opacity:1;
   pointer-events:auto;
   left:auto;
   right:0;
   transform:translate(0,-50%) scale(.86);
+  border-radius:12px;
+}
+.ecosystem-hotspot.hs-instagram span b{
+  font-size:11px;
+  line-height:1.15;
+}
+.ecosystem-hotspot.hs-instagram span small{
+  font-size:8px;
+  line-height:1.2;
 }
 .ecosystem-hotspot.hs-instagram .instagram-glyph{
-  width:18px;
-  height:18px;
+  width:15px;
+  height:15px;
   margin-bottom:0;
 }
 .ecosystem-hotspot.hs-instagram:hover span,
 .ecosystem-hotspot.hs-instagram:focus-visible span,
 .ecosystem-hotspot.hs-instagram.is-active span{
-  transform:translate(0,-50%) translateZ(75px) scale(1);
+  transform:translate(0,-50%) translateZ(35px) scale(1.08);
 }
 </style>
   <script type="application/ld+json">
