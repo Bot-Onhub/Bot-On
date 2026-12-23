@@ -621,6 +621,23 @@ body:not(.dark) .spatial-label{
 .hs-instagram .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
 @media(max-width:640px){.hs-instagram span{right:0}}
 
+
+ 
+/* INTERACCIÓN ACCESIBLE DE MÓDULOS — ratón, teclado y pantalla táctil */
+.ecosystem-hotspot.is-active{z-index:24}
+.ecosystem-hotspot.is-active span{
+  opacity:1;
+  pointer-events:auto;
+  transform:translate(-50%,-50%) translateZ(75px) scale(1);
+  box-shadow:0 28px 68px rgba(20,25,35,.32),inset 0 1px 0 #fff;
+}
+.ecosystem-orbit:has(.ecosystem-hotspot.is-active){animation-play-state:paused}
+.ecosystem-hotspot.is-active:focus-visible span{outline:2px solid #727a83;outline-offset:4px}
+@media(max-width:640px){
+  .ecosystem-hotspot.is-active span{transform:translate(-50%,-50%) translateZ(40px) scale(1)}
+  .ecosystem-caption{max-width:290px;margin:10px auto 0;line-height:1.7}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -648,7 +665,7 @@ body:not(.dark) .spatial-label{
         <div>
           <div class="eyebrow mono"><span class="pulse"></span> Inteligencia que mueve tu negocio</div>
           <h1>Tu operación.<br><span>En otro nivel.</span></h1>
-          <p class="hero-copy">Conectamos conversaciones, ventas y procesos en un solo ecosistema inteligente. Atiende por WhatsApp, organiza pedidos y recupera tiempo para hacer crecer tu empresa.</p>
+          <p class="hero-copy">Conectamos conversaciones, ventas y procesos en un solo ecosistema inteligente. Atiende por WhatsApp e Instagram, organiza pedidos y recupera tiempo para hacer crecer tu empresa.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20cotizar%20Bot-On%20para%20mi%20negocio." target="_blank" rel="noopener">Lleva tu negocio más lejos <span class="arrow">↗</span></a>
             <a class="btn btn-ghost" href="#ecosistema">Explorar el ecosistema <span class="arrow">↓</span></a>
@@ -668,7 +685,7 @@ body:not(.dark) .spatial-label{
             <button class="ecosystem-hotspot hs-pqr" type="button" aria-label="PQR y Habeas Data"><span><b>PQR + Habeas Data</b><small>Registro de solicitudes y alertas al negocio, con enfoque en Ley 1581.</small></span></button>
             <button class="ecosystem-hotspot hs-payments" type="button" aria-label="Lectura de pagos"><span><b>Comprobantes y abonos</b><small>Lectura de soportes, control de abonos y revisión del pago.</small></span></button>
           </div>
-          <p class="ecosystem-caption">Pasa el cursor por cada módulo para explorar · Ecosistema Bot-⏻n</p>
+          <p class="ecosystem-caption">Pasa el cursor o selecciona cada módulo para explorar · Ecosistema Bot-⏻n</p>
         </div>
       </div>
     </section>
@@ -745,7 +762,7 @@ body:not(.dark) .spatial-label{
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Una ruta más simple</div><h2>De la conversación<br><span class="accent">a la acción.</span></h2><p>Así se conectan los principales momentos de la experiencia comercial.</p></div>
         <div class="workflow">
-          <article class="step reveal"><div class="step-dot">01</div><h3>El cliente escribe</h3><p>Inicia una conversación por el canal de WhatsApp de tu empresa.</p></article>
+          <article class="step reveal"><div class="step-dot">01</div><h3>El cliente escribe</h3><p>Inicia una conversación por WhatsApp o Instagram, los canales de tu empresa.</p></article>
           <article class="step reveal delay-1"><div class="step-dot">02</div><h3>La IA orienta</h3><p>El asistente atiende la solicitud y consulta la información comercial disponible.</p></article>
           <article class="step reveal delay-2"><div class="step-dot">03</div><h3>Se organiza el pedido</h3><p>Los datos correspondientes se registran para facilitar la gestión y el seguimiento.</p></article>
           <article class="step reveal delay-3"><div class="step-dot">04</div><h3>Tu equipo continúa</h3><p>Las personas revisan comprobantes y confirman las decisiones que requieren validación.</p></article>
@@ -803,6 +820,24 @@ body:not(.dark) .spatial-label{
       const items=document.querySelectorAll('.reveal');
       if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'));}
+
+      const modules=document.querySelectorAll('.ecosystem-hotspot');
+      const closeModules=()=>modules.forEach(item=>{item.classList.remove('is-active');item.setAttribute('aria-expanded','false');});
+      modules.forEach(item=>{
+        item.setAttribute('aria-expanded','false');
+        item.addEventListener('click',event=>{
+          event.stopPropagation();
+          const shouldOpen=!item.classList.contains('is-active');
+          closeModules();
+          if(shouldOpen){item.classList.add('is-active');item.setAttribute('aria-expanded','true');}
+        });
+        item.addEventListener('keydown',event=>{
+          if(event.key==='Escape'){closeModules();item.blur();}
+        });
+      });
+      document.addEventListener('click',event=>{
+        if(!event.target.closest('.ecosystem-hotspot'))closeModules();
+      });
     })();
   </script>
 </body>
