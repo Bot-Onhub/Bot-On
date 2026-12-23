@@ -698,11 +698,30 @@ body:not(.dark) .spatial-label{
   height:22px;
 }
 @media(max-width:640px){
-  .ecosystem-hotspot.hs-instagram span{width:104px;height:48px;min-height:48px;max-height:48px;padding:6px 7px}
-  .ecosystem-hotspot.hs-instagram span b{font-size:9px}
+  .ecosystem-hotspot.hs-instagram span{
+    width:94px;
+    height:44px;
+    min-height:44px;
+    max-height:44px;
+    padding:5px 7px;
+    gap:2px;
+    border-radius:10px;
+  }
+  .ecosystem-hotspot.hs-instagram span b{font-size:8.5px;line-height:1.1}
+  .ecosystem-hotspot.hs-instagram .instagram-glyph{width:15px;height:15px}
   .ecosystem-hotspot.hs-instagram:hover span,
   .ecosystem-hotspot.hs-instagram:focus-visible span,
-  .ecosystem-hotspot.hs-instagram.is-active span{height:auto;min-height:110px;max-height:clamp(140px,24vh,200px);padding:12px}
+  .ecosystem-hotspot.hs-instagram.is-active span{
+    width:min(240px,calc(100vw - 44px));
+    height:auto;
+    min-height:110px;
+    max-height:clamp(140px,24vh,200px);
+    padding:12px;
+    gap:7px;
+  }
+  .ecosystem-hotspot.hs-instagram:hover span b,
+  .ecosystem-hotspot.hs-instagram:focus-visible span b,
+  .ecosystem-hotspot.hs-instagram.is-active span b{font-size:13px}
 }
 </style>
   <script type="application/ld+json">
