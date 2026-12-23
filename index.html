@@ -108,7 +108,66 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
 }
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.orbit,.orbit-two,.core:before,.core:after{animation:none}}
 
-  </style>
+  
+/* EXPERIENCIA ESPACIAL — dirección visual inspirada en la referencia Taste */
+.hero{min-height:830px;padding:150px 0 95px;background:#fff;color:#111}
+.hero:before{background:radial-gradient(ellipse at 76% 48%,rgba(76,71,255,.075),transparent 38%),radial-gradient(ellipse at 100% 10%,rgba(75,245,240,.10),transparent 32%),linear-gradient(120deg,#fff 0%,#fff 52%,#f4f5fb 100%)}
+.hero:after{display:none}
+.hero-grid{grid-template-columns:.9fr 1.1fr;gap:28px}
+.hero h1{font-size:clamp(58px,7.1vw,94px);font-weight:750;letter-spacing:-.085em;line-height:.94}
+.hero h1 span{color:#4747ff}
+.hero-copy{color:#62636d;font-size:18px;max-width:510px}
+.hero-note{color:#777984}
+.hero .btn-primary{background:#171717;color:#fff;box-shadow:0 12px 30px rgba(17,17,17,.12)}
+.hero .btn-primary:hover{background:#4747ff}
+.hero .btn-ghost{border-color:rgba(17,17,17,.16);background:rgba(255,255,255,.72);color:#111}
+.spatial-stage{min-height:610px;overflow:visible;border:0;border-radius:0;background:transparent;isolation:isolate}
+.spatial-stage:before{content:"";position:absolute;inset:7% 2%;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.1),rgba(235,238,248,.16) 48%,transparent 72%);z-index:-2}
+.spatial-halo{position:absolute;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,rgba(71,71,255,.06),rgba(75,245,240,.08) 45%,transparent 72%);filter:blur(12px);animation:haloBreathe 7s ease-in-out infinite}
+.spatial-stage .orbit{width:480px;height:480px;border:1px solid rgba(71,71,255,.13);animation:spin 70s linear infinite}
+.spatial-stage .orbit:before,.spatial-stage .orbit:after{background:#4747ff;box-shadow:0 0 18px rgba(71,71,255,.55)}
+.spatial-stage .orbit-b{width:390px;height:390px;border:1px solid rgba(17,17,17,.09);animation-direction:reverse;animation-duration:90s}
+.spatial-stage .orbit-c{width:570px;height:570px;border:1px dashed rgba(17,17,17,.08);animation-duration:110s}
+.spatial-core{position:relative;width:230px;height:230px;display:grid;place-items:center;z-index:3;filter:drop-shadow(0 35px 45px rgba(71,71,255,.18));animation:coreFloat 6s ease-in-out infinite}
+.core-glass{width:174px;height:174px;border-radius:42% 58% 55% 45% / 45% 42% 58% 55%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#fff;background:radial-gradient(circle at 32% 25%,#fff 0%,#a6a5ff 8%,#6966ff 27%,#4747ff 48%,#1b1c65 76%,#0d1036 100%);box-shadow:inset -16px -18px 35px rgba(0,0,0,.25),inset 10px 10px 22px rgba(255,255,255,.6),0 0 65px rgba(71,71,255,.2);transform:rotate(-12deg);animation:morphCore 12s ease-in-out infinite}
+.core-symbol{font-size:76px;line-height:1;font-weight:400;text-shadow:0 4px 15px rgba(0,0,0,.2)}
+.core-caption{font:9px "DM Mono",monospace;letter-spacing:.22em}
+.core-glow{position:absolute;inset:20px;border-radius:50%;border:1px solid rgba(255,255,255,.42);transform:rotateX(68deg) rotateZ(-20deg);box-shadow:0 0 35px rgba(71,71,255,.15)}
+.spatial-panel{position:absolute;z-index:5;width:220px;padding:16px 17px;border:1px solid rgba(255,255,255,.85);border-radius:15px;background:rgba(255,255,255,.84);backdrop-filter:blur(18px);box-shadow:0 20px 55px rgba(31,35,75,.10),0 2px 8px rgba(31,35,75,.04);animation:panelFloat 7s ease-in-out infinite}
+.panel-kicker{display:block;font:9px "DM Mono",monospace;letter-spacing:.12em;color:#858694;margin-bottom:10px}
+.panel-head{display:flex;align-items:center;gap:8px;font-size:12px;color:#171821}
+.panel-head b{font-weight:700}
+.panel-dot{width:7px;height:7px;border-radius:50%;background:#17b88a;box-shadow:0 0 0 4px rgba(23,184,138,.1)}
+.panel-status{margin-left:auto;font:8px "DM Mono",monospace;color:#159b77}
+.panel-message,.panel-reply{font-size:10px;padding:8px 10px;border-radius:8px;margin-top:9px;background:#f2f3f8;color:#525461}
+.panel-reply{margin-left:22px;background:#e8e8ff;color:#3532b9}
+.panel-foot{font-size:9px;color:#858694;margin-top:10px}
+.panel-chat{top:7%;left:0;transform:rotate(-5deg);animation-delay:-1s}
+.panel-orders{top:9%;right:0;transform:rotate(5deg);animation-delay:-3s}
+.panel-count{margin-left:auto;color:#4747ff;font-size:16px;font-weight:800}
+.panel-line{display:flex;align-items:center;gap:7px;font-size:9px;color:#666875;margin-top:10px}
+.panel-line i{width:6px;height:6px;border-radius:50%;background:#17b88a}
+.panel-line strong{margin-left:auto;color:#159b77;font-size:8px}
+.panel-crm{bottom:8%;left:3%;transform:rotate(4deg);animation-delay:-2s}
+.crm-bars{height:45px;display:flex;align-items:end;gap:7px;margin-top:10px}
+.crm-bars i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#8c8aff,#4747ff)}
+.crm-bars i:nth-child(1){height:30%}.crm-bars i:nth-child(2){height:50%}.crm-bars i:nth-child(3){height:42%}.crm-bars i:nth-child(4){height:68%}.crm-bars i:nth-child(5){height:56%}.crm-bars i:nth-child(6){height:82%}.crm-bars i:nth-child(7){height:100%}
+.panel-erp{bottom:8%;right:0;transform:rotate(-4deg);animation-delay:-4s}
+.erp-check{margin-left:auto;color:#17a980;font-size:16px}
+.erp-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:13px}
+.erp-tags span{padding:5px 7px;border-radius:6px;background:#f1f2f7;color:#626473;font-size:8px}
+.spatial-label{position:absolute;bottom:0;left:50%;transform:translateX(-50%);white-space:nowrap;font:9px "DM Mono",monospace;letter-spacing:.17em;color:#858694}
+.ticker{background:#111;color:#fff;border:0}
+.ticker span{color:#d2d2d8}.ticker b{color:#8d8aff}
+@keyframes haloBreathe{50%{transform:scale(1.12);opacity:.65}}
+@keyframes coreFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+@keyframes morphCore{0%,100%{border-radius:42% 58% 55% 45% / 45% 42% 58% 55%}50%{border-radius:58% 42% 43% 57% / 54% 58% 42% 46%}}
+@keyframes panelFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:0}.hero{padding-top:135px}.spatial-stage{min-height:600px;margin-top:12px}}
+@media(max-width:640px){.hero{padding:115px 0 55px}.hero h1{font-size:clamp(48px,13vw,70px)}.spatial-stage{min-height:470px;transform:scale(.88);margin:-5px -34px -15px}.spatial-stage .orbit{width:350px;height:350px}.spatial-stage .orbit-b{width:290px;height:290px}.spatial-stage .orbit-c{width:410px;height:410px}.spatial-core{width:175px;height:175px}.core-glass{width:130px;height:130px}.core-symbol{font-size:58px}.spatial-panel{width:176px;padding:12px}.panel-chat{top:2%;left:0}.panel-orders{top:3%;right:0}.panel-crm{bottom:3%;left:0}.panel-erp{bottom:3%;right:0}.spatial-label{bottom:-7px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){.spatial-halo,.spatial-core,.core-glass,.spatial-panel{animation:none!important}}
+
+</style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
   </script>
@@ -142,21 +201,15 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
           </div>
           <div class="hero-note"><span class="pulse"></span><span>Atención asistida por IA · Personas al control de las decisiones clave</span></div>
         </div>
-        <div class="visual-stage" aria-label="Demostración visual de una conversación con el asistente Bot-On">
-          <div class="orbit"></div><div class="orbit orbit-two"></div>
-          <div class="float-card one"><div class="mini-icon">✳</div><strong>Atención continua</strong><small>Tu negocio siempre conectado</small></div>
-          <div class="float-card two"><div class="mini-icon">↗</div><strong>Pedido organizado</strong><small>De la conversación al CRM</small></div>
-          <div class="phone"><div class="phone-screen">
-            <div class="phone-top"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><div><strong>Bot-⏻n Assistant</strong><small>● disponible para atender</small></div></div>
-            <div class="chat">
-              <div class="bubble in"><span class="bubble-label">BOT-⏻N · ASISTENTE IA</span>¡Hola! 👋 Bienvenido. ¿Qué producto o servicio estás buscando hoy?</div>
-              <div class="bubble out">Hola, quiero conocer las opciones y hacer un pedido.</div>
-              <div class="bubble in"><span class="bubble-label">BOT-⏻N · ASISTENTE IA</span>¡Claro! Te ayudo a encontrar la opción ideal. Cuéntame un poco más sobre lo que necesitas.</div>
-              <div class="bubble out">Perfecto. ¿Puedo enviar mis datos por aquí?</div>
-              <div class="bubble in">¡Por supuesto! Te guiaré paso a paso para registrar tu solicitud.</div>
-              <div class="typing"><i></i><i></i><i></i></div>
-            </div>
-          </div></div>
+        <div class="visual-stage spatial-stage" aria-label="Ecosistema Bot-on representado por un núcleo digital y módulos conectados">
+          <div class="spatial-halo"></div>
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="spatial-core"><div class="core-glass"><span class="core-symbol">⏻</span><span class="core-caption">BOT-⏻N</span></div><span class="core-glow"></span></div>
+          <div class="spatial-panel panel-chat"><span class="panel-kicker">01 / CONVERSACIONES</span><div class="panel-head"><span class="panel-dot"></span><b>WhatsApp IA</b><span class="panel-status">EN LÍNEA</span></div><div class="panel-message">Hola, quiero hacer un pedido.</div><div class="panel-reply">¡Claro! Te ayudo con eso.</div><div class="panel-foot">Atención continua · 24/7</div></div>
+          <div class="spatial-panel panel-orders"><span class="panel-kicker">02 / OPERACIÓN</span><div class="panel-head"><b>Pedidos</b><span class="panel-count">128</span></div><div class="panel-line"><i></i><span>Pedido #2048</span><strong>En proceso</strong></div><div class="panel-line"><i></i><span>Pedido #2047</span><strong>Despachado</strong></div></div>
+          <div class="spatial-panel panel-crm"><span class="panel-kicker">03 / RELACIONES</span><div class="panel-head"><b>CRM comercial</b><span class="panel-count">+24%</span></div><div class="crm-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-foot">Clientes y oportunidades</div></div>
+          <div class="spatial-panel panel-erp"><span class="panel-kicker">04 / GESTIÓN</span><div class="panel-head"><b>ERP conectado</b><span class="erp-check">✓</span></div><div class="erp-tags"><span>Inventario</span><span>Finanzas</span><span>Reportes</span></div></div>
+          <div class="spatial-label">UN ECOSISTEMA · MUCHAS POSIBILIDADES</div>
         </div>
       </div>
     </section>
