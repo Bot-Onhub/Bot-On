@@ -568,6 +568,27 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
 .btn-ghost:hover{border-color:#c4cbd1}
 @media(prefers-reduced-motion:no-preference){.mono,.accent,.eyebrow,.feature-num,.card-index,.industry .icon,.core-label,.mini-icon,.bubble-label,.metric strong,.ticker b,.brand-mark,.hero h1 span{background-position:0 50%}}
 
+
+/* CONTRASTE DE ACENTOS PLATEADOS SOBRE SUPERFICIES CLARAS */
+:root{--silver-ink:#41484f}
+body:not(.dark) .mono,
+body:not(.dark) .accent,
+body:not(.dark) .feature-num,
+body:not(.dark) .card-index,
+body:not(.dark) .industry .icon,
+body:not(.dark) .core-label,
+body:not(.dark) .eyebrow,
+body:not(.dark) .spatial-label{
+  color:#41484f!important;
+  background:none!important;
+  -webkit-text-fill-color:#41484f!important;
+  text-shadow:none!important;
+}
+.nav .brand-mark,.nav.scrolled .brand-mark{color:#41484f!important}
+.hero h1 span{color:#30363c!important;-webkit-text-fill-color:#30363c!important}
+.ticker b{color:#c4c9ce!important}
+.about .mono,.footer .brand-mark{color:#c4c9ce!important;-webkit-text-fill-color:#c4c9ce!important}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
