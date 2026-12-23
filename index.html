@@ -421,6 +421,131 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
 }
 @media(prefers-reduced-motion:reduce){.about-orbit-ring,.about-chip{animation:none}}
 
+
+/* Sistema visual de página completa: escenas distintas, una sola identidad */
+:root{--silver-0:#f7f8fa;--silver-1:#e3e6ea;--silver-2:#aeb5be;--silver-3:#747d88;--ink-deep:#11161c;--ink-soft:#252c34}
+.manifesto-stage{background:linear-gradient(180deg,#f4f6f8 0%,#e9edf1 100%);color:#171c22;padding-top:clamp(88px,10vw,140px);padding-bottom:clamp(90px,10vw,140px)}
+.manifesto-stage .manifesto{align-items:end;gap:clamp(34px,7vw,110px)}
+.manifesto-stage .section-head h2{font-size:clamp(42px,6vw,76px);letter-spacing:-.075em;max-width:540px}
+.manifesto-stage .manifesto-copy{max-width:680px;font-size:clamp(25px,3.3vw,42px);line-height:1.2;color:#555f69}
+.manifesto-stage .manifesto-copy em{color:#171d24;font-weight:650}
+.manifesto-stage .feature-list{margin-top:0;border-top:1px solid rgba(90,101,113,.28)}
+.manifesto-stage .feature{grid-template-columns:100px minmax(190px,.8fr) minmax(240px,1fr);padding:30px 18px;position:relative;overflow:hidden;transition:background .3s,padding .3s}
+.manifesto-stage .feature:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(#8e98a4,#d8dde2);transform:scaleY(0);transform-origin:bottom;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.manifesto-stage .feature:hover{padding-left:28px;background:rgba(255,255,255,.56)}
+.manifesto-stage .feature:hover:before{transform:scaleY(1)}
+.manifesto-stage .feature-num{color:#747e89;font-size:11px;letter-spacing:.1em}
+.manifesto-stage .feature h3{font-size:clamp(20px,2vw,25px);color:#1b2128}
+.manifesto-stage .feature p{color:#626c76;line-height:1.65}
+.experience-stage{background:radial-gradient(ellipse at 80% 15%,rgba(148,161,177,.12),transparent 35%),linear-gradient(180deg,#10151b,#171e26 60%,#11171d);color:#f2f4f6;padding-block:clamp(90px,10vw,145px)}
+.experience-stage .section-head{max-width:850px;margin-bottom:58px}
+.experience-stage .section-head h2{font-size:clamp(42px,6.5vw,82px);letter-spacing:-.075em;line-height:.98;color:#f3f5f7}
+.experience-stage .section-head p{color:#aeb6bf;max-width:570px}
+.experience-stage .eyebrow{color:#aeb6bf}
+.experience-stage .eyebrow:before{background:linear-gradient(90deg,#828c98,#dfe3e8)}
+.experience-stage .showcase-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:stretch}
+.experience-stage .show-card{grid-column:span 4;min-height:430px;padding:30px 28px 190px;border:1px solid rgba(215,222,230,.15);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));color:#f2f4f6;box-shadow:inset 0 1px 0 rgba(255,255,255,.07);transition:transform .42s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}
+.experience-stage .show-card.wide{grid-column:span 7;min-height:480px}
+.experience-stage .show-card.tall{grid-column:span 5;min-height:480px}
+.experience-stage .show-card:hover{transform:translateY(-7px);border-color:rgba(218,225,233,.42);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035))}
+.experience-stage .card-index{color:#b9c1ca;font-size:10px;letter-spacing:.13em}
+.experience-stage .show-card h3{max-width:520px;font-size:clamp(24px,2.8vw,36px);line-height:1.06;letter-spacing:-.06em;color:#f4f6f8;margin:18px 0 12px}
+.experience-stage .show-card p{max-width:490px;color:#b6bec7;font-size:14px;line-height:1.65}
+.experience-stage .card-visual{height:164px;bottom:18px;left:18px;right:18px;border:1px solid rgba(220,227,235,.13);border-radius:12px;background:#0b1015}
+.experience-stage .show-card.wide .card-visual{height:205px}
+.experience-stage .show-tag{position:absolute;bottom:198px;left:29px;color:#d1d6dc;font:10px "DM Mono",monospace;letter-spacing:.08em}
+.experience-stage .card-visual video{filter:saturate(.82) contrast(1.05)}
+.experience-stage .visual-calendar,.experience-stage .visual-ownership{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#39434f,#131a22 70%)}
+.calendar-orbit{width:84%;height:76%;border:1px solid rgba(216,224,232,.34);border-radius:13px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;box-shadow:0 0 45px rgba(205,214,224,.08),inset 0 1px 0 rgba(255,255,255,.1);text-align:center}
+.calendar-orbit span{font:10px "DM Mono",monospace;letter-spacing:.22em;color:#c4cbd3}
+.calendar-orbit strong{font-size:clamp(17px,2vw,23px);letter-spacing:-.04em;color:#f2f4f7}
+.calendar-orbit small{font-size:10px;color:#aeb8c2}
+.ownership-mark{width:76%;height:76%;display:grid;place-content:center;text-align:center;border:1px solid rgba(214,222,230,.32);border-radius:14px;color:#f1f4f7;font-size:20px;font-weight:750;letter-spacing:.13em;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.015));box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.ownership-mark span{display:block;margin-top:9px;font:9px "DM Mono",monospace;letter-spacing:.2em;color:#aeb8c2}
+.industry-stage{background:linear-gradient(180deg,#f8f9fa,#edf0f3);color:#171d24;padding-block:clamp(90px,10vw,135px)}
+.industry-stage .section-head{max-width:780px}
+.industry-stage .section-head h2{font-size:clamp(42px,6vw,74px);letter-spacing:-.075em}
+.industry-stage .section-head p{color:#68727d}
+.industry-stage .industries{grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.industry-stage .industry{grid-column:span 3;min-height:245px;padding:27px 24px;border:1px solid rgba(93,105,118,.18);border-radius:16px;background:rgba(255,255,255,.72);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s}
+.industry-stage .industry:nth-child(1){grid-column:span 6;min-height:300px}
+.industry-stage .industry:nth-child(2){grid-column:span 6;min-height:300px}
+.industry-stage .industry:nth-child(3),.industry-stage .industry:nth-child(4){grid-column:span 6}
+.industry-stage .industry:after{content:"";position:absolute;inset:auto -20% -65% 35%;height:180px;border-radius:50%;background:radial-gradient(ellipse,rgba(161,171,183,.2),transparent 70%);transition:transform .5s}
+.industry-stage .industry:hover{transform:translateY(-6px);background:#fff;border-color:rgba(102,113,126,.42)}
+.industry-stage .industry:hover:after{transform:translateY(-18px)}
+.industry-stage .industry .icon{font-size:26px;color:#77818d;position:relative;z-index:1}
+.industry-stage .industry h3{font-size:clamp(20px,2.4vw,29px);letter-spacing:-.05em;color:#20262d;margin:24px 0 8px;position:relative;z-index:1}
+.industry-stage .industry p{font-size:14px;line-height:1.65;color:#69737d;max-width:370px;position:relative;z-index:1}
+.process-stage{background:linear-gradient(140deg,#121820,#202832 60%,#121820);color:#f3f5f7;padding-block:clamp(90px,10vw,135px);overflow:hidden}
+.process-stage .section-head h2{font-size:clamp(42px,6vw,76px);color:#f4f6f8}
+.process-stage .section-head p{color:#b6bec7}
+.process-stage .eyebrow{color:#c1c8d0}
+.process-stage .eyebrow:before{background:#aeb6c0}
+.process-stage .workflow{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-top:22px}
+.process-stage .workflow:before{top:52px;left:6%;right:6%;height:1px;background:linear-gradient(90deg,transparent,#aab3bd 15%,#dce1e6 50%,#aab3bd 85%,transparent);opacity:.6}
+.process-stage .step{padding:0 24px 0 0}
+.process-stage .step-dot{width:76px;height:76px;border:1px solid rgba(219,226,234,.48);background:linear-gradient(145deg,#414b57,#202831);color:#edf0f3;box-shadow:0 12px 32px rgba(0,0,0,.2);font-size:14px}
+.process-stage .step h3{font-size:clamp(18px,2vw,23px);color:#f2f4f6;margin:25px 0 10px;letter-spacing:-.04em}
+.process-stage .step p{font-size:13px;line-height:1.7;color:#b6c0ca;max-width:245px}
+.process-stage .step:after{content:"";display:block;width:34px;height:1px;background:#aeb7c1;margin-top:23px;opacity:.6}
+.resource-stage{background:#f2f4f6;color:#171d24;padding-block:clamp(75px,8vw,110px)}
+.resource-stage .section-head h2{font-size:clamp(38px,5vw,62px);letter-spacing:-.07em}
+.resource-stage .feature-list{border-top:1px solid rgba(89,101,114,.25)}
+.resource-stage .feature{grid-template-columns:70px 1fr 1fr;align-items:center;padding:28px 16px;color:#20262d;transition:background .25s,padding .25s}
+.resource-stage .feature:hover{padding-left:26px;background:#fff}
+.resource-stage .feature h3{font-size:clamp(20px,2.4vw,28px)}
+.resource-stage .feature p{font-size:14px;line-height:1.6;color:#69737d}
+.resource-stage .feature-num{color:#7d8792}
+.premium-cta{background:radial-gradient(ellipse at 50% 0%,rgba(192,202,213,.16),transparent 55%),linear-gradient(135deg,#11171e,#202832 55%,#10161d);color:#f4f6f8;padding-block:clamp(100px,12vw,155px)}
+.premium-cta:before{content:"";position:absolute;width:min(70vw,720px);aspect-ratio:1;border:1px solid rgba(210,218,226,.1);border-radius:50%;left:50%;top:-58%;transform:translateX(-50%);box-shadow:0 0 0 48px rgba(210,218,226,.025),0 0 0 96px rgba(210,218,226,.018);pointer-events:none}
+.premium-cta .eyebrow{color:#c3cbd4}
+.premium-cta .eyebrow:before{display:none}
+.premium-cta h2{max-width:920px;color:#f5f7f9;font-size:clamp(46px,7vw,88px);letter-spacing:-.08em}
+.premium-cta h2 .accent{color:#b7bec7}
+.premium-cta p{color:#c1c8d0;max-width:620px;font-size:16px;line-height:1.7}
+.premium-cta .btn-primary{background:linear-gradient(135deg,#8d97a2,#e0e4e8);color:#171d24;box-shadow:0 14px 35px rgba(0,0,0,.2)}
+.premium-cta .btn-ghost{color:#f2f4f6;border-color:rgba(220,227,234,.4);background:rgba(255,255,255,.04)}
+.premium-cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#e2e6ea}
+@media(max-width:900px){
+ .manifesto-stage .manifesto{grid-template-columns:1fr;gap:24px}
+ .industry-stage .industry,.industry-stage .industry:nth-child(n){grid-column:span 6}
+ .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{grid-column:span 6}
+ .experience-stage .show-card{min-height:430px}
+}
+@media(max-width:640px){
+ .manifesto-stage .feature{grid-template-columns:55px 1fr;gap:10px;padding:22px 8px}
+ .manifesto-stage .feature p{grid-column:2;margin-top:0}
+ .experience-stage .showcase-grid{display:grid;grid-template-columns:1fr;gap:13px}
+ .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{grid-column:1;min-height:410px;padding:24px 21px 185px}
+ .experience-stage .show-card h3{font-size:27px}
+ .experience-stage .show-tag{left:22px;bottom:188px;font-size:8px}
+ .experience-stage .card-visual{left:13px;right:13px;bottom:13px;height:155px}
+ .experience-stage .show-card.wide .card-visual{height:155px}
+ .industry-stage .industries{grid-template-columns:1fr}
+ .industry-stage .industry,.industry-stage .industry:nth-child(n){grid-column:1;min-height:205px}
+ .process-stage .workflow{grid-template-columns:1fr;gap:30px;padding-left:4px}
+ .process-stage .workflow:before{top:20px;bottom:20px;left:37px;right:auto;width:1px;height:auto;background:linear-gradient(180deg,#aab3bd,#dce1e6,#aab3bd)}
+ .process-stage .step{display:grid;grid-template-columns:76px 1fr;column-gap:18px;padding:0}
+ .process-stage .step-dot{grid-row:span 2}
+ .process-stage .step h3{margin:7px 0 5px}
+ .process-stage .step p{max-width:none}
+ .process-stage .step:after{display:none}
+ .resource-stage .feature{grid-template-columns:42px 1fr;gap:10px}
+ .resource-stage .feature p{grid-column:2}
+}
+@supports(animation-timeline:view()){
+ .manifesto-stage .feature{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ .experience-stage .show-card{animation:card-arrive linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .process-stage .step{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 65%}
+ @keyframes rise-in{from{opacity:.25;translate:0 32px}to{opacity:1;translate:0 0}}
+ @keyframes card-arrive{from{opacity:.35;transform:translateY(34px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+}
+@media(prefers-reduced-motion:reduce){
+ .manifesto-stage .feature,.experience-stage .show-card,.process-stage .step{animation:none!important}
+ .industry-stage .industry,.experience-stage .show-card,.manifesto-stage .feature{transition:none}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -476,7 +601,7 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       <div class="ticker-track"><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span></div>
     </div>
 
-    <section class="section" id="ecosistema">
+    <section class="section manifesto-stage" id="ecosistema">
       <div class="wrap manifesto">
         <div class="section-head reveal"><div class="eyebrow mono">No es solo automatización</div><h2>Menos tareas.<br><span class="accent">Más visión.</span></h2></div>
         <div class="manifesto-copy reveal delay-1">La tecnología debe trabajar detrás de tu negocio, <em>conectando cada conversación con una operación más clara, organizada y preparada para crecer.</em></div>
@@ -491,35 +616,44 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       </div>
     </section>
 
-    <section class="section showcase" id="soluciones">
+    <section class="section showcase experience-stage" id="soluciones">
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">El ecosistema Bot-⏻n</div><h2>Todo conectado.<br><span class="accent">Todo en movimiento.</span></h2><p>Una experiencia comercial que une el primer mensaje con la gestión diaria de tu empresa.</p></div>
         <div class="showcase-grid">
           <article class="show-card wide reveal">
-            <span class="card-index">01 — CONVERSACIONES</span><h3>WhatsApp con inteligencia artificial</h3><p>Respuestas, orientación y captura de solicitudes con lenguaje natural, sin depender de menús rígidos.</p>
+            <span class="card-index">01 / INTELIGENCIA CONVERSACIONAL</span><h3>Una IA que entiende cómo hablan tus clientes.</h3><p>Procesa texto, notas de voz e imágenes en WhatsApp e Instagram. Agrupa mensajes enviados seguidos para responder con contexto, no con frases aisladas.</p>
             <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="Bot-on.mp4" type="video/mp4"></video></div>
+            <span class="show-tag">Multimodal · Buffer inteligente · 24/7</span>
           </article>
           <article class="show-card tall reveal delay-1">
-            <span class="card-index">02 — OPERACIÓN</span><h3>Pedidos y despachos</h3><p>Visualiza la información de los pedidos y facilita el trabajo del equipo logístico.</p>
+            <span class="card-index">02 / COMERCIO</span><h3>Del catálogo al pedido.</h3><p>Búsqueda inteligente de productos, envío automático de fotografías, condiciones de envío y pago contraentrega.</p>
             <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="DemobotonA.mp4" type="video/mp4"></video></div>
           </article>
           <article class="show-card tall reveal">
-            <span class="card-index">03 — CONTROL</span><h3>CRM y seguimiento</h3><p>Conserva el contexto de cada cliente y organiza las oportunidades comerciales.</p>
+            <span class="card-index">03 / GESTIÓN DE CLIENTES</span><h3>Todo el seguimiento, en un solo lugar.</h3><p>Un panel web para consultar clientes, pedidos y solicitudes. Al actualizar un pedido, el cliente recibe la novedad por WhatsApp.</p>
             <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton2.mp4" type="video/mp4"></video></div>
           </article>
           <article class="show-card wide reveal delay-1">
-            <span class="card-index">04 — VISIBILIDAD</span><h3>Información para decidir</h3><p>Una vista más clara de la actividad y los procesos de tu negocio.</p>
-            <div class="card-visual"><div class="visual-dashboard"><div class="metric"><small>Solicitudes</small><strong>CRM</strong></div><div class="metric"><small>Pedidos</small><strong>OPS</strong></div><div class="metric"><small>Gestión</small><strong>ERP</strong></div><div class="bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:44%"></i><i style="height:82%"></i><i style="height:66%"></i><i style="height:94%"></i><i style="height:74%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:67%"></i></div></div></div>
+            <span class="card-index">04 / CONTROL DE OPERACIÓN</span><h3>Una vista conectada de tu empresa.</h3><p>CRM, panel de pedidos, despachos y ERP web para ordenar los procesos comerciales y administrativos.</p>
+            <div class="card-visual"><div class="visual-dashboard"><div class="metric"><small>Clientes</small><strong>CRM</strong></div><div class="metric"><small>Operación</small><strong>OPS</strong></div><div class="metric"><small>Gestión</small><strong>ERP</strong></div><div class="bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:44%"></i><i style="height:82%"></i><i style="height:66%"></i><i style="height:94%"></i><i style="height:74%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:67%"></i></div></div></div>
           </article>
           <article class="show-card reveal">
-            <span class="card-index">05 — DOCUMENTOS</span><h3>Comprobantes organizados</h3><p>Recibe imágenes de comprobantes y adjúntalas a los pedidos para su revisión por una persona responsable.</p>
+            <span class="card-index">05 / PAGOS</span><h3>Comprobantes y abonos con trazabilidad.</h3><p>Asocia soportes a cada pedido, conserva el historial y permite registrar abonos parciales. La confirmación final del pago sigue bajo revisión humana.</p>
             <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton5.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card reveal delay-1">
+            <span class="card-index">06 / SERVICIOS Y CITAS</span><h3>Agendas que se mantienen al día.</h3><p>Conecta citas con Google Calendar, facilita cambios y cancelaciones y envía recordatorios para reducir tareas manuales.</p>
+            <div class="card-visual visual-calendar"><div class="calendar-orbit"><span>CALENDAR</span><strong>Agenda conectada</strong><small>Reservas · Cambios · Recordatorios</small></div></div>
+          </article>
+          <article class="show-card reveal">
+            <span class="card-index">07 / CONFIANZA Y DATOS</span><h3>La información sigue siendo tuya.</h3><p>Registra PQR y solicitudes de Habeas Data, y conserva los datos en las cuentas de Google Sheets y Drive de tu empresa.</p>
+            <div class="card-visual visual-ownership"><div class="ownership-mark">TUS DATOS<span>EN TUS CUENTAS</span></div></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section industry-stage">
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Diseñado para tu realidad</div><h2>La tecnología se adapta<br><span class="accent">a tu negocio.</span></h2><p>Desde comercios que venden por redes sociales hasta equipos que necesitan ordenar sus procesos.</p></div>
         <div class="industries">
@@ -531,7 +665,7 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       </div>
     </section>
 
-    <section class="section" id="proceso">
+    <section class="section process-stage" id="proceso">
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Una ruta más simple</div><h2>De la conversación<br><span class="accent">a la acción.</span></h2><p>Así se conectan los principales momentos de la experiencia comercial.</p></div>
         <div class="workflow">
@@ -552,7 +686,7 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       </div>
     </section>
 
-    <section class="section" style="padding-top:30px">
+    <section class="section resource-stage">
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Conoce más</div><h2>Explora cada solución.</h2></div>
         <div class="feature-list">
@@ -562,7 +696,7 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       </div>
     </section>
 
-    <section class="cta" id="contacto">
+    <section class="cta premium-cta" id="contacto">
       <div class="wrap reveal">
         <div class="eyebrow mono" style="justify-content:center">El siguiente paso empieza aquí</div>
         <h2>Haz que tu operación <span class="accent">avance.</span></h2>
