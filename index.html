@@ -301,6 +301,126 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
 @media(max-width:640px){.ecosystem-visual{width:calc(100% + 24px);margin-left:-12px}.ecosystem-hotspot span{padding:5px;border-radius:8px}.ecosystem-hotspot b{font-size:8px}.ecosystem-hotspot small{font-size:6px}.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{transform:translateZ(40px) scale(1.25)}.ecosystem-caption{font-size:8px}.hero .hero-grid{gap:12px}}
 @media(prefers-reduced-motion:reduce){.ecosystem-orbit{animation:none}.ecosystem-hotspot span{transition:none}}
 
+
+/* Pulido premium: módulos interactivos y sección Nosotros */
+.ecosystem-visual{overflow:visible}
+.ecosystem-orbit{overflow:visible}
+.ecosystem-hotspot{z-index:4}
+.ecosystem-hotspot span{
+  inset:auto;
+  left:50%;top:50%;
+  width:min(268px,calc(100vw - 44px));
+  min-height:124px;
+  max-height:clamp(150px,24vh,220px);
+  padding:18px 20px;
+  gap:9px;
+  border-radius:18px;
+  overflow:auto;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  white-space:normal;
+  transform:translate(-50%,-50%) translateZ(0) scale(.86);
+  transform-origin:center;
+  box-sizing:border-box;
+  opacity:0;
+  pointer-events:none;
+}
+.ecosystem-hotspot b{display:block;font-size:clamp(14px,1.2vw,17px);line-height:1.22;letter-spacing:-.025em;overflow-wrap:anywhere}
+.ecosystem-hotspot small{display:block;font-size:clamp(11px,.9vw,13px);line-height:1.45;overflow-wrap:anywhere}
+.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{
+  opacity:1;
+  transform:translate(-50%,-50%) translateZ(75px) scale(1);
+  box-shadow:0 28px 68px rgba(20,25,35,.32),inset 0 1px 0 #fff;
+}
+.ecosystem-hotspot:hover,.ecosystem-hotspot:focus-visible{z-index:20}
+.hs-whatsapp span,.hs-data span,.hs-erp span,.hs-pqr span{left:0;transform:translate(0,-50%) scale(.86)}
+.hs-whatsapp:hover span,.hs-data:hover span,.hs-erp:hover span,.hs-pqr:hover span{transform:translate(0,-50%) translateZ(75px) scale(1)}
+.hs-calendar span,.hs-orders span,.hs-crm span,.hs-payments span{left:auto;right:0;transform:translate(0,-50%) scale(.86)}
+.hs-calendar:hover span,.hs-orders:hover span,.hs-crm:hover span,.hs-payments:hover span{transform:translate(0,-50%) translateZ(75px) scale(1)}
+.ecosystem-hotspot:focus-visible span{outline:2px solid #858d97;outline-offset:4px}
+.about{
+  position:relative;overflow:hidden;
+  grid-template-columns:1.02fr .98fr;
+  gap:clamp(28px,5vw,72px);
+  padding:clamp(28px,5vw,58px);
+  border:1px solid rgba(197,203,211,.38);
+  border-radius:26px;
+  background:
+    radial-gradient(ellipse at 78% 45%,rgba(205,212,220,.18),transparent 45%),
+    linear-gradient(135deg,#171b20 0%,#0d1115 62%,#20262d 100%);
+  box-shadow:0 28px 80px rgba(15,20,26,.14),inset 0 1px 0 rgba(255,255,255,.12);
+}
+.about:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 28%,rgba(255,255,255,.045) 48%,transparent 68%);opacity:.8}
+.about>div{position:relative;z-index:1}
+.about .eyebrow{color:#b8bec6}
+.about .eyebrow:before{background:linear-gradient(90deg,#7d858f,#d9dde2)}
+.about h2{max-width:620px;color:#f4f6f8;font-size:clamp(34px,4.3vw,54px);letter-spacing:-.065em}
+.about p{color:#c0c6cd;max-width:570px;line-height:1.8}
+.about-note{
+  max-width:570px;margin-top:26px;padding:17px 19px;
+  border:1px solid rgba(190,198,208,.22);border-left:2px solid #aeb5bd;
+  border-radius:0 12px 12px 0;background:linear-gradient(110deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  color:#d9dde2;line-height:1.65;backdrop-filter:blur(12px)
+}
+.about-note strong{color:#f4f6f8}
+.about-visual{
+  min-height:390px;position:relative;display:grid;place-items:center;
+  isolation:isolate;border-radius:22px;
+  background:radial-gradient(ellipse at center,rgba(220,225,231,.13),transparent 58%);
+}
+.about-emblem{
+  width:clamp(180px,22vw,270px);aspect-ratio:1;border-radius:50%;
+  position:relative;z-index:2;display:grid;place-items:center;overflow:hidden;
+  border:1px solid rgba(220,225,231,.5);
+  background:linear-gradient(145deg,#f7f8fa,#aeb5bd);
+  box-shadow:0 24px 65px rgba(0,0,0,.42),inset 0 2px 5px rgba(255,255,255,.85);
+}
+.about-emblem img{
+  width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  transform:scale(1.02);filter:saturate(1.08)
+}
+.about-emblem span{
+  position:absolute;bottom:14px;left:50%;transform:translateX(-50%);
+  color:#f7f8fa;font:600 10px "DM Mono",monospace;letter-spacing:.2em;
+  text-shadow:0 2px 8px rgba(0,0,0,.8)
+}
+.about-orbit-ring{position:absolute;z-index:1;width:clamp(270px,34vw,410px);aspect-ratio:1;border:1px solid rgba(207,214,222,.24);border-radius:50%;pointer-events:none}
+.about-orbit-ring:after{content:"";position:absolute;top:12%;left:17%;width:8px;height:8px;border-radius:50%;background:#c5cbd2;box-shadow:0 0 18px rgba(225,230,236,.8)}
+.about-orbit-ring.ring-a{animation:spin 38s linear infinite}
+.about-orbit-ring.ring-b{width:clamp(330px,42vw,500px);border-style:dashed;opacity:.45;animation:spin 58s linear infinite reverse}
+.about-chip{
+  position:absolute;z-index:3;display:flex;align-items:center;gap:9px;
+  padding:11px 15px;border:1px solid rgba(231,235,240,.45);border-radius:12px;
+  color:#f1f3f6;background:linear-gradient(145deg,rgba(67,74,83,.9),rgba(25,30,37,.94));
+  box-shadow:0 15px 35px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.18);
+  backdrop-filter:blur(14px);font-size:11px;font-weight:600;letter-spacing:.01em;
+  animation:float 5s ease-in-out infinite
+}
+.about-chip i{font-style:normal;color:#d1d6dc;font-size:16px}
+.about-chip.chip-a{top:13%;left:0}
+.about-chip.chip-b{right:-1%;top:43%;animation-delay:-1.7s}
+.about-chip.chip-c{bottom:13%;left:8%;animation-delay:-3.2s}
+.about-visual .core-label{position:absolute;bottom:0;color:#c1c7ce;font-size:9px;letter-spacing:.17em}
+@media(max-width:900px){
+ .about{grid-template-columns:1fr}
+ .about-visual{min-height:360px}
+ .about-emblem{width:210px}
+}
+@media(max-width:640px){
+ .ecosystem-hotspot span{width:min(210px,calc(100vw - 34px));min-height:116px;max-height:190px;padding:13px 14px;border-radius:14px}
+ .ecosystem-hotspot b{font-size:13px}.ecosystem-hotspot small{font-size:11px}
+ .hs-whatsapp span,.hs-data span,.hs-erp span,.hs-pqr span{left:0}
+ .hs-calendar span,.hs-orders span,.hs-crm span,.hs-payments span{right:0}
+ .about{padding:27px 20px;border-radius:20px}
+ .about-visual{min-height:310px}
+ .about-emblem{width:170px}
+ .about-orbit-ring.ring-a{width:240px}.about-orbit-ring.ring-b{width:285px}
+ .about-chip{font-size:9px;padding:9px 10px}
+ .about-chip.chip-a{left:-2%;top:8%}.about-chip.chip-b{right:-3%;top:43%}.about-chip.chip-c{left:0;bottom:8%}
+ .about-visual .core-label{font-size:7px;white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){.about-orbit-ring,.about-chip{animation:none}}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -427,7 +547,7 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
       <div class="wrap">
         <div class="about reveal">
           <div><div class="eyebrow mono">Tecnología con propósito</div><h2>Construimos herramientas para que tu empresa avance.</h2><p>Bot-⏻n es una solución colombiana de automatización comercial por WhatsApp. Integra inteligencia artificial, CRM, gestión de pedidos y herramientas web para ayudar a las empresas a organizar su operación.</p><p>Trabajamos para acercar tecnología útil a negocios que quieren atender mejor y gestionar sus procesos con más claridad.</p><div class="about-note"><strong>Transparencia:</strong> Bot-⏻n recibe imágenes de comprobantes y las asocia a los pedidos. La revisión del documento y la confirmación del pago las realiza una persona responsable.</div></div>
-          <div class="about-visual"><div class="core"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt="Símbolo de Bot-On"></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
+          <div class="about-visual"><div class="about-orbit-ring ring-a"></div><div class="about-orbit-ring ring-b"></div><div class="about-emblem"><img src="ecosistema-boton.webp.png" alt="Identidad visual del ecosistema Bot-⏻n"><span>BOT-⏻N</span></div><div class="about-chip chip-a"><i>✳</i><span>IA multimodal 24/7</span></div><div class="about-chip chip-b"><i>⌘</i><span>CRM + ERP</span></div><div class="about-chip chip-c"><i>↗</i><span>Operación conectada</span></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
         </div>
       </div>
     </section>
