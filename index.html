@@ -546,6 +546,28 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
  .industry-stage .industry,.experience-stage .show-card,.manifesto-stage .feature{transition:none}
 }
 
+
+/* AJUSTE DE IDENTIDAD: VERDE -> PLATEADO MATE CEPILLADO */
+:root{--mint:#aeb5bc;--mint2:#d8dde1}
+.silver-brushed,.mono,.accent,.eyebrow,.feature-num,.card-index,.industry .icon,.core-label,.mini-icon,.bubble-label,.metric strong,.ticker b,.brand-mark,.hero h1 span{
+  color:#aeb5bc;
+  background-image:linear-gradient(105deg,#737c84 0%,#d9dee2 18%,#8b949c 34%,#eef1f3 48%,#929ba3 63%,#d5dade 78%,#7b858d 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 0 .35px rgba(255,255,255,.28);
+}
+.hero .mono,.hero h1 span,.hero .hero-note,.float-card .mini-icon,.float-card .bubble-label,.about .core-label,.about-note{
+  background-image:linear-gradient(105deg,#aeb6bd 0%,#f2f4f5 24%,#b9c1c8 48%,#e4e8eb 70%,#929ba3 100%);
+}
+.eyebrow:before{background:linear-gradient(90deg,#7c858d,#dce1e5)}
+.nav-links a:not(.btn):hover,.nav.scrolled .nav-links a:not(.btn):hover,.footer a:hover{color:#c2c8cd}
+.pulse{background:#c4cbd1;box-shadow:0 0 0 6px rgba(190,198,205,.12)}
+.btn-primary{background:linear-gradient(115deg,#858e96,#e0e4e7 28%,#aab2b9 52%,#eef0f2 72%,#929ba3);color:#111820;border-color:rgba(255,255,255,.5);box-shadow:0 8px 24px rgba(140,150,158,.2)}
+.btn-primary:hover{background:linear-gradient(115deg,#aab2b9,#f3f5f6 35%,#b9c1c8 70%,#e2e6e9)}
+.btn-ghost:hover{border-color:#c4cbd1}
+@media(prefers-reduced-motion:no-preference){.mono,.accent,.eyebrow,.feature-num,.card-index,.industry .icon,.core-label,.mini-icon,.bubble-label,.metric strong,.ticker b,.brand-mark,.hero h1 span{background-position:0 50%}}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
