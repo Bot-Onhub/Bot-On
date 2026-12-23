@@ -265,6 +265,42 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
 .orbit-card:nth-child(8):hover{transform:translate(-50%,-50%) rotate(315deg) translateY(-235px) rotate(-315deg) scale(1.12)}
 }
 
+
+/* Ecosistema visual original del usuario: órbita 360° + módulos interactivos */
+.ecosystem-visual{width:100%;max-width:760px;margin-inline:auto;position:relative;isolation:isolate}
+.ecosystem-orbit{position:relative;width:100%;aspect-ratio:1578/941;animation:ecosystemTurn 72s linear infinite;transform-origin:50% 50%;will-change:transform}
+.ecosystem-art{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 24px 42px rgba(30,35,40,.12));user-select:none;-webkit-user-drag:none}
+@keyframes ecosystemTurn{to{transform:rotate(360deg)}}
+.ecosystem-hotspot{position:absolute;z-index:2;border:0;border-radius:18px;background:transparent;cursor:pointer;padding:0;transform:translate(-50%,-50%);width:18%;height:17%;color:#25282d;perspective:900px}
+.ecosystem-hotspot span{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px;border:1px solid rgba(255,255,255,.95);border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(220,224,229,.93));box-shadow:0 12px 28px rgba(30,35,45,.2),inset 0 1px 0 #fff;opacity:0;transform:translateZ(0) scale(.72) rotateX(18deg);transition:opacity .22s ease,transform .32s cubic-bezier(.2,.8,.2,1);text-align:left;backdrop-filter:blur(12px);pointer-events:none}
+.ecosystem-hotspot b{font-size:clamp(10px,1.05vw,14px);line-height:1.2;color:#34383e}
+.ecosystem-hotspot small{font-size:clamp(8px,.78vw,11px);line-height:1.35;color:#666d75}
+.ecosystem-hotspot:hover,.ecosystem-hotspot:focus-visible{z-index:8}
+.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{opacity:1;transform:translateZ(70px) scale(1.42) rotateX(0);box-shadow:0 24px 55px rgba(20,25,35,.28),inset 0 1px 0 #fff}
+.ecosystem-orbit:has(.ecosystem-hotspot:hover),.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible){animation-play-state:paused}
+.hs-whatsapp{left:36.5%;top:15.5%;width:21%;height:19%}
+.hs-calendar{left:71.5%;top:13.5%;width:18%;height:18%}
+.hs-data{left:22%;top:28%;width:17%;height:15%}
+.hs-orders{left:83%;top:37%;width:20%;height:20%}
+.hs-erp{left:16%;top:47%;width:17%;height:20%}
+.hs-crm{left:78%;top:61%;width:19%;height:18%}
+.hs-pqr{left:28%;top:66%;width:19%;height:18%}
+.hs-payments{left:56%;top:81%;width:20%;height:17%}
+.ecosystem-caption{margin:3px 0 0;text-align:center;color:#858b91;font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.hero .hero-grid{grid-template-columns:.86fr 1.14fr;gap:28px}
+.hero{background:#f8f9fa;color:#17191d}
+.hero:before{background:radial-gradient(ellipse at 78% 44%,rgba(210,216,223,.22),transparent 48%),linear-gradient(120deg,#fff 0%,#f7f8fa 65%,#eef0f3 100%)}
+.hero h1{color:#16191e}.hero h1 span{color:#aeb4bc;background:linear-gradient(105deg,#7c838c,#e0e3e7 48%,#858c95);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-copy{color:#626a73}.hero-note{color:#747b84}.hero .mono{color:#737b84}.hero .eyebrow:before{background:linear-gradient(90deg,#777f89,#d9dde1)}
+.hero .pulse{background:#9da4ad;box-shadow:0 0 0 6px rgba(130,138,148,.12)}
+.hero .btn-primary{background:linear-gradient(135deg,#747c86,#c6cbd1);color:#171b20;box-shadow:0 8px 22px rgba(70,78,88,.15)}
+.hero .btn-primary:hover{background:linear-gradient(135deg,#8b939d,#e0e3e7)}
+.hero .btn-ghost{border-color:#c5c9ce;background:rgba(255,255,255,.72);color:#343a42}
+.hero .btn-ghost:hover{border-color:#858d97;background:#fff}
+@media(max-width:900px){.hero .hero-grid{grid-template-columns:1fr}.ecosystem-visual{max-width:720px}}
+@media(max-width:640px){.ecosystem-visual{width:calc(100% + 24px);margin-left:-12px}.ecosystem-hotspot span{padding:5px;border-radius:8px}.ecosystem-hotspot b{font-size:8px}.ecosystem-hotspot small{font-size:6px}.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{transform:translateZ(40px) scale(1.25)}.ecosystem-caption{font-size:8px}.hero .hero-grid{gap:12px}}
+@media(prefers-reduced-motion:reduce){.ecosystem-orbit{animation:none}.ecosystem-hotspot span{transition:none}}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -299,24 +335,19 @@ body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px
           </div>
           <div class="hero-note"><span class="pulse"></span><span>Atención asistida por IA · Personas al control de las decisiones clave</span></div>
         </div>
-        <div class="visual-stage spatial-stage" aria-label="Ecosistema Bot-on representado por un núcleo digital y módulos conectados">
-          <div class="spatial-halo"></div>
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
-          <div class="spatial-core brain-core"><svg class="brain-art" viewBox="0 0 320 250" role="img" aria-label="Cerebro 3D multicolor que representa la inteligencia artificial"><defs><linearGradient id="brainR" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff344c"/><stop offset="1" stop-color="#a90036"/></linearGradient><linearGradient id="brainY" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff13c"/><stop offset="1" stop-color="#f29b00"/></linearGradient><linearGradient id="brainG" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9cff28"/><stop offset="1" stop-color="#00a85a"/></linearGradient><linearGradient id="brainB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37d9ff"/><stop offset="1" stop-color="#3150d8"/></linearGradient><filter id="brainShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#brainShadow)" stroke-linecap="round" stroke-linejoin="round"><path d="M157 42C130 12 86 28 82 62 49 58 32 88 47 114 25 139 45 173 75 175 79 207 111 220 139 200L160 184Z" fill="url(#brainR)" stroke="#e52a46" stroke-width="5"/><path d="M157 42C130 12 86 28 82 62 49 58 32 88 47 114 25 139 45 173 75 175 79 207 111 220 139 200L160 184Z" fill="none" stroke="#ff9aa4" stroke-width="8" opacity=".65"/><path d="M160 42C190 14 232 31 235 65 269 61 287 91 272 117 293 143 272 174 244 176 240 206 208 219 181 200L160 184Z" fill="url(#brainB)" stroke="#344acb" stroke-width="5"/><path d="M160 42C190 14 232 31 235 65 269 61 287 91 272 117 293 143 272 174 244 176 240 206 208 219 181 200L160 184Z" fill="none" stroke="#8feaff" stroke-width="8" opacity=".55"/><path d="M76 83C91 57 119 62 127 87 142 104 126 125 104 126 88 143 66 128 70 109Z" fill="url(#brainR)"/><path d="M125 47C147 28 169 43 169 66 188 85 173 108 151 107 132 116 111 98 120 78Z" fill="url(#brainY)"/><path d="M166 104C184 77 215 83 219 109 239 128 223 151 201 151 182 169 157 151 163 128Z" fill="url(#brainG)"/><path d="M93 133C112 112 139 122 140 146 157 165 138 186 116 180 96 194 76 172 85 153Z" fill="url(#brainY)"/><path d="M177 44C194 28 218 39 216 60 236 77 222 98 201 96 184 110 165 91 173 72Z" fill="url(#brainR)"/><path d="M138 116C153 99 174 107 175 127 191 144 176 163 158 160 143 174 126 157 132 140Z" fill="url(#brainB)"/><path d="M105 67c-13 7-16 20-7 30m48-51c-10 12-8 23 2 29m62-12c-13 8-15 18-7 28m35 17c-12 7-14 18-6 27m-125 30c12-8 22-7 30 3m48-4c-6 12-3 21 8 26" fill="none" stroke="#fff" stroke-width="7" opacity=".48"/><path d="M77 170c-5 15 4 23 10 31m55-4c-5 14 2 22 9 28m64-34c-5 15 2 23 9 28" fill="none" stroke="#ffbd20" stroke-width="10"/></g></svg><div class="brain-wordmark">Bot-⏻n</div><span class="core-glow"></span></div>
-          <div class="spatial-panel panel-chat"><span class="panel-kicker">01 / CONVERSACIONES</span><div class="panel-head"><span class="panel-dot"></span><b>WhatsApp IA</b><span class="panel-status">EN LÍNEA</span></div><div class="panel-message">Hola, quiero hacer un pedido.</div><div class="panel-reply">¡Claro! Te ayudo con eso.</div><div class="panel-foot">Atención continua · 24/7</div></div>
-          <div class="spatial-panel panel-orders"><span class="panel-kicker">02 / OPERACIÓN</span><div class="panel-head"><b>Pedidos</b><span class="panel-count">128</span></div><div class="panel-line"><i></i><span>Pedido #2048</span><strong>En proceso</strong></div><div class="panel-line"><i></i><span>Pedido #2047</span><strong>Despachado</strong></div></div>
-          <div class="spatial-panel panel-crm"><span class="panel-kicker">03 / RELACIONES</span><div class="panel-head"><b>CRM comercial</b><span class="panel-count">+24%</span></div><div class="crm-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-foot">Clientes y oportunidades</div></div>
-          <div class="spatial-panel panel-erp"><span class="panel-kicker">04 / GESTIÓN</span><div class="panel-head"><b>ERP conectado</b><span class="erp-check">✓</span></div><div class="erp-tags"><span>Inventario</span><span>Finanzas</span><span>Reportes</span></div></div>
-          <div class="feature-orbit" aria-label="Funciones del ecosistema Bot-on">
-<div class="spatial-panel orbit-card"><span class="panel-kicker">05 / MULTIMODAL</span><div class="panel-head"><b>Audio + visión IA</b></div><div class="panel-foot">Escucha audios y comprende imágenes.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">06 / CONVERSACIÓN</span><div class="panel-head"><b>Búfer inteligente</b></div><div class="panel-foot">Agrupa mensajes y responde con contexto.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">07 / COMPROBANTES</span><div class="panel-head"><b>Pagos y abonos</b></div><div class="panel-foot">Control de soportes y pagos parciales.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">08 / COMERCIOS</span><div class="panel-head"><b>Catálogo + despachos</b></div><div class="panel-foot">Productos, envíos y contraentrega.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">09 / SERVICIOS</span><div class="panel-head"><b>Citas conectadas</b></div><div class="panel-foot">Google Calendar, cambios y recordatorios.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">10 / SOPORTE</span><div class="panel-head"><b>PQR + Habeas Data</b></div><div class="panel-foot">Radicación y alertas al negocio.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">11 / CRM + ERP</span><div class="panel-head"><b>Gestión en la nube</b></div><div class="panel-foot">Pedidos, clientes y operación.</div></div>
-<div class="spatial-panel orbit-card"><span class="panel-kicker">12 / PROPIEDAD</span><div class="panel-head"><b>Tus datos son tuyos</b></div><div class="panel-foot">Google Sheets y Drive del cliente.</div></div>
-</div><div class="spatial-label">UN ECOSISTEMA · MUCHAS POSIBILIDADES</div>
+        <div class="ecosystem-visual" aria-label="Ecosistema Bot-⏻n: imagen original con módulos interactivos">
+          <div class="ecosystem-orbit">
+            <img class="ecosystem-art" src="ecosistema-boton.webp.png" alt="Ecosistema IA en órbita de Bot-⏻n: cerebro multicolor rodeado de módulos de WhatsApp con IA, citas, pedidos, CRM, ERP, PQR, lectura de pagos y protección de datos" width="1578" height="941" fetchpriority="high">
+            <button class="ecosystem-hotspot hs-whatsapp" type="button" aria-label="WhatsApp con IA"><span><b>WhatsApp con IA</b><small>Atención multimodal 24/7: texto, notas de voz e imágenes.</small></span></button>
+            <button class="ecosystem-hotspot hs-calendar" type="button" aria-label="Citas y calendario"><span><b>Citas y calendario</b><small>Agenda conectada con Google Calendar, cambios y recordatorios.</small></span></button>
+            <button class="ecosystem-hotspot hs-data" type="button" aria-label="Información segura"><span><b>Datos bajo tu control</b><small>La información vive en las cuentas de Google Sheets y Drive del cliente.</small></span></button>
+            <button class="ecosystem-hotspot hs-orders" type="button" aria-label="Pedidos y despachos"><span><b>Pedidos y despachos</b><small>Catálogo, fotos de productos, envíos y pagos contraentrega.</small></span></button>
+            <button class="ecosystem-hotspot hs-erp" type="button" aria-label="ERP"><span><b>ERP empresarial</b><small>Herramientas web para administrar y conectar la operación.</small></span></button>
+            <button class="ecosystem-hotspot hs-crm" type="button" aria-label="CRM"><span><b>CRM comercial</b><small>Clientes, ventas, pedidos y seguimiento desde un panel web.</small></span></button>
+            <button class="ecosystem-hotspot hs-pqr" type="button" aria-label="PQR y Habeas Data"><span><b>PQR + Habeas Data</b><small>Registro de solicitudes y alertas al negocio, con enfoque en Ley 1581.</small></span></button>
+            <button class="ecosystem-hotspot hs-payments" type="button" aria-label="Lectura de pagos"><span><b>Comprobantes y abonos</b><small>Lectura de soportes, control de abonos y revisión del pago.</small></span></button>
+          </div>
+          <p class="ecosystem-caption">Pasa el cursor por cada módulo para explorar · Ecosistema Bot-⏻n</p>
         </div>
       </div>
     </section>
