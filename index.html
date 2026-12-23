@@ -639,22 +639,22 @@ body:not(.dark) .spatial-label{
 }
 
 
-/* POSICIÓN DEL MÓDULO INSTAGRAM EN LA IMAGEN INTERACTIVA 360 */
-.hs-instagram-360{left:50%;top:29%;width:18%;height:17%}
-@media(max-width:640px){.hs-instagram-360{left:50%;top:29%;width:19%;height:18%}}
+/* ÚNICA TARJETA DE INSTAGRAM: junto a WhatsApp y Agendamiento */
 .hs-instagram{left:54.5%;top:15.5%;width:17%;height:19%}
-.hs-instagram .instagram-glyph,.hs-instagram-360 .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
+.hs-instagram .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
 @media(max-width:640px){.hs-instagram{left:54.5%;top:15.5%;width:19%;height:18%}}
 
-/* Instagram 360: tarjeta anclada al hotspot, mismo tamaño y aparición que el resto */
-.ecosystem-hotspot.hs-instagram-360 span{
-  left:0;
-  right:auto;
+/* Visible permanentemente; mismo tamaño y expansión que Agendamiento */
+.ecosystem-hotspot.hs-instagram span{
+  opacity:1;
+  pointer-events:auto;
+  left:auto;
+  right:0;
   transform:translate(0,-50%) scale(.86);
 }
-.ecosystem-hotspot.hs-instagram-360:hover span,
-.ecosystem-hotspot.hs-instagram-360:focus-visible span,
-.ecosystem-hotspot.hs-instagram-360.is-active span{
+.ecosystem-hotspot.hs-instagram:hover span,
+.ecosystem-hotspot.hs-instagram:focus-visible span,
+.ecosystem-hotspot.hs-instagram.is-active span{
   transform:translate(0,-50%) translateZ(75px) scale(1);
 }
 </style>
@@ -696,7 +696,6 @@ body:not(.dark) .spatial-label{
             <img class="ecosystem-art" src="ecosistema-boton.webp.png" alt="Ecosistema IA en órbita de Bot-⏻n: cerebro multicolor rodeado de módulos de WhatsApp con IA, Instagram con IA, citas, pedidos, CRM, ERP, PQR, lectura de pagos y protección de datos" width="1578" height="941" fetchpriority="high">
             <button class="ecosystem-hotspot hs-whatsapp" type="button" aria-label="WhatsApp con IA"><span><b>WhatsApp con IA</b><small>Atención multimodal 24/7: texto, notas de voz e imágenes.</small></span></button>
             <button class="ecosystem-hotspot hs-instagram" type="button" aria-label="Instagram con IA"><span><svg class="instagram-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><b>Instagram con IA</b><small>Atención inteligente para mensajes y consultas que llegan por Instagram.</small></span></button>
-            <button class="ecosystem-hotspot hs-instagram-360" type="button" aria-label="Instagram con IA en el ecosistema 360"><span><svg class="instagram-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><b>Instagram con IA</b><small>Atención inteligente para mensajes y consultas que llegan por Instagram.</small></span></button>
             <button class="ecosystem-hotspot hs-calendar" type="button" aria-label="Citas y calendario"><span><b>Citas y calendario</b><small>Agenda conectada con Google Calendar, cambios y recordatorios.</small></span></button>
             <button class="ecosystem-hotspot hs-data" type="button" aria-label="Información segura"><span><b>Datos bajo tu control</b><small>La información vive en las cuentas de Google Sheets y Drive del cliente.</small></span></button>
             <button class="ecosystem-hotspot hs-orders" type="button" aria-label="Pedidos y despachos"><span><b>Pedidos y despachos</b><small>Catálogo, fotos de productos, envíos y pagos contraentrega.</small></span></button>
