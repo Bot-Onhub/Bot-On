@@ -647,38 +647,25 @@ body:not(.dark) .spatial-label{
 @media(max-width:640px){.hs-instagram{left:54.5%;top:15.5%;width:19%;height:18%}}
 
 
-/* Instagram 360: tarjeta visible sin hover, también usable con ratón y tacto */
-.ecosystem-hotspot.hs-instagram-360{z-index:7}
+/* Instagram 360: mismo formato, escala y comportamiento visual que los demás módulos */
+.ecosystem-hotspot.hs-instagram-360{z-index:3}
 .ecosystem-hotspot.hs-instagram-360 span{
+  inset:0;
+  width:auto;
+  min-height:0;
+  max-height:none;
+  padding:12px;
   opacity:1;
   pointer-events:auto;
-  left:50%;
-  top:50%;
-  width:min(210px,calc(100vw - 44px));
-  min-height:78px;
-  max-height:none;
-  padding:12px 14px;
-  gap:5px;
-  border:1px solid rgba(255,255,255,.98);
-  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(224,228,233,.96));
-  box-shadow:0 16px 38px rgba(20,25,35,.24),inset 0 1px 0 #fff;
-  transform:translate(-50%,-50%) translateZ(28px) scale(.94);
+  background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(220,224,229,.93));
+  box-shadow:0 12px 28px rgba(30,35,45,.2),inset 0 1px 0 #fff;
+  transform:translateZ(0) scale(1);
 }
 .ecosystem-hotspot.hs-instagram-360:hover span,
-.ecosystem-hotspot.hs-instagram-360:focus-visible span,
-.ecosystem-hotspot.hs-instagram-360.is-active span{
-  opacity:1;
-  transform:translate(-50%,-50%) translateZ(75px) scale(1);
+.ecosystem-hotspot.hs-instagram-360:focus-visible span{
+  transform:translateZ(70px) scale(1.42) rotateX(0);
 }
-.ecosystem-hotspot.hs-instagram-360 .instagram-glyph{width:20px;height:20px;color:#a65b86;margin-bottom:1px}
-@media(max-width:640px){
-  .ecosystem-hotspot.hs-instagram-360 span{
-    width:min(188px,calc(100vw - 38px));
-    min-height:72px;
-    padding:10px 12px;
-  }
-}
-
+.ecosystem-hotspot.hs-instagram-360 .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
