@@ -1,475 +1,1121 @@
-<!DOCTYPE html>
-<html lang="es" style="scroll-behavior: smooth;">
+<!doctype html>
+<html lang="es">
 <head>
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PXFZKWMN');</script>
-<!-- End Google Tag Manager -->
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3RSJ5SW9WS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PXFZKWMN');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3RSJ5SW9WS"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3RSJ5SW9WS');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Bot-On — Tu operación, en otro nivel</title>
+  <meta name="description" content="Automatiza la atención por WhatsApp e Instagram, organiza pedidos y conecta tu operación con CRM, logística y ERP. Conoce el ecosistema Bot-On.">
+  <link rel="canonical" href="https://bot-on.online/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bot-On — Tu operación, en otro nivel">
+  <meta property="og:description" content="Inteligencia artificial para atender, vender y organizar tu operación comercial.">
+  <meta property="og:url" content="https://bot-on.online/">
+  <meta property="og:image" content="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png">
+  <meta property="og:image:alt" content="Bot-On, inteligencia artificial y automatización comercial para empresas">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101517'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='43' font-weight='700' text-anchor='middle' fill='%23c3c9cf'%3EO%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Meta Pixel -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1527264716117584');fbq('track','PageView');</script>
+  <style>
+:root{--bg:#f4f6f5;--panel:#fff;--panel2:#e9efec;--line:rgba(17,32,29,.12);--text:#14211e;--muted:#5d6c67;--mint:#7b858f;--mint2:#aeb6bf;--night:#091311;--night2:#101d1a;--nightText:#f2f7f5;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;background-image:linear-gradient(rgba(16,40,34,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(16,40,34,.04) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;font-size:11px;color:var(--mint)}.muted{color:var(--muted)}.accent{color:var(--mint)}.section{padding:112px 0;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:20px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--mint)}.section-head{max-width:720px;margin-bottom:48px}.section-head h2{font-size:clamp(34px,5vw,58px);line-height:1.06;letter-spacing:-.055em;margin:0 0 18px;font-weight:800}.section-head p{font-size:17px;max-width:600px;color:var(--muted);margin:0}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--mint2),#c1c7ce);z-index:1000}
+.nav{position:fixed;z-index:100;top:0;left:0;right:0;border-bottom:1px solid rgba(255,255,255,.12);transition:background .3s,border-color .3s,padding .3s;padding:18px 0;color:#f4faf7}.nav.scrolled{background:rgba(248,250,249,.94);backdrop-filter:blur(16px);border-color:var(--line);padding:12px 0;color:var(--text)}.nav-inner{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.06em}.brand img{width:34px;height:34px;border-radius:50%;border:1px solid rgba(178,186,194,.5)}.brand-mark{color:#b2bac2}.nav.scrolled .brand-mark{color:var(--mint)}.nav-links{display:flex;align-items:center;gap:32px;font-size:13px;color:inherit;opacity:.9}.nav-links a:not(.btn):hover{color:#bdc4cb}.nav.scrolled .nav-links a:not(.btn):hover{color:var(--mint)}.menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:12px;padding:9px 12px}.nav.scrolled .menu-toggle{border-color:var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;border:1px solid transparent;border-radius:999px;padding:14px 21px;font-size:13px;font-weight:800;transition:transform .25s,border-color .25s,background .25s;cursor:pointer;min-height:46px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#b2bac2;color:#06251c;box-shadow:0 5px 20px rgba(123,133,143,.14)}.btn-primary:hover{background:#d2d7dc}.btn-ghost{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#f5faf8}.btn-ghost:hover{border-color:#bdc4cb;background:rgba(255,255,255,.1)}.nav.scrolled .btn-ghost{border-color:var(--line);color:var(--text);background:#fff}.arrow{font-size:17px;line-height:1}
+.hero{min-height:760px;padding:165px 0 90px;display:flex;align-items:center;position:relative;isolation:isolate;background:var(--night);color:var(--nightText);overflow:hidden}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 78% 42%,rgba(25,164,132,.19),transparent 42%),linear-gradient(115deg,#091311 0%,#0c1916 65%,#10231e 100%)}.hero:after{content:"";position:absolute;width:620px;height:620px;right:-230px;top:10px;border-radius:50%;background:radial-gradient(circle,rgba(22,201,165,.12),rgba(22,201,165,.025) 45%,transparent 70%);z-index:-1;filter:blur(10px)}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:60px;align-items:center}.hero h1{font-size:clamp(52px,7vw,86px);line-height:.99;letter-spacing:-.075em;margin:0 0 26px;font-weight:800;max-width:720px}.hero h1 span{color:#b2bac2;display:block}.hero-copy{font-size:18px;color:#b5c4be;max-width:570px;margin:0 0 32px}.hero-actions{display:flex;flex-wrap:wrap;gap:13px}.hero-note{display:flex;align-items:center;gap:12px;margin-top:32px;color:#a3b4ad;font-size:12px}.pulse{width:7px;height:7px;border-radius:50%;background:#b2bac2;box-shadow:0 0 0 6px rgba(178,186,194,.1)}
+.visual-stage{position:relative;min-height:500px;display:grid;place-items:center}.orbit{position:absolute;width:450px;height:450px;border:1px solid rgba(178,186,194,.15);border-radius:50%;animation:spin 52s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#b2bac2;box-shadow:0 0 16px #b2bac2}.orbit:before{top:52px;left:76px}.orbit:after{bottom:70px;right:36px;width:5px;height:5px}.orbit-two{width:350px;height:350px;border-style:dashed;opacity:.35;animation-direction:reverse;animation-duration:68s}.phone{width:min(310px,78%);height:455px;border:1px solid rgba(210,255,244,.22);border-radius:30px;background:linear-gradient(145deg,#172522,#0b1210 70%);padding:12px;position:relative;z-index:2;box-shadow:0 28px 70px rgba(0,0,0,.38);transform:rotate(-4deg)}.phone-screen{height:100%;border-radius:22px;overflow:hidden;background:#0c1512;position:relative}.phone-top{height:52px;background:#10201b;display:flex;align-items:center;padding:0 14px;gap:9px;border-bottom:1px solid rgba(255,255,255,.06)}.phone-top img{width:27px;height:27px;border-radius:50%}.phone-top strong{font-size:10px;display:block}.phone-top small{font-size:9px;color:#b2bac2}.chat{padding:16px 12px;display:flex;flex-direction:column;gap:12px}.bubble{font-size:10px;line-height:1.5;padding:11px 12px;border-radius:13px;max-width:88%;background:#1b2924;color:#e1eee8}.bubble.out{align-self:flex-end;background:#4d5863;color:#eafff8;border-bottom-right-radius:4px}.bubble.in{border-bottom-left-radius:4px}.bubble-label{font-family:"DM Mono";font-size:8px;color:#b2bac2;margin-bottom:5px;display:block}.typing{display:flex;gap:4px;padding:10px 12px;background:#1b2924;border-radius:14px;width:max-content}.typing i{width:4px;height:4px;border-radius:50%;background:#9db5ae;animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}.float-card{position:absolute;z-index:3;background:rgba(17,32,28,.94);border:1px solid rgba(178,186,194,.25);backdrop-filter:blur(12px);border-radius:14px;padding:14px 16px;box-shadow:0 16px 38px rgba(0,0,0,.24)}.float-card.one{left:-6px;top:80px}.float-card.two{right:-15px;bottom:74px}.float-card strong{display:block;font-size:13px;color:#f3faf6}.float-card small{font-size:10px;color:#aabbb3}.mini-icon{color:#b2bac2;font-size:17px;margin-bottom:5px}
+.ticker{border-block:1px solid rgba(255,255,255,.1);background:#101c18;overflow:hidden;color:#eaf3ee}.ticker-track{display:flex;gap:48px;align-items:center;width:max-content;padding:20px 0;animation:marquee 42s linear infinite}.ticker span{font-family:"DM Mono";font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#b0c0b8;white-space:nowrap}.ticker b{color:#b2bac2;font-weight:400;margin-right:12px}
+.manifesto{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px;align-items:start}.manifesto .section-head{margin:0}.manifesto-copy{font-size:clamp(24px,3.4vw,41px);line-height:1.25;letter-spacing:-.045em;color:#17231f}.manifesto-copy em{font-style:normal;color:#84938d}
+.feature-list{border-top:1px solid var(--line)}.feature{display:grid;grid-template-columns:70px 1fr 1fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start;transition:padding .25s}.feature:hover{padding-left:8px}.feature-num{font-family:"DM Mono";font-size:12px;color:var(--mint);padding-top:7px}.feature h3{font-size:22px;letter-spacing:-.04em;margin:0}.feature p{font-size:14px;color:var(--muted);margin:3px 0 0;max-width:430px}
+.showcase{background:#eaf0ed}.showcase-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.show-card{grid-column:span 4;min-height:350px;padding:28px;border:1px solid rgba(17,32,29,.1);border-radius:16px;background:#fff;position:relative;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}.show-card:hover{transform:translateY(-5px);border-color:rgba(123,133,143,.3);box-shadow:0 14px 36px rgba(16,44,35,.08)}.show-card.wide{grid-column:span 7}.show-card.tall{grid-column:span 5}.card-index{font-family:"DM Mono";font-size:10px;color:var(--mint)}.show-card h3{font-size:25px;letter-spacing:-.05em;margin:14px 0 9px}.show-card p{font-size:13px;color:var(--muted);max-width:360px;margin:0}.card-visual{position:absolute;left:20px;right:20px;bottom:18px;height:145px;border-radius:12px;overflow:hidden;background:#0d1915;border:1px solid rgba(17,32,29,.08)}.card-visual video{width:100%;height:100%;object-fit:cover;opacity:.9}.card-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,14,.2),transparent 70%);pointer-events:none}.visual-dashboard{position:absolute;inset:0;padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.metric{border:1px solid rgba(178,186,194,.18);border-radius:8px;background:rgba(18,36,30,.8);padding:10px}.metric small{display:block;color:#b1c5bc;font-size:8px}.metric strong{font-size:18px;color:#b2bac2}.bars{grid-column:1/-1;display:flex;align-items:end;gap:7px;padding:0 8px 4px}.bars i{display:block;flex:1;background:linear-gradient(0deg,#747e88,#b2bac2);border-radius:4px 4px 0 0;opacity:.8}.flow{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px}.flow-node{border:1px solid rgba(178,186,194,.3);background:#10201b;padding:12px;border-radius:9px;font-size:9px;text-align:center;color:#e4f6ee}.flow-arrow{color:#b2bac2}
+.industries{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.industry{padding:24px 20px;border:1px solid var(--line);border-radius:14px;background:#fff;min-height:175px;transition:transform .25s,border-color .25s,box-shadow .25s}.industry:hover{border-color:rgba(123,133,143,.28);transform:translateY(-4px);box-shadow:0 10px 28px rgba(16,44,35,.06)}.industry .icon{font-size:21px;color:var(--mint)}.industry h3{font-size:16px;margin:18px 0 7px}.industry p{font-size:12px;color:var(--muted);margin:0}
+.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}.workflow:before{content:"";position:absolute;top:27px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--mint),transparent);opacity:.35}.step{position:relative;padding:0 22px 0 0}.step-dot{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(123,133,143,.32);background:#fff;color:var(--mint);font-family:"DM Mono";font-size:12px;position:relative;z-index:1}.step h3{font-size:17px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);max-width:230px;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:42px;border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(130deg,#0c1915,#13231e);color:#eff7f2}.about h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.06em;margin:0 0 20px}.about p{font-size:14px;color:#b5c5bd}.about-note{padding:22px;border-left:2px solid #b2bac2;background:rgba(178,186,194,.07);font-size:12px;color:#d2e0d9;margin-top:22px}.about-visual{min-height:280px;position:relative;display:grid;place-items:center}.core{width:180px;height:180px;border-radius:50%;border:1px solid rgba(178,186,194,.38);display:grid;place-items:center;position:relative;box-shadow:0 0 60px rgba(178,186,194,.1),inset 0 0 35px rgba(178,186,194,.07)}.core:before,.core:after{content:"";position:absolute;inset:-25px;border:1px solid rgba(178,186,194,.16);border-radius:50%;animation:spin 55s linear infinite}.core:after{inset:-50px;border-style:dashed;animation-direction:reverse;animation-duration:75s}.core img{width:78px;height:78px;border-radius:50%}.core-label{position:absolute;bottom:16px;font-family:"DM Mono";font-size:9px;letter-spacing:.15em;color:#b2bac2}
+.cta{padding:105px 0;text-align:center;position:relative;overflow:hidden;background:#e8efeb}.cta .wrap{position:relative}.cta h2{font-size:clamp(40px,7vw,74px);letter-spacing:-.07em;line-height:1.02;max-width:850px;margin:0 auto 22px}.cta p{color:var(--muted);max-width:560px;margin:0 auto 30px}.cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.footer{border-top:1px solid rgba(255,255,255,.1);padding:48px 0 26px;background:#091310;color:#edf5f0}.footer p,.footer a{font-size:12px;color:#a9b9b1}.footer a:hover{color:#b2bac2}.footer h4{font-size:12px;color:#e8f0ed;margin:0 0 14px}.footer-links{display:grid;gap:10px}.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:20px;font-size:10px;color:#a9b9b1}.footer-bottom a{font-size:10px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.1s}.delay-2{transition-delay:.18s}.delay-3{transition-delay:.26s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -9px}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(178,186,194,0)}}@keyframes marquee{to{transform:translateX(-50%)}}@keyframes dot{0%,80%,100%{transform:translateY(0);opacity:.5}40%{transform:translateY(-4px);opacity:1}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero{padding-top:145px}.hero-copy{max-width:650px}.visual-stage{min-height:470px}.manifesto{grid-template-columns:1fr;gap:28px}.show-card,.show-card.wide,.show-card.tall{grid-column:span 6}.industries{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:20px}.about-visual{min-height:230px}.workflow{grid-template-columns:repeat(2,1fr);gap:35px}.workflow:before{display:none}}
+@media(max-width:640px){.wrap{width:min(var(--max),calc(100% - 36px))}.section{padding:78px 0}.nav-links{display:none;position:absolute;top:65px;left:18px;right:18px;padding:20px;background:#10201b;border:1px solid rgba(255,255,255,.15);border-radius:14px;flex-direction:column;align-items:stretch;gap:18px;color:#f4faf7}.nav.scrolled .nav-links{background:#fff;border-color:var(--line);color:var(--text)}.nav-links.open{display:flex}.nav-links .btn{width:100%}.menu-toggle{display:block}.hero{min-height:0;padding:125px 0 62px}.hero h1{font-size:clamp(46px,13.5vw,66px)}.hero-copy{font-size:15px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.visual-stage{min-height:400px;transform:scale(.9);margin:-10px -20px}.orbit{width:330px;height:330px}.orbit-two{width:260px;height:260px}.phone{height:390px;width:255px}.float-card.one{left:0;top:42px}.float-card.two{right:0;bottom:35px}.section-head{margin-bottom:34px}.section-head p{font-size:15px}.feature{grid-template-columns:34px 1fr;gap:12px;padding:23px 0}.feature p{grid-column:2}.feature h3{font-size:19px}.showcase-grid{display:block}.show-card,.show-card.wide,.show-card.tall{min-height:330px;margin-bottom:14px}.industries{grid-template-columns:1fr 1fr;gap:9px}.industry{padding:17px 13px;min-height:165px}.workflow{grid-template-columns:1fr 1fr;gap:28px 18px}.step{padding:0}.step p{font-size:12px}.about{padding:25px 20px}.about-visual{min-height:205px}.core{width:145px;height:145px}.cta{padding:76px 0}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column}.ticker-track{gap:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+html,body{max-width:100%;overflow-x:clip}@supports not (overflow:clip){body{overflow-x:hidden}}.ticker{overflow:clip;contain:paint}.ticker-track{will-change:transform}:where(a,button,[role="button"],input,select,textarea,video):focus-visible{outline:2px solid #8e98a2;outline-offset:4px;border-radius:6px}.btn{min-height:44px}.eyebrow{font-size:11px;line-height:1.5}.footer p,.footer a{font-size:13px;line-height:1.65}.footer-bottom,.footer-bottom a{font-size:12px;line-height:1.6}.bubble-label,.metric small{font-size:10px}.flow-node{font-size:11px}.ticker span{font-size:11px}.phone-top strong,.phone-top small,.bubble,.bubble-label,.float-card small,.card-index,.metric small,.core-label{font-size:11px}
 
-  gtag('config', 'G-3RSJ5SW9WS');
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot-On | Automatización de WhatsApp con IA</title>
-    <meta name="description" content="Bot-On automatiza la atención comercial por WhatsApp con inteligencia artificial. Responde consultas, cotiza productos y servicios, registra pedidos en un CRM y recibe comprobantes de pago para revisión humana.">
-    
-<!-- Datos estructurados de la organización Bot-On -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://bot-on.online/#organization",
-  "name": "Bot-On",
-  "alternateName": "Bot-On",
-  "url": "https://bot-on.online/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png"
-  },
-  "description": "Emprendimiento colombiano de automatización comercial por WhatsApp con inteligencia artificial para atender consultas, cotizar, registrar pedidos en un CRM y recibir comprobantes de pago para revisión humana.",
-  "sameAs": [
-    "https://www.instagram.com/botonhub/"
-  ]
+/* HÍBRIDA BOT-ON — base clara Mymind + acentos tecnológicos */
+:root{--bg:#fff;--panel:#fff;--panel2:#f5f5f5;--line:rgba(17,17,17,.11);--text:#111;--muted:#707070;--mint:#7b858f;--mint2:#aeb6bf;--night:#101715;--night2:#17211e;--nightText:#f7faf8;--max:1200px}
+body{background:#fff;color:#111;font-family:Inter,system-ui,sans-serif}
+body:before{opacity:.045;background-image:linear-gradient(rgba(17,17,17,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(17,17,17,.08) 1px,transparent 1px);background-size:88px 88px}
+.mono{color:#7b858f}
+.section{padding:112px 0}
+.nav{color:#111;background:rgba(255,255,255,.9);border-bottom:1px solid rgba(17,17,17,.08);backdrop-filter:blur(16px);padding:15px 0}
+.nav.scrolled{background:rgba(255,255,255,.96);border-color:var(--line);padding:12px 0}
+.nav .brand-mark{color:#7b858f}
+.nav-links a:not(.btn):hover,.nav.scrolled .nav-links a:not(.btn):hover{color:#7b858f}
+.menu-toggle,.nav.scrolled .menu-toggle{border-color:var(--line);color:#111}
+.btn{border-radius:10px;font-weight:650}
+.btn-primary{background:#7b858f;color:#fff;box-shadow:none}
+.btn-primary:hover{background:#626c77}
+.btn-ghost{border-color:rgba(17,17,17,.18);background:#fff;color:#111}
+.btn-ghost:hover{border-color:#7b858f;background:#f5faf8}
+.hero{min-height:730px;padding:155px 0 76px;background:#fff;color:#111}
+.hero:before{background:radial-gradient(ellipse at 83% 45%,rgba(123,133,143,.07),transparent 42%),linear-gradient(120deg,#fff 0%,#fff 60%,#f5f8f6 100%)}
+.hero:after{display:none}
+.hero h1{font-weight:700;letter-spacing:-.07em}
+.hero h1 span{color:#7b858f}
+.hero-copy{color:#626b67}
+.hero-note{color:#707a75}
+.pulse{background:#7b858f;box-shadow:0 0 0 5px rgba(123,133,143,.1)}
+.visual-stage{min-height:500px;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(18,168,140,.22),transparent 56%),linear-gradient(145deg,#111a17,#080e0c);border:1px solid #1e302a}
+.visual-stage:before{content:"BOT-ON / INTELLIGENCE IN MOTION";position:absolute;top:24px;left:26px;font:10px "DM Mono",monospace;letter-spacing:.15em;color:#929ba3}
+.orbit{border-color:rgba(178,186,194,.2)}
+.phone{transform:rotate(-3deg);box-shadow:0 28px 70px rgba(0,0,0,.45)}
+.float-card{box-shadow:0 14px 35px rgba(0,0,0,.24)}
+.ticker{background:#f5f7f6;border-block:1px solid rgba(17,17,17,.08);color:#111}
+.ticker-track{padding:18px 0;animation-duration:52s}
+.ticker span{color:#4c5752}
+.ticker b{color:#7b858f}
+.manifesto-copy{color:#111}
+.manifesto-copy em{color:#737d78}
+.feature{transition:padding .25s,border-color .25s}
+.feature:hover{border-color:rgba(123,133,143,.3)}
+.showcase{background:#f5f5f5}
+.show-card{border-radius:12px;box-shadow:none}
+.show-card:hover{box-shadow:0 12px 28px rgba(17,17,17,.06)}
+.industry{border-radius:10px;box-shadow:none}
+.industry:hover{box-shadow:0 8px 22px rgba(17,17,17,.05)}
+.step-dot{border-radius:12px}
+.about{background:linear-gradient(135deg,#101715,#17231f);border:0;border-radius:16px}
+.cta{background:#f5f5f5}
+.cta .eyebrow{justify-content:center}
+.cta .btn-ghost{background:#fff}
+.footer{background:#101715}
+.footer .brand-mark{color:#bdc4cb}
+.nav-links{gap:28px}
+@media(max-width:640px){
+ .hero{padding-top:112px}
+ .visual-stage{min-height:390px;border-radius:20px;margin-inline:-4px}
+ .visual-stage:before{top:16px;left:18px;font-size:8px}
+ .nav-links{background:#fff;border:1px solid var(--line);box-shadow:0 14px 32px rgba(17,17,17,.08);color:#111}
+ .nav.scrolled .nav-links{background:#fff}
 }
-</script>
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.orbit,.orbit-two,.core:before,.core:after{animation:none}}
 
-    <!-- Google Fonts: Plus Jakarta Sans -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome para Íconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS Estático y Seguro -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
-    
-</script>
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        
-        /* Colores Corporativos Bot-On */
-        .text-brand-500 { color: #14b8a6; }
-        .text-brand-600 { color: #0d9488; }
-        .text-brand-700 { color: #0f766e; }
-        .bg-brand-50 { background-color: #f0fdfa; }
-        .bg-brand-100 { background-color: #ccfbf1; }
-        .bg-brand-200 { background-color: #99f6e4; }
-        .bg-brand-500 { background-color: #14b8a6; }
-        .bg-brand-600 { background-color: #0d9488; }
-        .bg-brand-700 { background-color: #0f766e; }
-        .border-brand-100 { border-color: #ccfbf1; }
-        .border-brand-200 { border-color: #99f6e4; }
-        .border-brand-500 { border-color: #14b8a6; }
-        .hover\:text-brand-600:hover { color: #0d9488; }
-        .hover\:bg-brand-600:hover { background-color: #0d9488; }
-        .hover\:bg-brand-700:hover { background-color: #0f766e; }
-        .hover\:border-brand-200:hover { border-color: #99f6e4; }
-        /* Estilos Especiales */
-        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(226, 232, 240, 0.8); }
-        .gradient-text { background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero-bg { background: radial-gradient(circle at top right, #f0fdfa 0%, #ffffff 100%); }
-        .shadow-soft { box-shadow: 0 20px 40px -15px rgba(13, 148, 136, 0.1); }
-        
-        /* Animaciones */
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
-        }
-        .animate-float { animation: float 6s ease-in-out infinite; }
-        @keyframes blob {
-            0% { transform: translate(0px, 0px) scale(1); }
-            33% { transform: translate(30px, -50px) scale(1.1); }
-            66% { transform: translate(-20px, 20px) scale(0.9); }
-            100% { transform: translate(0px, 0px) scale(1); }
-        }
-        .animate-blob { animation: blob 7s infinite; }
-        .animation-delay-2000 { animation-delay: 2s; }
-    </style>
-    <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1527264716117584');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1527264716117584&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  
+/* EXPERIENCIA ESPACIAL — dirección visual inspirada en la referencia Taste */
+.hero{min-height:830px;padding:150px 0 95px;background:#fff;color:#111}
+.hero:before{background:radial-gradient(ellipse at 76% 48%,rgba(76,71,255,.075),transparent 38%),radial-gradient(ellipse at 100% 10%,rgba(75,245,240,.10),transparent 32%),linear-gradient(120deg,#fff 0%,#fff 52%,#f4f5fb 100%)}
+.hero:after{display:none}
+.hero-grid{grid-template-columns:.9fr 1.1fr;gap:28px}
+.hero h1{font-size:clamp(58px,7.1vw,94px);font-weight:750;letter-spacing:-.085em;line-height:.94}
+.hero h1 span{color:#4747ff}
+.hero-copy{color:#62636d;font-size:18px;max-width:510px}
+.hero-note{color:#777984}
+.hero .btn-primary{background:#171717;color:#fff;box-shadow:0 12px 30px rgba(17,17,17,.12)}
+.hero .btn-primary:hover{background:#4747ff}
+.hero .btn-ghost{border-color:rgba(17,17,17,.16);background:rgba(255,255,255,.72);color:#111}
+.spatial-stage{min-height:610px;overflow:visible;border:0;border-radius:0;background:transparent;isolation:isolate}
+.spatial-stage:before{content:"";position:absolute;inset:7% 2%;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.1),rgba(235,238,248,.16) 48%,transparent 72%);z-index:-2}
+.spatial-halo{position:absolute;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,rgba(71,71,255,.06),rgba(75,245,240,.08) 45%,transparent 72%);filter:blur(12px);animation:haloBreathe 7s ease-in-out infinite}
+.spatial-stage .orbit{width:480px;height:480px;border:1px solid rgba(71,71,255,.13);animation:spin 70s linear infinite}
+.spatial-stage .orbit:before,.spatial-stage .orbit:after{background:#4747ff;box-shadow:0 0 18px rgba(71,71,255,.55)}
+.spatial-stage .orbit-b{width:390px;height:390px;border:1px solid rgba(17,17,17,.09);animation-direction:reverse;animation-duration:90s}
+.spatial-stage .orbit-c{width:570px;height:570px;border:1px dashed rgba(17,17,17,.08);animation-duration:110s}
+.spatial-core{position:relative;width:230px;height:230px;display:grid;place-items:center;z-index:3;filter:drop-shadow(0 35px 45px rgba(71,71,255,.18));animation:coreFloat 6s ease-in-out infinite}
+.core-glass{width:174px;height:174px;border-radius:42% 58% 55% 45% / 45% 42% 58% 55%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#fff;background:radial-gradient(circle at 32% 25%,#fff 0%,#a6a5ff 8%,#6966ff 27%,#4747ff 48%,#1b1c65 76%,#0d1036 100%);box-shadow:inset -16px -18px 35px rgba(0,0,0,.25),inset 10px 10px 22px rgba(255,255,255,.6),0 0 65px rgba(71,71,255,.2);transform:rotate(-12deg);animation:morphCore 12s ease-in-out infinite}
+.core-symbol{font-size:76px;line-height:1;font-weight:400;text-shadow:0 4px 15px rgba(0,0,0,.2)}
+.core-caption{font:9px "DM Mono",monospace;letter-spacing:.22em}
+.core-glow{position:absolute;inset:20px;border-radius:50%;border:1px solid rgba(255,255,255,.42);transform:rotateX(68deg) rotateZ(-20deg);box-shadow:0 0 35px rgba(71,71,255,.15)}
+.spatial-panel{position:absolute;z-index:5;width:220px;padding:16px 17px;border:1px solid rgba(255,255,255,.85);border-radius:15px;background:rgba(255,255,255,.84);backdrop-filter:blur(18px);box-shadow:0 20px 55px rgba(31,35,75,.10),0 2px 8px rgba(31,35,75,.04);animation:panelFloat 7s ease-in-out infinite}
+.panel-kicker{display:block;font:9px "DM Mono",monospace;letter-spacing:.12em;color:#858694;margin-bottom:10px}
+.panel-head{display:flex;align-items:center;gap:8px;font-size:12px;color:#171821}
+.panel-head b{font-weight:700}
+.panel-dot{width:7px;height:7px;border-radius:50%;background:#aeb6bf;box-shadow:0 0 0 4px rgba(23,184,138,.1)}
+.panel-status{margin-left:auto;font:8px "DM Mono",monospace;color:#747e88}
+.panel-message,.panel-reply{font-size:10px;padding:8px 10px;border-radius:8px;margin-top:9px;background:#f2f3f8;color:#525461}
+.panel-reply{margin-left:22px;background:#e8e8ff;color:#3532b9}
+.panel-foot{font-size:9px;color:#858694;margin-top:10px}
+.panel-chat{top:7%;left:0;transform:rotate(-5deg);animation-delay:-1s}
+.panel-orders{top:9%;right:0;transform:rotate(5deg);animation-delay:-3s}
+.panel-count{margin-left:auto;color:#4747ff;font-size:16px;font-weight:800}
+.panel-line{display:flex;align-items:center;gap:7px;font-size:9px;color:#666875;margin-top:10px}
+.panel-line i{width:6px;height:6px;border-radius:50%;background:#aeb6bf}
+.panel-line strong{margin-left:auto;color:#747e88;font-size:8px}
+.panel-crm{bottom:8%;left:3%;transform:rotate(4deg);animation-delay:-2s}
+.crm-bars{height:45px;display:flex;align-items:end;gap:7px;margin-top:10px}
+.crm-bars i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#8c8aff,#4747ff)}
+.crm-bars i:nth-child(1){height:30%}.crm-bars i:nth-child(2){height:50%}.crm-bars i:nth-child(3){height:42%}.crm-bars i:nth-child(4){height:68%}.crm-bars i:nth-child(5){height:56%}.crm-bars i:nth-child(6){height:82%}.crm-bars i:nth-child(7){height:100%}
+.panel-erp{bottom:8%;right:0;transform:rotate(-4deg);animation-delay:-4s}
+.erp-check{margin-left:auto;color:#9aa3ac;font-size:16px}
+.erp-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:13px}
+.erp-tags span{padding:5px 7px;border-radius:6px;background:#f1f2f7;color:#626473;font-size:8px}
+.spatial-label{position:absolute;bottom:0;left:50%;transform:translateX(-50%);white-space:nowrap;font:9px "DM Mono",monospace;letter-spacing:.17em;color:#858694}
+.ticker{background:#111;color:#fff;border:0}
+.ticker span{color:#d2d2d8}.ticker b{color:#8d8aff}
+@keyframes haloBreathe{50%{transform:scale(1.12);opacity:.65}}
+@keyframes coreFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+@keyframes morphCore{0%,100%{border-radius:42% 58% 55% 45% / 45% 42% 58% 55%}50%{border-radius:58% 42% 43% 57% / 54% 58% 42% 46%}}
+@keyframes panelFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:0}.hero{padding-top:135px}.spatial-stage{min-height:600px;margin-top:12px}}
+@media(max-width:640px){.hero{padding:115px 0 55px}.hero h1{font-size:clamp(48px,13vw,70px)}.spatial-stage{min-height:470px;transform:scale(.88);margin:-5px -34px -15px}.spatial-stage .orbit{width:350px;height:350px}.spatial-stage .orbit-b{width:290px;height:290px}.spatial-stage .orbit-c{width:410px;height:410px}.spatial-core{width:175px;height:175px}.core-glass{width:130px;height:130px}.core-symbol{font-size:58px}.spatial-panel{width:176px;padding:12px}.panel-chat{top:2%;left:0}.panel-orders{top:3%;right:0}.panel-crm{bottom:3%;left:0}.panel-erp{bottom:3%;right:0}.spatial-label{bottom:-7px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){.spatial-halo,.spatial-core,.core-glass,.spatial-panel{animation:none!important}}
+
+
+/* Cerebro de referencia Taste + lenguaje de materiales plateados */
+.hero h1 span{color:#171717!important}
+.hero .mono,.hero .eyebrow{color:#73777b}
+.spatial-halo{background:radial-gradient(circle,rgba(190,195,201,.25),rgba(228,230,233,.22) 48%,transparent 72%)}
+.spatial-stage .orbit{border-color:rgba(154,160,166,.24)}
+.spatial-stage .orbit:before,.spatial-stage .orbit:after{background:linear-gradient(135deg,#f4f5f6,#9da3a9);box-shadow:0 0 14px rgba(145,151,158,.35)}
+.spatial-core{width:260px;height:280px;filter:drop-shadow(0 22px 28px rgba(80,80,80,.12));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}
+.brain-art{display:block;width:245px;height:220px;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 18px 24px rgba(40,40,40,.12));animation:brainHover 6.5s ease-in-out infinite}
+.brain-wordmark{font-size:25px;font-weight:750;letter-spacing:-.065em;color:#171717;margin-top:-3px}
+.core-glass,.core-symbol,.core-caption{display:none}
+.core-glow{inset:22px;border-color:rgba(180,185,190,.2);box-shadow:0 0 28px rgba(170,175,180,.12)}
+.spatial-panel{border:1px solid rgba(188,192,197,.72);background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(238,240,242,.9));box-shadow:0 18px 48px rgba(55,60,66,.09),inset 0 1px rgba(255,255,255,.95)}
+.panel-dot,.panel-line i{background:linear-gradient(145deg,#e4e6e8,#92999f);box-shadow:0 0 0 3px rgba(160,166,172,.12)}
+.panel-status,.panel-line strong,.erp-check{color:#727980}
+.panel-reply{background:#e9ebed;color:#42484d}
+.panel-count{color:#606970}
+.crm-bars i{background:linear-gradient(180deg,#d9dcdf,#858d94)}
+.erp-tags span{background:linear-gradient(145deg,#f5f6f7,#e2e5e7);color:#646b71;border:1px solid #d8dcdf}
+.spatial-label{color:#777e84}
+@keyframes brainHover{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@media(max-width:640px){.spatial-core{width:190px;height:215px}.brain-art{width:190px;height:170px}.brain-wordmark{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.brain-art{animation:none!important}}
+
+
+/* Acabado plateado mate cepillado y ecosistema orbital 360 */
+:root{--silver:#aeb4b9;--silver-dark:#727a81;--silver-light:#e5e8ea}
+.hero .mono,.hero .eyebrow,.hero-note,.panel-kicker,.panel-foot,.panel-line,.panel-status,.panel-line strong,.erp-check,.spatial-label,.ticker b,.ticker span{color:#8b9298!important}
+.hero h1 span{color:#171717!important}
+.spatial-stage{perspective:1400px;min-height:760px}
+.spatial-halo{background:radial-gradient(circle,rgba(190,195,201,.25),rgba(228,230,233,.2) 48%,transparent 72%)}
+.spatial-stage .orbit{border-color:rgba(150,157,164,.28);animation:spin 24s linear infinite}
+.spatial-stage .orbit-b{animation:spinReverse 31s linear infinite}
+.spatial-stage .orbit-c{animation:spin 39s linear infinite}
+.spatial-stage .orbit:before,.spatial-stage .orbit:after{background:linear-gradient(145deg,#f5f6f7 0%,#b8bec3 40%,#858d94 70%,#e6e8e9 100%);box-shadow:0 0 12px rgba(145,151,158,.25)}
+.brain-core{width:250px;height:290px;z-index:8;animation:brainCoreFloat 5s ease-in-out infinite}
+.brain-art{width:255px;height:210px;object-fit:contain;filter:drop-shadow(0 16px 14px rgba(60,60,60,.13));animation:brainHover 6s ease-in-out infinite}
+.brain-wordmark{color:#171717!important;font-size:29px;margin-top:-2px}
+.spatial-panel{background:linear-gradient(135deg,#f8f9fa 0%,#e1e4e6 22%,#f4f5f6 45%,#cbd0d4 70%,#f7f8f8 100%);border:1px solid #c3c8cc;box-shadow:0 18px 44px rgba(60,65,70,.13),inset 0 1px 1px rgba(255,255,255,.98);color:#343a3f}
+.spatial-panel:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.17;background:repeating-linear-gradient(102deg,transparent 0 2px,rgba(90,98,105,.12) 3px,transparent 4px)}
+.panel-head,.panel-head b{color:#3f464c!important}
+.panel-dot,.panel-line i{background:linear-gradient(145deg,#f5f6f7,#8d969d)!important;box-shadow:0 0 0 3px rgba(150,157,164,.13)!important}
+.panel-status,.panel-line strong,.erp-check,.panel-count{color:#737b82!important}
+.panel-message,.panel-reply,.erp-tags span{background:linear-gradient(135deg,#f7f8f8,#dfe3e5)!important;color:#555d63!important;border:1px solid #d0d5d8}
+.crm-bars i{background:linear-gradient(180deg,#e5e8ea,#929ba2)!important}
+.feature-orbit{position:absolute;inset:0;z-index:6;transform-style:preserve-3d;animation:spin 42s linear infinite}
+.feature-orbit:hover{animation-play-state:paused}
+.orbit-card{left:50%;top:50%;width:205px;min-height:112px;transform-origin:center center;animation:none!important;transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s,filter .55s;cursor:default}
+.orbit-card:nth-child(1){transform:translate(-50%,-50%) rotate(0deg) translateY(-300px) rotate(0deg)}
+.orbit-card:nth-child(2){transform:translate(-50%,-50%) rotate(45deg) translateY(-300px) rotate(-45deg)}
+.orbit-card:nth-child(3){transform:translate(-50%,-50%) rotate(90deg) translateY(-300px) rotate(-90deg)}
+.orbit-card:nth-child(4){transform:translate(-50%,-50%) rotate(135deg) translateY(-300px) rotate(-135deg)}
+.orbit-card:nth-child(5){transform:translate(-50%,-50%) rotate(180deg) translateY(-300px) rotate(-180deg)}
+.orbit-card:nth-child(6){transform:translate(-50%,-50%) rotate(225deg) translateY(-300px) rotate(-225deg)}
+.orbit-card:nth-child(7){transform:translate(-50%,-50%) rotate(270deg) translateY(-300px) rotate(-270deg)}
+.orbit-card:nth-child(8){transform:translate(-50%,-50%) rotate(315deg) translateY(-300px) rotate(-315deg)}
+.feature-orbit:hover .orbit-card{filter:saturate(.8)}
+.orbit-card:hover{z-index:20;transform:translate(-50%,-50%) scale(1.18)!important;box-shadow:0 28px 65px rgba(50,55,60,.24);filter:none}
+.spatial-stage .panel-chat,.spatial-stage .panel-orders,.spatial-stage .panel-crm,.spatial-stage .panel-erp{display:none}
+@keyframes spinReverse{to{transform:rotate(-360deg)}}
+@keyframes brainCoreFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes brainHover{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(1deg)}}
+@media(max-width:900px){.spatial-stage{min-height:700px}.orbit-card{width:185px}.orbit-card:nth-child(n){transform:translate(-50%,-50%) rotate(calc(var(--i)*45deg)) translateY(-260px) rotate(calc(var(--i)*-45deg))}}
+@media(max-width:640px){.spatial-stage{min-height:660px;transform:none;margin:0 -18px}.spatial-stage .orbit{width:330px;height:330px}.spatial-stage .orbit-b{width:275px;height:275px}.spatial-stage .orbit-c{width:390px;height:390px}.brain-core{width:170px;height:210px}.brain-art{width:175px;height:150px}.brain-wordmark{font-size:22px}.feature-orbit{animation-duration:55s}.orbit-card{width:145px;min-height:100px;padding:10px}.orbit-card:nth-child(1){transform:translate(-50%,-50%) rotate(0deg) translateY(-235px) rotate(0deg)}.orbit-card:nth-child(2){transform:translate(-50%,-50%) rotate(45deg) translateY(-235px) rotate(-45deg)}.orbit-card:nth-child(3){transform:translate(-50%,-50%) rotate(90deg) translateY(-235px) rotate(-90deg)}.orbit-card:nth-child(4){transform:translate(-50%,-50%) rotate(135deg) translateY(-235px) rotate(-135deg)}.orbit-card:nth-child(5){transform:translate(-50%,-50%) rotate(180deg) translateY(-235px) rotate(-180deg)}.orbit-card:nth-child(6){transform:translate(-50%,-50%) rotate(225deg) translateY(-235px) rotate(-225deg)}.orbit-card:nth-child(7){transform:translate(-50%,-50%) rotate(270deg) translateY(-235px) rotate(-270deg)}.orbit-card:nth-child(8){transform:translate(-50%,-50%) rotate(315deg) translateY(-235px) rotate(-315deg)}.panel-kicker{font-size:7px}.panel-head{font-size:10px}.panel-foot{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.feature-orbit,.spatial-stage .orbit,.brain-core,.brain-art{animation:none!important}}
+
+
+/* Hover: acercamiento en su órbita sin perder la posición */
+.orbit-card:hover{z-index:20;box-shadow:0 28px 65px rgba(50,55,60,.24);filter:none}
+.orbit-card:nth-child(1):hover{transform:translate(-50%,-50%) rotate(0deg) translateY(-300px) rotate(0deg) scale(1.18)}
+.orbit-card:nth-child(2):hover{transform:translate(-50%,-50%) rotate(45deg) translateY(-300px) rotate(-45deg) scale(1.18)}
+.orbit-card:nth-child(3):hover{transform:translate(-50%,-50%) rotate(90deg) translateY(-300px) rotate(-90deg) scale(1.18)}
+.orbit-card:nth-child(4):hover{transform:translate(-50%,-50%) rotate(135deg) translateY(-300px) rotate(-135deg) scale(1.18)}
+.orbit-card:nth-child(5):hover{transform:translate(-50%,-50%) rotate(180deg) translateY(-300px) rotate(-180deg) scale(1.18)}
+.orbit-card:nth-child(6):hover{transform:translate(-50%,-50%) rotate(225deg) translateY(-300px) rotate(-225deg) scale(1.18)}
+.orbit-card:nth-child(7):hover{transform:translate(-50%,-50%) rotate(270deg) translateY(-300px) rotate(-270deg) scale(1.18)}
+.orbit-card:nth-child(8):hover{transform:translate(-50%,-50%) rotate(315deg) translateY(-300px) rotate(-315deg) scale(1.18)}
+@media(max-width:900px){
+.orbit-card:nth-child(1):hover{transform:translate(-50%,-50%) rotate(0deg) translateY(-260px) rotate(0deg) scale(1.16)}
+.orbit-card:nth-child(2):hover{transform:translate(-50%,-50%) rotate(45deg) translateY(-260px) rotate(-45deg) scale(1.16)}
+.orbit-card:nth-child(3):hover{transform:translate(-50%,-50%) rotate(90deg) translateY(-260px) rotate(-90deg) scale(1.16)}
+.orbit-card:nth-child(4):hover{transform:translate(-50%,-50%) rotate(135deg) translateY(-260px) rotate(-135deg) scale(1.16)}
+.orbit-card:nth-child(5):hover{transform:translate(-50%,-50%) rotate(180deg) translateY(-260px) rotate(-180deg) scale(1.16)}
+.orbit-card:nth-child(6):hover{transform:translate(-50%,-50%) rotate(225deg) translateY(-260px) rotate(-225deg) scale(1.16)}
+.orbit-card:nth-child(7):hover{transform:translate(-50%,-50%) rotate(270deg) translateY(-260px) rotate(-270deg) scale(1.16)}
+.orbit-card:nth-child(8):hover{transform:translate(-50%,-50%) rotate(315deg) translateY(-260px) rotate(-315deg) scale(1.16)}
+}
+@media(max-width:640px){
+.orbit-card:nth-child(1):hover{transform:translate(-50%,-50%) rotate(0deg) translateY(-235px) rotate(0deg) scale(1.12)}
+.orbit-card:nth-child(2):hover{transform:translate(-50%,-50%) rotate(45deg) translateY(-235px) rotate(-45deg) scale(1.12)}
+.orbit-card:nth-child(3):hover{transform:translate(-50%,-50%) rotate(90deg) translateY(-235px) rotate(-90deg) scale(1.12)}
+.orbit-card:nth-child(4):hover{transform:translate(-50%,-50%) rotate(135deg) translateY(-235px) rotate(-135deg) scale(1.12)}
+.orbit-card:nth-child(5):hover{transform:translate(-50%,-50%) rotate(180deg) translateY(-235px) rotate(-180deg) scale(1.12)}
+.orbit-card:nth-child(6):hover{transform:translate(-50%,-50%) rotate(225deg) translateY(-235px) rotate(-225deg) scale(1.12)}
+.orbit-card:nth-child(7):hover{transform:translate(-50%,-50%) rotate(270deg) translateY(-235px) rotate(-270deg) scale(1.12)}
+.orbit-card:nth-child(8):hover{transform:translate(-50%,-50%) rotate(315deg) translateY(-235px) rotate(-315deg) scale(1.12)}
+}
+
+
+/* Ecosistema visual original del usuario: órbita 360° + módulos interactivos */
+.ecosystem-visual{width:100%;max-width:760px;margin-inline:auto;position:relative;isolation:isolate}
+.ecosystem-orbit{position:relative;width:100%;aspect-ratio:1578/941;transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d}
+.ecosystem-art{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 24px 42px rgba(30,35,40,.12));user-select:none;-webkit-user-drag:none}
+
+.ecosystem-hotspot{position:absolute;z-index:2;border:0;border-radius:18px;background:transparent;cursor:pointer;padding:0;transform:translate(-50%,-50%);width:18%;height:17%;color:#25282d;perspective:900px}
+.ecosystem-hotspot span{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px;border:1px solid rgba(255,255,255,.95);border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(220,224,229,.93));box-shadow:0 12px 28px rgba(30,35,45,.2),inset 0 1px 0 #fff;opacity:0;transform:translateZ(0) scale(.72) rotateX(18deg);transition:opacity .22s ease,transform .32s cubic-bezier(.2,.8,.2,1);text-align:left;backdrop-filter:blur(12px);pointer-events:none}
+.ecosystem-hotspot b{font-size:clamp(10px,1.05vw,14px);line-height:1.2;color:#34383e}
+.ecosystem-hotspot small{font-size:clamp(8px,.78vw,11px);line-height:1.35;color:#666d75}
+.ecosystem-hotspot:hover,.ecosystem-hotspot:focus-visible{z-index:8}
+.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{opacity:1;transform:translateZ(70px) scale(1.42) rotateX(0);box-shadow:0 24px 55px rgba(20,25,35,.28),inset 0 1px 0 #fff}
+.ecosystem-orbit:has(.ecosystem-hotspot:hover),.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible){animation-play-state:paused}
+.hs-whatsapp{left:36.5%;top:15.5%;width:21%;height:19%}
+.hs-calendar{left:71.5%;top:13.5%;width:18%;height:18%}
+.hs-data{left:22%;top:28%;width:17%;height:15%}
+.hs-orders{left:83%;top:37%;width:20%;height:20%}
+.hs-erp{left:16%;top:47%;width:17%;height:20%}
+.hs-crm{left:78%;top:61%;width:19%;height:18%}
+.hs-pqr{left:28%;top:66%;width:19%;height:18%}
+.hs-payments{left:56%;top:81%;width:20%;height:17%}
+.ecosystem-caption{margin:3px 0 0;text-align:center;color:#858b91;font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.hero .hero-grid{grid-template-columns:.86fr 1.14fr;gap:28px}
+.hero{background:#f8f9fa;color:#17191d}
+.hero:before{background:radial-gradient(ellipse at 78% 44%,rgba(210,216,223,.22),transparent 48%),linear-gradient(120deg,#fff 0%,#f7f8fa 65%,#eef0f3 100%)}
+.hero h1{color:#16191e}.hero h1 span{color:#aeb4bc;background:linear-gradient(105deg,#7c838c,#e0e3e7 48%,#858c95);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-copy{color:#626a73}.hero-note{color:#747b84}.hero .mono{color:#737b84}.hero .eyebrow:before{background:linear-gradient(90deg,#777f89,#d9dde1)}
+.hero .pulse{background:#9da4ad;box-shadow:0 0 0 6px rgba(130,138,148,.12)}
+.hero .btn-primary{background:linear-gradient(135deg,#747c86,#c6cbd1);color:#171b20;box-shadow:0 8px 22px rgba(70,78,88,.15)}
+.hero .btn-primary:hover{background:linear-gradient(135deg,#8b939d,#e0e3e7)}
+.hero .btn-ghost{border-color:#c5c9ce;background:rgba(255,255,255,.72);color:#343a42}
+.hero .btn-ghost:hover{border-color:#858d97;background:#fff}
+@media(max-width:900px){.hero .hero-grid{grid-template-columns:1fr}.ecosystem-visual{max-width:720px}}
+@media(max-width:640px){.ecosystem-visual{width:calc(100% + 24px);margin-left:-12px}.ecosystem-hotspot span{padding:5px;border-radius:8px}.ecosystem-hotspot b{font-size:8px}.ecosystem-hotspot small{font-size:6px}.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{transform:translateZ(40px) scale(1.25)}.ecosystem-caption{font-size:8px}.hero .hero-grid{gap:12px}}
+@media(prefers-reduced-motion:reduce){.ecosystem-orbit{animation:none}.ecosystem-hotspot span{transition:none}}
+
+
+/* Pulido premium: módulos interactivos y sección Nosotros */
+.ecosystem-visual{overflow:visible}
+.ecosystem-orbit{overflow:visible}
+.ecosystem-hotspot{z-index:4}
+.ecosystem-hotspot span{
+  inset:auto;
+  left:50%;top:50%;
+  width:min(268px,calc(100vw - 44px));
+  min-height:124px;
+  max-height:clamp(150px,24vh,220px);
+  padding:18px 20px;
+  gap:9px;
+  border-radius:18px;
+  overflow:auto;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  white-space:normal;
+  transform:translate(-50%,-50%) translateZ(0) scale(.86);
+  transform-origin:center;
+  box-sizing:border-box;
+  opacity:0;
+  pointer-events:none;
+}
+.ecosystem-hotspot b{display:block;font-size:clamp(14px,1.2vw,17px);line-height:1.22;letter-spacing:-.025em;overflow-wrap:anywhere}
+.ecosystem-hotspot small{display:block;font-size:clamp(11px,.9vw,13px);line-height:1.45;overflow-wrap:anywhere}
+.ecosystem-hotspot:hover span,.ecosystem-hotspot:focus-visible span{
+  opacity:1;
+  transform:translate(-50%,-50%) translateZ(75px) scale(1);
+  box-shadow:0 28px 68px rgba(20,25,35,.32),inset 0 1px 0 #fff;
+}
+.ecosystem-hotspot:hover,.ecosystem-hotspot:focus-visible{z-index:20}
+.hs-whatsapp span,.hs-data span,.hs-erp span,.hs-pqr span{left:0;transform:translate(0,-50%) scale(.86)}
+.hs-whatsapp:hover span,.hs-data:hover span,.hs-erp:hover span,.hs-pqr:hover span{transform:translate(0,-50%) translateZ(75px) scale(1)}
+.hs-calendar span,.hs-orders span,.hs-crm span,.hs-payments span{left:auto;right:0;transform:translate(0,-50%) scale(.86)}
+.hs-calendar:hover span,.hs-orders:hover span,.hs-crm:hover span,.hs-payments:hover span{transform:translate(0,-50%) translateZ(75px) scale(1)}
+.ecosystem-hotspot:focus-visible span{outline:2px solid #858d97;outline-offset:4px}
+.about{
+  position:relative;overflow:hidden;
+  grid-template-columns:1.02fr .98fr;
+  gap:clamp(28px,5vw,72px);
+  padding:clamp(28px,5vw,58px);
+  border:1px solid rgba(197,203,211,.38);
+  border-radius:26px;
+  background:
+    radial-gradient(ellipse at 78% 45%,rgba(205,212,220,.18),transparent 45%),
+    linear-gradient(135deg,#171b20 0%,#0d1115 62%,#20262d 100%);
+  box-shadow:0 28px 80px rgba(15,20,26,.14),inset 0 1px 0 rgba(255,255,255,.12);
+}
+.about:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 28%,rgba(255,255,255,.045) 48%,transparent 68%);opacity:.8}
+.about>div{position:relative;z-index:1}
+.about .eyebrow{color:#b8bec6}
+.about .eyebrow:before{background:linear-gradient(90deg,#7d858f,#d9dde2)}
+.about h2{max-width:620px;color:#f4f6f8;font-size:clamp(34px,4.3vw,54px);letter-spacing:-.065em}
+.about p{color:#c0c6cd;max-width:570px;line-height:1.8}
+.about-note{
+  max-width:570px;margin-top:26px;padding:17px 19px;
+  border:1px solid rgba(190,198,208,.22);border-left:2px solid #aeb5bd;
+  border-radius:0 12px 12px 0;background:linear-gradient(110deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  color:#d9dde2;line-height:1.65;backdrop-filter:blur(12px)
+}
+.about-note strong{color:#f4f6f8}
+.about-visual{
+  min-height:390px;position:relative;display:grid;place-items:center;
+  isolation:isolate;border-radius:22px;
+  background:radial-gradient(ellipse at center,rgba(220,225,231,.13),transparent 58%);
+}
+.about-emblem{
+  width:clamp(180px,22vw,270px);aspect-ratio:1;border-radius:50%;
+  position:relative;z-index:2;display:grid;place-items:center;overflow:hidden;
+  border:1px solid rgba(220,225,231,.5);
+  background:linear-gradient(145deg,#f7f8fa,#aeb5bd);
+  box-shadow:0 24px 65px rgba(0,0,0,.42),inset 0 2px 5px rgba(255,255,255,.85);
+}
+.about-emblem img{
+  width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  transform:scale(1.02);filter:saturate(1.08)
+}
+.about-emblem span{
+  position:absolute;bottom:14px;left:50%;transform:translateX(-50%);
+  color:#f7f8fa;font:600 10px "DM Mono",monospace;letter-spacing:.2em;
+  text-shadow:0 2px 8px rgba(0,0,0,.8)
+}
+.about-orbit-ring{position:absolute;z-index:1;width:clamp(270px,34vw,410px);aspect-ratio:1;border:1px solid rgba(207,214,222,.24);border-radius:50%;pointer-events:none}
+.about-orbit-ring:after{content:"";position:absolute;top:12%;left:17%;width:8px;height:8px;border-radius:50%;background:#c5cbd2;box-shadow:0 0 18px rgba(225,230,236,.8)}
+.about-orbit-ring.ring-a{animation:spin 38s linear infinite}
+.about-orbit-ring.ring-b{width:clamp(330px,42vw,500px);border-style:dashed;opacity:.45;animation:spin 58s linear infinite reverse}
+.about-chip{
+  position:absolute;z-index:3;display:flex;align-items:center;gap:9px;
+  padding:11px 15px;border:1px solid rgba(231,235,240,.45);border-radius:12px;
+  color:#f1f3f6;background:linear-gradient(145deg,rgba(67,74,83,.9),rgba(25,30,37,.94));
+  box-shadow:0 15px 35px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.18);
+  backdrop-filter:blur(14px);font-size:11px;font-weight:600;letter-spacing:.01em;
+  animation:float 5s ease-in-out infinite
+}
+.about-chip i{font-style:normal;color:#d1d6dc;font-size:16px}
+.about-chip.chip-a{top:13%;left:0}
+.about-chip.chip-b{right:-1%;top:43%;animation-delay:-1.7s}
+.about-chip.chip-c{bottom:13%;left:8%;animation-delay:-3.2s}
+.about-visual .core-label{position:absolute;bottom:0;color:#c1c7ce;font-size:9px;letter-spacing:.17em}
+@media(max-width:900px){
+ .about{grid-template-columns:1fr}
+ .about-visual{min-height:360px}
+ .about-emblem{width:210px}
+}
+@media(max-width:640px){
+ .ecosystem-hotspot span{width:min(210px,calc(100vw - 34px));min-height:116px;max-height:190px;padding:13px 14px;border-radius:14px}
+ .ecosystem-hotspot b{font-size:13px}.ecosystem-hotspot small{font-size:11px}
+ .hs-whatsapp span,.hs-data span,.hs-erp span,.hs-pqr span{left:0}
+ .hs-calendar span,.hs-orders span,.hs-crm span,.hs-payments span{right:0}
+ .about{padding:27px 20px;border-radius:20px}
+ .about-visual{min-height:310px}
+ .about-emblem{width:170px}
+ .about-orbit-ring.ring-a{width:240px}.about-orbit-ring.ring-b{width:285px}
+ .about-chip{font-size:9px;padding:9px 10px}
+ .about-chip.chip-a{left:-2%;top:8%}.about-chip.chip-b{right:-3%;top:43%}.about-chip.chip-c{left:0;bottom:8%}
+ .about-visual .core-label{font-size:7px;white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){.about-orbit-ring,.about-chip{animation:none}}
+
+
+/* Sistema visual de página completa: escenas distintas, una sola identidad */
+:root{--silver-0:#f7f8fa;--silver-1:#e3e6ea;--silver-2:#aeb5be;--silver-3:#747d88;--ink-deep:#11161c;--ink-soft:#252c34}
+.manifesto-stage{background:linear-gradient(180deg,#f4f6f8 0%,#e9edf1 100%);color:#171c22;padding-top:clamp(88px,10vw,140px);padding-bottom:clamp(90px,10vw,140px)}
+.manifesto-stage .manifesto{align-items:end;gap:clamp(34px,7vw,110px)}
+.manifesto-stage .section-head h2{font-size:clamp(42px,6vw,76px);letter-spacing:-.075em;max-width:540px}
+.manifesto-stage .manifesto-copy{max-width:680px;font-size:clamp(25px,3.3vw,42px);line-height:1.2;color:#555f69}
+.manifesto-stage .manifesto-copy em{color:#171d24;font-weight:650}
+.manifesto-stage .feature-list{margin-top:0;border-top:1px solid rgba(90,101,113,.28)}
+.manifesto-stage .feature{grid-template-columns:100px minmax(190px,.8fr) minmax(240px,1fr);padding:30px 18px;position:relative;overflow:hidden;transition:background .3s,padding .3s}
+.manifesto-stage .feature:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(#8e98a4,#d8dde2);transform:scaleY(0);transform-origin:bottom;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.manifesto-stage .feature:hover{padding-left:28px;background:rgba(255,255,255,.56)}
+.manifesto-stage .feature:hover:before{transform:scaleY(1)}
+.manifesto-stage .feature-num{color:#747e89;font-size:11px;letter-spacing:.1em}
+.manifesto-stage .feature h3{font-size:clamp(20px,2vw,25px);color:#1b2128}
+.manifesto-stage .feature p{color:#626c76;line-height:1.65}
+.experience-stage{background:radial-gradient(ellipse at 80% 15%,rgba(148,161,177,.12),transparent 35%),linear-gradient(180deg,#10151b,#171e26 60%,#11171d);color:#f2f4f6;padding-block:clamp(90px,10vw,145px)}
+.experience-stage .section-head{max-width:850px;margin-bottom:58px}
+.experience-stage .section-head h2{font-size:clamp(42px,6.5vw,82px);letter-spacing:-.075em;line-height:.98;color:#f3f5f7}
+.experience-stage .section-head p{color:#aeb6bf;max-width:570px}
+.experience-stage .eyebrow{color:#aeb6bf}
+.experience-stage .eyebrow:before{background:linear-gradient(90deg,#828c98,#dfe3e8)}
+.experience-stage .showcase-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:stretch}
+.experience-stage .show-card{grid-column:span 4;min-height:430px;padding:30px 28px 190px;border:1px solid rgba(215,222,230,.15);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));color:#f2f4f6;box-shadow:inset 0 1px 0 rgba(255,255,255,.07);transition:transform .42s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}
+.experience-stage .show-card.wide{grid-column:span 7;min-height:480px}
+.experience-stage .show-card.tall{grid-column:span 5;min-height:480px}
+.experience-stage .show-card:hover{transform:translateY(-7px);border-color:rgba(218,225,233,.42);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035))}
+.experience-stage .card-index{color:#b9c1ca;font-size:10px;letter-spacing:.13em}
+.experience-stage .show-card h3{max-width:520px;font-size:clamp(24px,2.8vw,36px);line-height:1.06;letter-spacing:-.06em;color:#f4f6f8;margin:18px 0 12px}
+.experience-stage .show-card p{max-width:490px;color:#b6bec7;font-size:14px;line-height:1.65}
+.experience-stage .card-visual{height:164px;bottom:18px;left:18px;right:18px;border:1px solid rgba(220,227,235,.13);border-radius:12px;background:#0b1015}
+.experience-stage .show-card.wide .card-visual{height:205px}
+.experience-stage .show-tag{position:absolute;bottom:198px;left:29px;color:#d1d6dc;font:10px "DM Mono",monospace;letter-spacing:.08em}
+.experience-stage .card-visual video{filter:saturate(.82) contrast(1.05)}
+.experience-stage .visual-calendar,.experience-stage .visual-ownership{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#39434f,#131a22 70%)}
+.calendar-orbit{width:84%;height:76%;border:1px solid rgba(216,224,232,.34);border-radius:13px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;box-shadow:0 0 45px rgba(205,214,224,.08),inset 0 1px 0 rgba(255,255,255,.1);text-align:center}
+.calendar-orbit span{font:10px "DM Mono",monospace;letter-spacing:.22em;color:#c4cbd3}
+.calendar-orbit strong{font-size:clamp(17px,2vw,23px);letter-spacing:-.04em;color:#f2f4f7}
+.calendar-orbit small{font-size:10px;color:#aeb8c2}
+.ownership-mark{width:76%;height:76%;display:grid;place-content:center;text-align:center;border:1px solid rgba(214,222,230,.32);border-radius:14px;color:#f1f4f7;font-size:20px;font-weight:750;letter-spacing:.13em;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.015));box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.ownership-mark span{display:block;margin-top:9px;font:9px "DM Mono",monospace;letter-spacing:.2em;color:#aeb8c2}
+.industry-stage{background:linear-gradient(180deg,#f8f9fa,#edf0f3);color:#171d24;padding-block:clamp(90px,10vw,135px)}
+.industry-stage .section-head{max-width:780px}
+.industry-stage .section-head h2{font-size:clamp(42px,6vw,74px);letter-spacing:-.075em}
+.industry-stage .section-head p{color:#68727d}
+.industry-stage .industries{grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.industry-stage .industry{grid-column:span 3;min-height:245px;padding:27px 24px;border:1px solid rgba(93,105,118,.18);border-radius:16px;background:rgba(255,255,255,.72);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s}
+.industry-stage .industry:nth-child(1){grid-column:span 6;min-height:300px}
+.industry-stage .industry:nth-child(2){grid-column:span 6;min-height:300px}
+.industry-stage .industry:nth-child(3),.industry-stage .industry:nth-child(4){grid-column:span 6}
+.industry-stage .industry:after{content:"";position:absolute;inset:auto -20% -65% 35%;height:180px;border-radius:50%;background:radial-gradient(ellipse,rgba(161,171,183,.2),transparent 70%);transition:transform .5s}
+.industry-stage .industry:hover{transform:translateY(-6px);background:#fff;border-color:rgba(102,113,126,.42)}
+.industry-stage .industry:hover:after{transform:translateY(-18px)}
+.industry-stage .industry .icon{font-size:26px;color:#77818d;position:relative;z-index:1}
+.industry-stage .industry h3{font-size:clamp(20px,2.4vw,29px);letter-spacing:-.05em;color:#20262d;margin:24px 0 8px;position:relative;z-index:1}
+.industry-stage .industry p{font-size:14px;line-height:1.65;color:#69737d;max-width:370px;position:relative;z-index:1}
+.process-stage{background:linear-gradient(140deg,#121820,#202832 60%,#121820);color:#f3f5f7;padding-block:clamp(90px,10vw,135px);overflow:hidden}
+.process-stage .section-head h2{font-size:clamp(42px,6vw,76px);color:#f4f6f8}
+.process-stage .section-head p{color:#b6bec7}
+.process-stage .eyebrow{color:#c1c8d0}
+.process-stage .eyebrow:before{background:#aeb6c0}
+.process-stage .workflow{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-top:22px}
+.process-stage .workflow:before{top:52px;left:6%;right:6%;height:1px;background:linear-gradient(90deg,transparent,#aab3bd 15%,#dce1e6 50%,#aab3bd 85%,transparent);opacity:.6}
+.process-stage .step{padding:0 24px 0 0}
+.process-stage .step-dot{width:76px;height:76px;border:1px solid rgba(219,226,234,.48);background:linear-gradient(145deg,#414b57,#202831);color:#edf0f3;box-shadow:0 12px 32px rgba(0,0,0,.2);font-size:14px}
+.process-stage .step h3{font-size:clamp(18px,2vw,23px);color:#f2f4f6;margin:25px 0 10px;letter-spacing:-.04em}
+.process-stage .step p{font-size:13px;line-height:1.7;color:#b6c0ca;max-width:245px}
+.process-stage .step:after{content:"";display:block;width:34px;height:1px;background:#aeb7c1;margin-top:23px;opacity:.6}
+.resource-stage{background:#f2f4f6;color:#171d24;padding-block:clamp(75px,8vw,110px)}
+.resource-stage .section-head h2{font-size:clamp(38px,5vw,62px);letter-spacing:-.07em}
+.resource-stage .feature-list{border-top:1px solid rgba(89,101,114,.25)}
+.resource-stage .feature{grid-template-columns:70px 1fr 1fr;align-items:center;padding:28px 16px;color:#20262d;transition:background .25s,padding .25s}
+.resource-stage .feature:hover{padding-left:26px;background:#fff}
+.resource-stage .feature h3{font-size:clamp(20px,2.4vw,28px)}
+.resource-stage .feature p{font-size:14px;line-height:1.6;color:#69737d}
+.resource-stage .feature-num{color:#7d8792}
+.premium-cta{background:radial-gradient(ellipse at 50% 0%,rgba(192,202,213,.16),transparent 55%),linear-gradient(135deg,#11171e,#202832 55%,#10161d);color:#f4f6f8;padding-block:clamp(100px,12vw,155px)}
+.premium-cta:before{content:"";position:absolute;width:min(70vw,720px);aspect-ratio:1;border:1px solid rgba(210,218,226,.1);border-radius:50%;left:50%;top:-58%;transform:translateX(-50%);box-shadow:0 0 0 48px rgba(210,218,226,.025),0 0 0 96px rgba(210,218,226,.018);pointer-events:none}
+.premium-cta .eyebrow{color:#c3cbd4}
+.premium-cta .eyebrow:before{display:none}
+.premium-cta h2{max-width:920px;color:#f5f7f9;font-size:clamp(46px,7vw,88px);letter-spacing:-.08em}
+.premium-cta h2 .accent{color:#b7bec7}
+.premium-cta p{color:#c1c8d0;max-width:620px;font-size:16px;line-height:1.7}
+.premium-cta .btn-primary{background:linear-gradient(135deg,#8d97a2,#e0e4e8);color:#171d24;box-shadow:0 14px 35px rgba(0,0,0,.2)}
+.premium-cta .btn-ghost{color:#f2f4f6;border-color:rgba(220,227,234,.4);background:rgba(255,255,255,.04)}
+.premium-cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#e2e6ea}
+@media(max-width:900px){
+ .manifesto-stage .manifesto{grid-template-columns:1fr;gap:24px}
+ .industry-stage .industry,.industry-stage .industry:nth-child(n){grid-column:span 6}
+ .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{grid-column:span 6}
+ .experience-stage .show-card{min-height:430px}
+}
+@media(max-width:640px){
+ .manifesto-stage .feature{grid-template-columns:55px 1fr;gap:10px;padding:22px 8px}
+ .manifesto-stage .feature p{grid-column:2;margin-top:0}
+ .experience-stage .showcase-grid{display:grid;grid-template-columns:1fr;gap:13px}
+ .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{grid-column:1;min-height:410px;padding:24px 21px 185px}
+ .experience-stage .show-card h3{font-size:27px}
+ .experience-stage .show-tag{left:22px;bottom:188px;font-size:8px}
+ .experience-stage .card-visual{left:13px;right:13px;bottom:13px;height:155px}
+ .experience-stage .show-card.wide .card-visual{height:155px}
+ .industry-stage .industries{grid-template-columns:1fr}
+ .industry-stage .industry,.industry-stage .industry:nth-child(n){grid-column:1;min-height:205px}
+ .process-stage .workflow{grid-template-columns:1fr;gap:30px;padding-left:4px}
+ .process-stage .workflow:before{top:20px;bottom:20px;left:37px;right:auto;width:1px;height:auto;background:linear-gradient(180deg,#aab3bd,#dce1e6,#aab3bd)}
+ .process-stage .step{display:grid;grid-template-columns:76px 1fr;column-gap:18px;padding:0}
+ .process-stage .step-dot{grid-row:span 2}
+ .process-stage .step h3{margin:7px 0 5px}
+ .process-stage .step p{max-width:none}
+ .process-stage .step:after{display:none}
+ .resource-stage .feature{grid-template-columns:42px 1fr;gap:10px}
+ .resource-stage .feature p{grid-column:2}
+}
+@supports(animation-timeline:view()){
+ .manifesto-stage .feature{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ .experience-stage .show-card{animation:card-arrive linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .process-stage .step{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 65%}
+ @keyframes rise-in{from{opacity:.25;translate:0 32px}to{opacity:1;translate:0 0}}
+ @keyframes card-arrive{from{opacity:.35;transform:translateY(34px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+}
+@media(prefers-reduced-motion:reduce){
+ .manifesto-stage .feature,.experience-stage .show-card,.process-stage .step{animation:none!important}
+ .industry-stage .industry,.experience-stage .show-card,.manifesto-stage .feature{transition:none}
+}
+
+
+/* AJUSTE DE IDENTIDAD: VERDE -> PLATEADO MATE CEPILLADO */
+:root{--mint:#aeb5bc;--mint2:#d8dde1}
+.silver-brushed,.mono,.accent,.eyebrow,.feature-num,.card-index,.industry .icon,.core-label,.mini-icon,.bubble-label,.metric strong,.ticker b,.brand-mark,.hero h1 span{
+  color:#aeb5bc;
+  background-image:linear-gradient(105deg,#737c84 0%,#d9dee2 18%,#8b949c 34%,#eef1f3 48%,#929ba3 63%,#d5dade 78%,#7b858d 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 0 .35px rgba(255,255,255,.28);
+}
+.hero .mono,.hero h1 span,.hero .hero-note,.float-card .mini-icon,.float-card .bubble-label,.about .core-label,.about-note{
+  background-image:linear-gradient(105deg,#aeb6bd 0%,#f2f4f5 24%,#b9c1c8 48%,#e4e8eb 70%,#929ba3 100%);
+}
+.eyebrow:before{background:linear-gradient(90deg,#7c858d,#dce1e5)}
+.nav-links a:not(.btn):hover,.nav.scrolled .nav-links a:not(.btn):hover,.footer a:hover{color:#c2c8cd}
+.pulse{background:#c4cbd1;box-shadow:0 0 0 6px rgba(190,198,205,.12)}
+.btn-primary{background:linear-gradient(115deg,#858e96,#e0e4e7 28%,#aab2b9 52%,#eef0f2 72%,#929ba3);color:#111820;border-color:rgba(255,255,255,.5);box-shadow:0 8px 24px rgba(140,150,158,.2)}
+.btn-primary:hover{background:linear-gradient(115deg,#aab2b9,#f3f5f6 35%,#b9c1c8 70%,#e2e6e9)}
+.btn-ghost:hover{border-color:#c4cbd1}
+@media(prefers-reduced-motion:no-preference){.mono,.accent,.eyebrow,.feature-num,.card-index,.industry .icon,.core-label,.mini-icon,.bubble-label,.metric strong,.ticker b,.brand-mark,.hero h1 span{background-position:0 50%}}
+
+
+/* CONTRASTE DE ACENTOS PLATEADOS SOBRE SUPERFICIES CLARAS */
+:root{--silver-ink:#41484f}
+body:not(.dark) .mono,
+body:not(.dark) .accent,
+body:not(.dark) .feature-num,
+body:not(.dark) .card-index,
+body:not(.dark) .industry .icon,
+body:not(.dark) .core-label,
+body:not(.dark) .eyebrow,
+body:not(.dark) .spatial-label{
+  color:#41484f!important;
+  background:none!important;
+  -webkit-text-fill-color:#41484f!important;
+  text-shadow:none!important;
+}
+.nav .brand-mark,.nav.scrolled .brand-mark{color:#41484f!important}
+.hero h1 span{color:#30363c!important;-webkit-text-fill-color:#30363c!important}
+.ticker b{color:#c4c9ce!important}
+.about .mono,.footer .brand-mark{color:#c4c9ce!important;-webkit-text-fill-color:#c4c9ce!important}
+
+
+ 
+/* CORRECCIÓN DE LEGIBILIDAD: AVISO DE TRANSPARENCIA */
+.about .about-note{
+  position:relative;
+  color:#f1f3f5!important;
+  background:linear-gradient(120deg,#252d36 0%,#1b222a 100%)!important;
+  border:1px solid rgba(205,214,223,.32)!important;
+  border-left:3px solid #aeb7c1!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.07);
+  -webkit-text-fill-color:#f1f3f5!important;
+  text-shadow:none!important;
+  backdrop-filter:none!important;
+  opacity:1!important;
+}
+.about .about-note strong{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  font-weight:750;
+}
+.about .about-note *{
+  opacity:1!important;
+}
+
+
+/* MÓDULO INSTAGRAM CON IA */
+.hs-instagram{left:54.5%;top:15.5%;width:17%;height:19%}
+.hs-instagram span{left:auto;right:0;transform:translate(0,-50%) scale(.86)}
+.hs-instagram:hover span,.hs-instagram:focus-visible span{transform:translate(0,-50%) translateZ(75px) scale(1)}
+.hs-instagram .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
+@media(max-width:640px){.hs-instagram span{right:0}}
+
+
+ 
+/* INTERACCIÓN ACCESIBLE DE MÓDULOS — ratón, teclado y pantalla táctil */
+.ecosystem-hotspot.is-active{z-index:24}
+.ecosystem-hotspot.is-active span{
+  opacity:1;
+  pointer-events:auto;
+  transform:translate(-50%,-50%) translateZ(75px) scale(1);
+  box-shadow:0 28px 68px rgba(20,25,35,.32),inset 0 1px 0 #fff;
+}
+.ecosystem-orbit:has(.ecosystem-hotspot.is-active){animation-play-state:paused}
+.ecosystem-hotspot.is-active:focus-visible span{outline:2px solid #727a83;outline-offset:4px}
+@media(max-width:640px){
+  .ecosystem-hotspot.is-active span{transform:translate(-50%,-50%) translateZ(40px) scale(1)}
+  .ecosystem-caption{max-width:290px;margin:10px auto 0;line-height:1.7}
+}
+
+
+/* ÚNICA TARJETA DE INSTAGRAM: junto a WhatsApp y Agendamiento */
+.hs-instagram{left:54.5%;top:15.5%;width:17%;height:19%}
+.hs-instagram .instagram-glyph{width:22px;height:22px;flex:0 0 auto;color:#9b647f;margin-bottom:2px}
+@media(max-width:640px){.hs-instagram{left:54.5%;top:15.5%;width:19%;height:18%}}
+
+/* Instagram: módulo compacto visible; despliegue de detalle al interactuar */
+.ecosystem-hotspot.hs-instagram span{
+  box-sizing:border-box;
+  width:118px;
+  height:54px;
+  min-height:54px;
+  max-height:54px;
+  padding:7px 9px;
+  gap:4px;
+  opacity:1;
+  pointer-events:auto;
+  left:auto;
+  right:0;
+  overflow:hidden;
+  border-radius:12px;
+  transform:translate(0,-50%) scale(.86);
+  justify-content:center;
+}
+.ecosystem-hotspot.hs-instagram span b{
+  font-size:11px;
+  line-height:1.15;
+}
+.ecosystem-hotspot.hs-instagram span small{
+  display:none;
+}
+.ecosystem-hotspot.hs-instagram .instagram-glyph{
+  width:17px;
+  height:17px;
+  margin:0;
+}
+.ecosystem-hotspot.hs-instagram:hover span,
+.ecosystem-hotspot.hs-instagram:focus-visible span,
+.ecosystem-hotspot.hs-instagram.is-active span{
+  width:min(268px,calc(100vw - 44px));
+  height:auto;
+  min-height:124px;
+  max-height:clamp(150px,24vh,220px);
+  padding:18px 20px;
+  gap:9px;
+  overflow:hidden;
+  transform:translate(0,-50%) translateZ(75px) scale(1);
+}
+.ecosystem-hotspot.hs-instagram:hover span small,
+.ecosystem-hotspot.hs-instagram:focus-visible span small,
+.ecosystem-hotspot.hs-instagram.is-active span small{
+  display:block;
+}
+.ecosystem-hotspot.hs-instagram:hover .instagram-glyph,
+.ecosystem-hotspot.hs-instagram:focus-visible .instagram-glyph,
+.ecosystem-hotspot.hs-instagram.is-active .instagram-glyph{
+  width:22px;
+  height:22px;
+}
+@media(max-width:640px){
+  .ecosystem-hotspot.hs-instagram span{
+    width:94px;
+    height:44px;
+    min-height:44px;
+    max-height:44px;
+    padding:5px 7px;
+    gap:2px;
+    border-radius:10px;
+  }
+  .ecosystem-hotspot.hs-instagram span b{font-size:8.5px;line-height:1.1}
+  .ecosystem-hotspot.hs-instagram .instagram-glyph{width:15px;height:15px}
+  .ecosystem-hotspot.hs-instagram:hover span,
+  .ecosystem-hotspot.hs-instagram:focus-visible span,
+  .ecosystem-hotspot.hs-instagram.is-active span{
+    width:min(240px,calc(100vw - 44px));
+    height:auto;
+    min-height:110px;
+    max-height:clamp(140px,24vh,200px);
+    padding:12px;
+    gap:7px;
+  }
+  .ecosystem-hotspot.hs-instagram:hover span b,
+  .ecosystem-hotspot.hs-instagram:focus-visible span b,
+  .ecosystem-hotspot.hs-instagram.is-active span b{font-size:13px}
+}
+
+/* REFINAMIENTO GLOBAL — estabilidad visual, accesibilidad y movimiento intencional */
+/* Giro 3D de media vuelta: el contenido conserva la lectura horizontal. */
+.ecosystem-visual{perspective:1500px}
+.ecosystem-orbit{
+  transform-style:preserve-3d;
+  backface-visibility:visible;
+  animation:ecosystemFlip 22s cubic-bezier(.45,0,.55,1) infinite alternate;
+  will-change:transform;
+}
+@keyframes ecosystemFlip{
+  0%{transform:rotateY(0deg) scaleX(1)}
+  100%{transform:rotateY(180deg) scaleX(-1)}
+}
+/* Mantener el acento plateado también en los estados de teclado. */
+:where(a,button,[role="button"],input,select,textarea):focus-visible{
+  outline:2px solid #9da6af;
+  outline-offset:4px;
+  box-shadow:0 0 0 3px rgba(157,166,175,.16);
+}
+/* Los destinos de navegación no quedan ocultos bajo la barra fija. */
+section[id],.cta[id]{scroll-margin-top:96px}
+html{scroll-padding-top:88px}
+.ecosystem-visual,.ecosystem-orbit{max-width:100%}
+.ecosystem-art{height:100%;object-position:center}
+.ecosystem-hotspot.hs-instagram{z-index:6}
+.ecosystem-hotspot.hs-instagram span{box-shadow:0 5px 16px rgba(24,30,38,.14),inset 0 1px 0 #fff}
+.ecosystem-hotspot.hs-instagram:hover span,
+.ecosystem-hotspot.hs-instagram:focus-visible span,
+.ecosystem-hotspot.hs-instagram.is-active span{box-shadow:0 18px 38px rgba(20,25,35,.22),inset 0 1px 0 #fff}
+.ticker:focus-within .ticker-track,.ticker:hover .ticker-track{animation-play-state:paused}
+@media(max-width:640px){
+  .ecosystem-visual{width:100%;margin-inline:0}
+  .ecosystem-caption{padding-inline:10px;white-space:normal}
+  .ecosystem-hotspot.hs-instagram{left:54.5%;top:15.5%;width:17%;height:19%}
+}
+@media(prefers-reduced-motion:reduce){
+  .ecosystem-orbit{animation:none!important;transform:none!important;will-change:auto}
+  .ticker-track{animation:none!important}
+}
+
+
+/* TARJETAS DINÁMICAS PARA BLOQUES DE TEXTO — mantener todo el contenido legible */
+.manifesto-stage .feature-list{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;
+  border:0;margin-top:6px
+}
+.manifesto-stage .feature{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;flex-direction:column;align-items:flex-start;gap:12px;
+  min-height:190px;padding:25px 26px;
+  border:1px solid rgba(115,125,135,.18);border-radius:18px;
+  background:linear-gradient(145deg,#fff 0%,#f8f9fa 100%);
+  box-shadow:0 8px 24px rgba(22,29,37,.045);
+  transform:translateY(0);
+  transition:transform .38s cubic-bezier(.2,.75,.25,1),border-color .3s,box-shadow .38s
+}
+.manifesto-stage .feature:before{
+  content:"";position:absolute;z-index:-1;inset:0;opacity:0;
+  background:radial-gradient(circle at 90% 0%,rgba(174,182,191,.2),transparent 48%);
+  transition:opacity .35s
+}
+.manifesto-stage .feature:hover,.manifesto-stage .feature:focus-within{
+  padding:25px 26px;transform:translateY(-6px);
+  border-color:rgba(112,123,134,.38);box-shadow:0 18px 38px rgba(22,29,37,.1)
+}
+.manifesto-stage .feature:hover:before,.manifesto-stage .feature:focus-within:before{opacity:1}
+.manifesto-stage .feature-num{
+  display:inline-flex;align-items:center;min-height:27px;padding:5px 9px;
+  border:1px solid rgba(112,123,134,.2);border-radius:999px;
+  background:rgba(230,234,238,.45);font-size:10px;letter-spacing:.08em
+}
+.manifesto-stage .feature h3{font-size:clamp(18px,2vw,22px);line-height:1.2}
+.manifesto-stage .feature p{max-width:44ch;font-size:14px;line-height:1.65;margin:0}
+.industry-stage .industry{
+  position:relative;overflow:hidden;
+  transition:transform .38s cubic-bezier(.2,.75,.25,1),border-color .3s,box-shadow .38s,background .3s
+}
+.industry-stage .industry:hover{
+  transform:translateY(-7px) scale(1.012);
+  border-color:rgba(112,123,134,.38);
+  box-shadow:0 18px 38px rgba(22,29,37,.09);
+  background:linear-gradient(145deg,#fff,#f7f8f9)
+}
+.industry-stage .industry .icon{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid rgba(112,123,134,.18);border-radius:13px;background:#f3f5f6;transition:transform .35s}
+.industry-stage .industry:hover .icon{transform:translateY(-3px) rotate(-5deg)}
+.process-stage .workflow{gap:14px;align-items:stretch}
+.process-stage .workflow:before{left:8%;right:8%;top:28px}
+.process-stage .step{
+  min-height:220px;padding:18px 18px 22px;
+  border:1px solid rgba(115,125,135,.17);border-radius:17px;
+  background:linear-gradient(150deg,#fff,#f8f9fa);
+  box-shadow:0 7px 22px rgba(22,29,37,.04);
+  transition:transform .35s cubic-bezier(.2,.75,.25,1),box-shadow .35s,border-color .3s
+}
+.process-stage .step:hover{transform:translateY(-6px);border-color:rgba(112,123,134,.38);box-shadow:0 16px 34px rgba(22,29,37,.09)}
+.process-stage .step-dot{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#f8f9fa,#e8ebee);box-shadow:inset 0 1px #fff}
+.process-stage .step h3{margin:18px 0 8px;font-size:17px}
+.process-stage .step p{font-size:13px;line-height:1.6}
+.resource-stage .feature-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border:0}
+.resource-stage .feature{
+  display:grid;grid-template-columns:42px 1fr;gap:9px 14px;
+  align-items:start;padding:22px;border:1px solid rgba(115,125,135,.18);
+  border-radius:17px;background:#fff;box-shadow:0 8px 24px rgba(22,29,37,.045);
+  transition:transform .35s cubic-bezier(.2,.75,.25,1),box-shadow .35s,border-color .3s
+}
+.resource-stage .feature:hover{padding:22px;transform:translateY(-5px);border-color:rgba(112,123,134,.38);box-shadow:0 16px 32px rgba(22,29,37,.09)}
+.resource-stage .feature-num{grid-row:span 2;display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid rgba(112,123,134,.2);border-radius:12px;background:#f2f4f6}
+.resource-stage .feature h3{font-size:17px;line-height:1.3}
+.resource-stage .feature p{grid-column:2;font-size:13px;line-height:1.6;margin:0}
+.about>div:first-child>p:not(.about-note){
+  padding:14px 16px;margin:10px 0;border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;background:rgba(255,255,255,.045);
+  line-height:1.7;transition:background .3s,border-color .3s,transform .3s
+}
+.about>div:first-child>p:not(.about-note):hover{background:rgba(255,255,255,.075);border-color:rgba(210,218,225,.25);transform:translateX(4px)}
+@media(max-width:900px){
+  .manifesto-stage .feature-list,.resource-stage .feature-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .process-stage .step{min-height:205px}
+}
+@media(max-width:640px){
+  .manifesto-stage .feature-list,.resource-stage .feature-list{grid-template-columns:1fr;gap:12px}
+  .manifesto-stage .feature{min-height:0;padding:20px}
+  .manifesto-stage .feature:hover,.manifesto-stage .feature:focus-within{padding:20px}
+  .process-stage .workflow{grid-template-columns:1fr;gap:12px}
+  .process-stage .step{min-height:0;padding:18px;display:grid;grid-template-columns:58px 1fr;column-gap:14px}
+  .process-stage .step-dot{grid-row:span 2;width:46px;height:46px}
+  .process-stage .step h3{margin:3px 0 6px}
+  .process-stage .step p{grid-column:2;max-width:none}
+  .resource-stage .feature{padding:19px}
+  .resource-stage .feature:hover{padding:19px}
+}
+@media(prefers-reduced-motion:reduce){
+  .manifesto-stage .feature,.industry-stage .industry,.process-stage .step,
+  .resource-stage .feature,.about>div:first-child>p:not(.about-note){transition:none!important;transform:none!important}
+}
+
+/* ETIQUETA DE LA DEMOSTRACIÓN: mantenerla en el flujo, nunca encima del vídeo */
+.experience-stage .show-card .show-tag{
+  position:relative!important;
+  inset:auto!important;
+  display:table;
+  width:fit-content;
+  max-width:100%;
+  margin:16px 0 0;
+  padding:7px 11px;
+  border:1px solid rgba(205,214,223,.2);
+  border-radius:999px;
+  background:rgba(18,25,33,.88);
+  color:#d7dde3;
+  font:10px/1.45 "DM Mono",monospace;
+  letter-spacing:.055em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  z-index:2;
+}
+@media(max-width:640px){
+  .experience-stage .show-card .show-tag{
+    margin-top:13px;
+    padding:6px 9px;
+    font-size:8px;
+    line-height:1.5;
+  }
+}
+
+
+/* CONTRASTE EN TARJETAS CLARAS: plata legible en reposo, grafito al interactuar */
+.process-stage .step h3,
+.process-stage .step p{
+  transition:color .28s ease,text-shadow .28s ease;
+}
+.process-stage .step h3{color:#46515c!important}
+.process-stage .step p{color:#65717d!important}
+.process-stage .step:hover h3,
+.process-stage .step:focus-within h3{color:#111820!important}
+.process-stage .step:hover p,
+.process-stage .step:focus-within p{color:#303b46!important}
+@media(hover:none){
+  .process-stage .step h3{color:#35414c!important}
+  .process-stage .step p{color:#56626e!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .process-stage .step h3,.process-stage .step p{transition:none!important}
+}
+
+</style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
+  </script>
 </head>
-<body class="text-gray-800 antialiased bg-white">
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXFZKWMN"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-    <!-- NAVEGACIÓN -->
-    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 py-4" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-12">
-                <div class="flex items-center gap-3" style="gap: 12px;">
-                    <img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt="Bot-On Logo" class="h-10 w-10 rounded-full border-2 border-brand-500 shadow-sm">
-                    <span class="font-extrabold text-2xl tracking-tight text-gray-900">Bot-On.</span>
-                </div>
-                
-                <!-- Menú Desktop -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#" class="text-gray-600 hover:text-brand-600 font-medium transition-colors"></a>
-                    <a href="#soluciones" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Para Quién</a>
-                    <a href="#logistica" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Logística</a>
-                    <a href="#contacto" class="bg-gray-900 hover:bg-brand-600 text-white px-6 py-2 rounded-full font-semibold transition-all shadow-md transform hover:-translate-y-1">Agendar Demo</a>
-                </div>
-                
-                <!-- Botón Menú Móvil -->
-                <div class="md:hidden flex items-center">
-                    <button class="text-gray-600 hover:text-brand-600 focus:outline-none text-2xl">
-                        <i class="fa-solid fa-bars"></i>
-                    </button>
-                </div>
-            </div>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXFZKWMN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1527264716117584&ev=PageView&noscript=1" alt=""></noscript>
+  <div class="progress" id="progress"></div>
+  <header class="nav" id="navbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#inicio" aria-label="Bot-On, inicio"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><span>Bot-On</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#ecosistema">Ecosistema</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Nosotros</a>
+        <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Agendar demo <span class="arrow">↗</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow mono"><span class="pulse"></span> Inteligencia que mueve tu negocio</div>
+          <h1>Tu operación.<br><span>En otro nivel.</span></h1>
+          <p class="hero-copy">Conectamos conversaciones, ventas y procesos en un solo ecosistema inteligente. Atiende por WhatsApp e Instagram, organiza pedidos y recupera tiempo para hacer crecer tu empresa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20cotizar%20Bot-On%20para%20mi%20negocio." target="_blank" rel="noopener">Lleva tu negocio más lejos <span class="arrow">↗</span></a>
+            <a class="btn btn-ghost" href="#ecosistema">Explorar el ecosistema <span class="arrow">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="pulse"></span><span>Atención asistida por IA · Personas al control de las decisiones clave</span></div>
         </div>
-    </nav>
-    <!-- HERO SECTION -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-bg">
-        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-100 opacity-50 mix-blend-multiply filter blur-3xl animate-blob"></div>
-        <div class="absolute top-40 right-40 w-72 h-72 rounded-full bg-blue-50 opacity-50 mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
-                
-                <div class="lg:col-span-6 text-center lg:text-left mb-16 lg:mb-0">
-                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-brand-50 border border-brand-100 text-brand-700 font-semibold text-sm mb-6" style="gap: 8px;">
-                        <span class="flex h-2 w-2 relative">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-600"></span>
-                        </span>
-                        API Oficial de Meta & Google Gemini
-                    </div>
-                   <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
-    Automatización de WhatsApp con IA <br>
-    <span class="gradient-text">atiende, cotiza y gestiona pedidos | Bot-On</span>
-</h1>
-                    <h2 class="text-lg text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-    Atiende consultas, cotiza productos y servicios, registra pedidos en un CRM y recibe comprobantes de pago para revisión humana.
-</h2>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start" style="gap: 16px;">
-                        <a href="#contacto" class="bg-brand-600 hover:bg-brand-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg text-center flex items-center justify-center" style="gap: 8px;">
-                            <i class="fa-brands fa-whatsapp text-xl"></i> Cotizar para mi negocio
-                        </a>
-                        <a href="#" class="bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 px-8 py-4 rounded-full font-bold text-lg transition-all text-center flex items-center justify-center" style="gap: 8px;">
-                            <i class="fa-solid fa-play text-brand-600"></i> Ver cómo funciona
-                        </a>
-                    </div>
-                </div>
-                <!-- Mockup del Celular -->
-                <div class="lg:col-span-6 relative mx-auto w-full" style="max-width: 320px;">
-                    <div class="relative bg-gray-900 shadow-2xl overflow-hidden animate-float" style="border-radius: 2.5rem; border: 8px solid #111827; aspect-ratio: 9/19;">
-                        <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 w-40 mx-auto z-20" style="border-bottom-left-radius: 1.5rem; border-bottom-right-radius: 1.5rem;"></div>
-                        
-                        <!-- Contenedor del Video -->
-                        <div class="h-full w-full relative z-10 bg-black">
-                            <video autoplay loop muted playsinline class="w-full h-full object-cover" style="border-radius: 1.8rem;">
-                                <!-- REEMPLAZA EL NOMBRE DEL ARCHIVO AQUÍ SI ES NECESARIO -->
-                                <source src="Bot-on.mp4
-" type="video/mp4">
-                            </video>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-   <!-- BENEFICIOS CON 5 VIDEOS IA -->
-    <section id="beneficios" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-3">Nuestra Propuesta de Valor</h2>
-                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">No somos un simple "bot de botones"</h3>
-                <p class="text-lg text-gray-600">La IA entiende el lenguaje natural y ayuda a gestionar ventas y pedidos. Tu equipo conserva el control de las decisiones que requieren revisión humana.</p>
-            </div>
+        <div class="ecosystem-visual" aria-label="Ecosistema Bot-On: imagen original con módulos interactivos">
+          <div class="ecosystem-orbit">
+            <img class="ecosystem-art" src="ecosistema-boton.webp.png" alt="Ilustración del ecosistema de inteligencia artificial de Bot-On con módulos de WhatsApp, Instagram, citas, pedidos, CRM, ERP, PQR y lectura de pagos" width="1578" height="941" fetchpriority="high">
             
-            <!-- Fila superior: 3 Tarjetas -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
-                <!-- Tarjeta 1 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton4.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Del Caos al Orden</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">Olvídate de obligar al cliente a escribir "1 para ventas". Nuestra IA entiende audios, negocia y recomienda productos como el mejor de tus asesores.</p>
-                </div>
-                <!-- Tarjeta 2 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="DemobotonA.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Logística Integrada</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">El pedido que la IA toma por WhatsApp aparece mágicamente en tu Panel de Despachos. Se acabaron los errores de digitación y los papeles sueltos.</p>
-                </div>
-                <!-- Tarjeta 3 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton2.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Facturación 24/7</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">No pierdas ventas de madrugada. Conectamos tu negocio a la API Oficial de Meta de forma 100% segura para despachar recibos mientras duermes.</p>
-                </div>
-            </div>
-            <!-- Fila inferior: 2 Tarjetas centradas -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto">
-                <!-- Tarjeta 4 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton5.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Control Total del Ecosistema</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">No solo adquieres un bot, obtienes un dashboard web avanzado para monitorear tendencias, métricas de retención y volumen de ventas en tiempo real.</p>
-                </div>
-                <!-- Tarjeta 5 -->
-                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:border-brand-200 transition-all shadow-sm hover:shadow-md flex flex-col">
-                    <div class="w-full h-48 mb-6 rounded-xl overflow-hidden bg-black relative">
-                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                            <!-- CAMBIA EL NOMBRE DEL ARCHIVO AQUÍ -->
-                            <source src="demoboton1.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">El Cerebro de la Operación</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm">Procesamiento cognitivo avanzado. Transformamos intenciones ambiguas en lenguaje natural directamente en formatos de datos estructurados para tu negocio.</p>
-                </div>
-            </div>
+            <button class="ecosystem-hotspot hs-whatsapp" type="button" aria-label="WhatsApp con IA"><span><b>WhatsApp con IA</b><small>Atención multimodal 24/7: texto, notas de voz e imágenes.</small></span></button>
+            <button class="ecosystem-hotspot hs-instagram" type="button" aria-label="Instagram con IA"><span><svg class="instagram-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><b>Instagram con IA</b><small>Atención inteligente para mensajes y consultas que llegan por Instagram.</small></span></button>
+            <button class="ecosystem-hotspot hs-calendar" type="button" aria-label="Citas y calendario"><span><b>Citas y calendario</b><small>Agenda conectada con Google Calendar, cambios y recordatorios.</small></span></button>
+            <button class="ecosystem-hotspot hs-data" type="button" aria-label="Información segura"><span><b>Datos bajo tu control</b><small>La información vive en las cuentas de Google Sheets y Drive del cliente.</small></span></button>
+            <button class="ecosystem-hotspot hs-orders" type="button" aria-label="Pedidos y despachos"><span><b>Pedidos y despachos</b><small>Catálogo, fotos de productos, envíos y pagos contraentrega.</small></span></button>
+            <button class="ecosystem-hotspot hs-erp" type="button" aria-label="ERP"><span><b>ERP empresarial</b><small>Herramientas web para administrar y conectar la operación.</small></span></button>
+            <button class="ecosystem-hotspot hs-crm" type="button" aria-label="CRM"><span><b>CRM comercial</b><small>Clientes, ventas, pedidos y seguimiento desde un panel web.</small></span></button>
+            <button class="ecosystem-hotspot hs-pqr" type="button" aria-label="PQR y Habeas Data"><span><b>PQR + Habeas Data</b><small>Registro de solicitudes y alertas al negocio, con enfoque en Ley 1581.</small></span></button>
+            <button class="ecosystem-hotspot hs-payments" type="button" aria-label="Lectura de pagos"><span><b>Comprobantes y abonos</b><small>Lectura de soportes, control de abonos y revisión del pago.</small></span></button>
+          </div>
+          <p class="ecosystem-caption">Pasa el cursor o selecciona cada módulo para explorar · Ecosistema Bot-On</p>
         </div>
+      </div>
     </section>
-    <!-- SOLUCIONES -->
-    <section id="soluciones" class="py-24 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-gray-700 pb-8">
-                <div class="max-w-2xl">
-                    <h2 class="font-bold tracking-wide uppercase text-sm mb-3" style="color: #5eead4;">¿Para quién es Bot-On?</h2>
-                    <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Democratizamos la Inteligencia Artificial para el Retail y las PYMES.</h3>
-                </div>
-                <p class="text-gray-400 max-w-sm mt-4 md:mt-0">Soluciones corporativas a precios accesibles para escalar tu comercio conversacional.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-bag-shopping text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Tiendas de Redes</h4>
-                    <p class="text-sm text-gray-400">Para marcas en Instagram/TikTok que pierden ventas por demoras en contestar en horas pico.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-burger text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Restaurantes</h4>
-                    <p class="text-sm text-gray-400">Dark Kitchens y locales que necesitan tomar pedidos precisos con direcciones exactas sin colapsar.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-shirt text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Moda y Calzado</h4>
-                    <p class="text-sm text-gray-400">Marcas que requieren venta consultiva (explicar medidas, colores, hormas) de forma automática.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <i class="fa-solid fa-calendar-check text-3xl mb-4" style="color: #5eead4;"></i>
-                    <h4 class="text-lg font-bold mb-2">Servicios y Citas</h4>
-                    <p class="text-sm text-gray-400">Clínicas, peluquerías o talleres que necesitan agendar o brindar soporte de primer nivel 24/7.</p>
-                </div>
-            </div>
+
+    <div class="ticker" aria-label="Soluciones Bot-On">
+      <div class="ticker-track"><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> Instagram con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span><span><b>✳</b> WhatsApp con IA</span><span><b>✳</b> Instagram con IA</span><span><b>✳</b> CRM comercial</span><span><b>✳</b> Pedidos y despachos</span><span><b>✳</b> ERP web</span><span><b>✳</b> Atención 24/7</span><span><b>✳</b> Operación conectada</span></div>
+    </div>
+
+    <section class="section manifesto-stage" id="ecosistema">
+      <div class="wrap manifesto">
+        <div class="section-head reveal"><div class="eyebrow mono">No es solo automatización</div><h2>Menos tareas.<br><span class="accent">Más visión.</span></h2></div>
+        <div class="manifesto-copy reveal delay-1">La tecnología debe trabajar detrás de tu negocio, <em>conectando cada conversación con una operación más clara, organizada y preparada para crecer.</em></div>
+      </div>
+      <div class="wrap" style="margin-top:75px">
+        <div class="feature-list">
+          <article class="feature reveal"><div class="feature-num">01 / IA</div><h3>Conversaciones que avanzan</h3><p>Atiende consultas en lenguaje natural por WhatsApp y acompaña a tus clientes durante el proceso comercial.</p></article>
+          <article class="feature reveal"><div class="feature-num">02 / CRM</div><h3>Información en su lugar</h3><p>Centraliza los datos de clientes y solicitudes para que tu equipo tenga contexto y pueda dar seguimiento.</p></article>
+          <article class="feature reveal"><div class="feature-num">03 / OPS</div><h3>Pedidos conectados</h3><p>Organiza pedidos y despachos desde un panel web, reduciendo la digitación repetida y los datos dispersos.</p></article>
+          <article class="feature reveal"><div class="feature-num">04 / ERP</div><h3>Una visión de empresa</h3><p>Integra herramientas de gestión empresarial para acompañar procesos administrativos y comerciales.</p></article>
         </div>
+      </div>
     </section>
-    <!-- LOGÍSTICA SIMULADA -->
-    <section id="logistica" class="py-24 bg-gray-50 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <div class="text-center max-w-3xl mx-auto mb-16 relative z-10">
-                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">El ecosistema que lo conecta todo</h3>
-                <p class="text-lg text-gray-600">A la izquierda la venta, a la derecha el despacho. Centraliza tu logística en nuestro Panel Web exclusivo.</p>
-            </div>
-            <div class="relative mx-auto max-w-5xl rounded-2xl shadow-2xl border border-gray-200 bg-white overflow-hidden z-10">
-                <div class="bg-gray-100 px-4 py-3 flex items-center border-b border-gray-200" style="gap: 8px;">
-                    <div class="w-3 h-3 rounded-full bg-red-400"></div>
-                    <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
-                    <div class="w-3 h-3 rounded-full bg-green-400"></div>
-                    <div class="ml-4 bg-white px-3 py-1 rounded text-xs text-gray-400 font-mono w-64 border border-gray-200 flex justify-between items-center">
-                        <span>bot-on.co/panel-despachos</span>
-                        <i class="fa-solid fa-lock text-brand-500"></i>
-                    </div>
-                </div>
-                <div class="p-6" style="background-color: #f8fafc;">
-                    <div class="flex justify-between items-center mb-6">
-                        <div class="flex items-center" style="gap: 12px;"><i class="fa-solid fa-box text-brand-600 text-2xl"></i> <span class="font-bold text-gray-800">Centro de Despachos Bot-On</span></div>
-                        <div class="bg-white border border-gray-200 px-4 py-2 rounded-full text-sm font-semibold shadow-sm"><i class="fa-solid fa-arrows-rotate text-brand-600 mr-2"></i> Sincronizando en vivo</div>
-                    </div>
-                    <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden overflow-x-auto">
-                        <table class="w-full text-left text-sm min-w-full">
-                            <thead class="bg-gray-50 border-b border-gray-200 text-gray-500 uppercase text-xs">
-                                <tr>
-                                    <th class="p-4">Pedido</th>
-                                    <th class="p-4">Cliente</th>
-                                    <th class="p-4">Artículo</th>
-                                    <th class="p-4 text-center">Estado</th>
-                                    <th class="p-4 text-center">Acción Logística</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50">
-                                    <td class="p-4 font-bold text-brand-600">#45892</td>
-                                    <td class="p-4 font-medium">Andrea Velez<br><span class="text-xs text-gray-400 font-normal"><i class="fa-solid fa-location-dot"></i> Bogotá, Colina Campestre</span></td>
-                                    <td class="p-4">Plan Platino <span class="bg-gray-200 px-2 py-1 rounded text-xs ml-2 font-bold">SaaS</span></td>
-                                    <td class="p-4 text-center"><span class="bg-gray-100 text-gray-600 border border-gray-200 px-3 py-1 rounded-full text-xs font-bold">Ingresado IA</span></td>
-                                    <td class="p-4 text-center flex justify-center" style="gap: 8px;">
-                                        <button class="bg-gray-900 text-white px-3 py-2 rounded-lg text-xs font-bold"><i class="fa-solid fa-truck"></i> Guía Nac.</button>
-                                        <button class="bg-green-100 text-green-700 px-3 py-2 rounded-lg text-xs font-bold border border-green-200"><i class="fa-brands fa-whatsapp"></i> Moto</button>
-                                    </td>
-                                </tr>
-                                <tr class="hover:bg-gray-50">
-                                    <td class="p-4 font-bold text-brand-600">#45893</td>
-                                    <td class="p-4 font-medium">Carlos Ruiz<br><span class="text-xs text-gray-400 font-normal"><i class="fa-solid fa-location-dot"></i> Envigado, El Dorado</span></td>
-                                    <td class="p-4">Plan Zafiro Pro <span class="bg-gray-200 px-2 py-1 rounded text-xs ml-2 font-bold">SaaS</span></td>
-                                    <td class="p-4 text-center"><span class="bg-green-100 text-green-700 border border-green-200 px-3 py-1 rounded-full text-xs font-bold">Despachado</span></td>
-                                    <td class="p-4 text-center">
-                                        <button class="bg-brand-500 text-white px-3 py-2 rounded-lg text-xs font-bold w-full"><i class="fa-brands fa-whatsapp"></i> Notificar Envío</button>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-            <div class="absolute top-1/2 left-0 w-64 h-64 bg-brand-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+
+    <section class="section showcase experience-stage" id="soluciones">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">El ecosistema Bot-On</div><h2>Todo conectado.<br><span class="accent">Todo en movimiento.</span></h2><p>Una experiencia comercial que une el primer mensaje con la gestión diaria de tu empresa.</p></div>
+        <div class="showcase-grid">
+          <article class="show-card wide reveal">
+            <span class="card-index">01 / INTELIGENCIA CONVERSACIONAL</span><h3>Una IA que entiende cómo hablan tus clientes.</h3><p>Procesa texto, notas de voz e imágenes en WhatsApp e Instagram. Agrupa mensajes enviados seguidos para responder con contexto, no con frases aisladas.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="Bot-on.mp4" type="video/mp4"></video></div>
+            <span class="show-tag">Multimodal · Buffer inteligente · 24/7</span>
+          </article>
+          <article class="show-card tall reveal delay-1">
+            <span class="card-index">02 / COMERCIO</span><h3>Del catálogo al pedido.</h3><p>Búsqueda inteligente de productos, envío automático de fotografías, condiciones de envío y pago contraentrega.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="DemobotonA.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card tall reveal">
+            <span class="card-index">03 / GESTIÓN DE CLIENTES</span><h3>Todo el seguimiento, en un solo lugar.</h3><p>Un panel web para consultar clientes, pedidos y solicitudes. Al actualizar un pedido, el cliente recibe la novedad por WhatsApp.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton2.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card wide reveal delay-1">
+            <span class="card-index">04 / CONTROL DE OPERACIÓN</span><h3>Una vista conectada de tu empresa.</h3><p>CRM, panel de pedidos, despachos y ERP web para ordenar los procesos comerciales y administrativos.</p>
+            <div class="card-visual"><div class="visual-dashboard"><div class="metric"><small>Clientes</small><strong>CRM</strong></div><div class="metric"><small>Operación</small><strong>OPS</strong></div><div class="metric"><small>Gestión</small><strong>ERP</strong></div><div class="bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:44%"></i><i style="height:82%"></i><i style="height:66%"></i><i style="height:94%"></i><i style="height:74%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:67%"></i></div></div></div>
+          </article>
+          <article class="show-card reveal">
+            <span class="card-index">05 / PAGOS</span><h3>Comprobantes y abonos con trazabilidad.</h3><p>Asocia soportes a cada pedido, conserva el historial y permite registrar abonos parciales. La confirmación final del pago sigue bajo revisión humana.</p>
+            <div class="card-visual"><video autoplay loop muted playsinline preload="metadata"><source src="demoboton5.mp4" type="video/mp4"></video></div>
+          </article>
+          <article class="show-card reveal delay-1">
+            <span class="card-index">06 / SERVICIOS Y CITAS</span><h3>Agendas que se mantienen al día.</h3><p>Conecta citas con Google Calendar, facilita cambios y cancelaciones y envía recordatorios para reducir tareas manuales.</p>
+            <div class="card-visual visual-calendar"><div class="calendar-orbit"><span>CALENDAR</span><strong>Agenda conectada</strong><small>Reservas · Cambios · Recordatorios</small></div></div>
+          </article>
+          <article class="show-card reveal">
+            <span class="card-index">07 / CONFIANZA Y DATOS</span><h3>La información sigue siendo tuya.</h3><p>Registra PQR y solicitudes de Habeas Data, y conserva los datos en las cuentas de Google Sheets y Drive de tu empresa.</p>
+            <div class="card-visual visual-ownership"><div class="ownership-mark">TUS DATOS<span>EN TUS CUENTAS</span></div></div>
+          </article>
         </div>
+      </div>
     </section>
-    <!-- SOBRE BOT-ON: identidad y alcance del servicio -->
-    <section id="sobre-bot-on" class="py-20 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-brand-50 border border-brand-100 rounded-2xl p-8 md:p-10">
-                <h2 class="text-3xl font-extrabold text-gray-900 mb-5">Sobre Bot-On</h2>
-                <p class="text-gray-700 leading-relaxed mb-4"><strong>Bot-On es un emprendimiento colombiano de automatización comercial por WhatsApp</strong>, desarrollado para ayudar a los negocios a atender consultas, cotizar productos y servicios, gestionar pedidos y organizar su información comercial.</p>
-                <p class="text-gray-700 leading-relaxed mb-4">Utiliza inteligencia artificial Gemini para responder consultas, consultar información comercial, registrar pedidos en un CRM y recibir comprobantes de pago que quedan adjuntos al pedido para su revisión.</p>
-                <p class="text-gray-700 leading-relaxed mb-4">Bot-On es un servicio operado por una persona natural bajo el nombre comercial Bot-On.</p>
-                <p class="text-gray-700 leading-relaxed"><strong>Importante:</strong> la revisión del comprobante y la confirmación del pago las realiza una persona. Bot-On no verifica ni confirma automáticamente que un pago se haya efectuado.</p>
-            </div>
+
+    <section class="section industry-stage">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Diseñado para tu realidad</div><h2>La tecnología se adapta<br><span class="accent">a tu negocio.</span></h2><p>Desde comercios que venden por redes sociales hasta equipos que necesitan ordenar sus procesos.</p></div>
+        <div class="industries">
+          <article class="industry reveal"><div class="icon">◈</div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
+          <article class="industry reveal delay-1"><div class="icon">⌁</div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
+          <article class="industry reveal delay-2"><div class="icon">✳</div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
+          <article class="industry reveal delay-3"><div class="icon">◷</div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
         </div>
+      </div>
     </section>
-    <!-- CONTACTO Y CTA -->
-    <section id="contacto" class="py-20 bg-brand-600 relative overflow-hidden">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">¿Listo para automatizar tus ventas?</h2>
-            <p class="text-brand-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Únete a los comercios que ya están escalando sin fricción. No pagas infraestructura, solo un modelo SaaS adaptado a tu negocio.</p>
-            
-            <a href="https://wa.me/573052926015?text=Hola!%20Quiero%20una%20demo%20de%20Bot-On%20para%20mi%20negocio." target="_blank" class="inline-flex items-center justify-center bg-white text-gray-900 hover:bg-gray-50 px-8 py-4 rounded-full font-extrabold text-lg transition-all shadow-xl transform hover:scale-105" style="gap: 12px;">
-                <i class="fa-brands fa-whatsapp text-2xl text-green-500"></i> Hablemos por WhatsApp
-            </a>
-            <p class="text-brand-200 text-sm mt-6"><i class="fa-solid fa-check-circle mr-1"></i> Instalación en 72h. <i class="fa-solid fa-check-circle ml-3 mr-1"></i> Integración con tu catálogo.</p>
+
+    <section class="section process-stage" id="proceso">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Una ruta más simple</div><h2>De la conversación<br><span class="accent">a la acción.</span></h2><p>Así se conectan los principales momentos de la experiencia comercial.</p></div>
+        <div class="workflow">
+          <article class="step reveal"><div class="step-dot">01</div><h3>El cliente escribe</h3><p>Inicia una conversación por WhatsApp o Instagram, los canales de tu empresa.</p></article>
+          <article class="step reveal delay-1"><div class="step-dot">02</div><h3>La IA orienta</h3><p>El asistente atiende la solicitud y consulta la información comercial disponible.</p></article>
+          <article class="step reveal delay-2"><div class="step-dot">03</div><h3>Se organiza el pedido</h3><p>Los datos correspondientes se registran para facilitar la gestión y el seguimiento.</p></article>
+          <article class="step reveal delay-3"><div class="step-dot">04</div><h3>Tu equipo continúa</h3><p>Las personas revisan comprobantes y confirman las decisiones que requieren validación.</p></article>
         </div>
+      </div>
     </section>
-    <!-- FOOTER CON ENLACES LEGALES -->
-    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div class="col-span-1 md:col-span-2">
-                <div class="flex items-center mb-4" style="gap: 8px;">
-                    <img src="https://static.wixstatic.com/media/d0ce54_cd1be3a420aa428bb4dadca634e7a259~mv2.png" alt="Bot-On Logo" class="h-8 w-8 rounded-full border border-gray-700 grayscale">
-                    <span class="font-bold text-xl text-white">Bot-On.</span>
-                </div>
-                <p class="text-sm leading-relaxed max-w-sm">Inteligencia Artificial para el comercio conversacional en Latinoamérica. Somos el puente entre la tecnología de punta y el crecimiento de tu negocio.</p>
-            </div>
-            
-            <div>
-                <h4 class="text-white font-semibold mb-4">Enlaces Rápidos</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="#beneficios" class="hover:text-brand-500 transition-colors">Beneficios</a></li>
-                    <li><a href="#soluciones" class="hover:text-brand-500 transition-colors">Casos de Uso</a></li>
-                    <li><a href="#logistica" class="hover:text-brand-500 transition-colors">Panel Logístico</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4">Legal</h4>
-                <ul class="space-y-2 text-sm">
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_521dacf869e94e73a87ae8e5cb53f1fe.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-shield-halved"></i> Política de Tratamiento de Datos
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_9c7dbfc52f0b459d9622d45696a116aa.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-file-signature"></i> Términos de Contratación
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_e930682687ec4d03ab0f2531f304912c.pdf" target="_blank" class="hover:text-brand-500 transition-colors flex items-center" style="gap: 8px;">
-                            <i class="fa-solid fa-handshake"></i> Acuerdo Nivel de Servicio (SLA)
-                        </a>
-                    </li>
-                </ul>
-            </div>
+
+    <section class="section" id="nosotros">
+      <div class="wrap">
+        <div class="about reveal">
+          <div><div class="eyebrow mono">Tecnología con propósito</div><h2>Construimos herramientas para que tu empresa avance.</h2><p>Bot-On es una solución colombiana de automatización comercial por WhatsApp e Instagram. Integra inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas web para ayudar a las empresas a organizar su operación.</p><p>Trabajamos para acercar tecnología útil a negocios que quieren atender mejor y gestionar sus procesos con más claridad.</p><div class="about-note"><strong>Transparencia:</strong> Bot-On recibe imágenes de comprobantes y las asocia a los pedidos. La revisión del documento y la confirmación del pago las realiza una persona responsable.</div></div>
+          <div class="about-visual"><div class="about-orbit-ring ring-a"></div><div class="about-orbit-ring ring-b"></div><div class="about-emblem"><img src="ecosistema-boton.webp.png" alt="Identidad visual del ecosistema Bot-On"><span>BOT-ON</span></div><div class="about-chip chip-a"><i>✳</i><span>IA multimodal 24/7</span></div><div class="about-chip chip-b"><i>⌘</i><span>CRM + ERP</span></div><div class="about-chip chip-c"><i>↗</i><span>Operación conectada</span></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
         </div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-xs">
-            <p>&copy; 2026 Bot-On Technologies. Todos los derechos reservados.</p>
-            <div class="flex mt-4 md:mt-0" style="gap: 16px;">
-                <!-- SE ACTUALIZÓ EL ENLACE A INSTAGRAM -->
-                <a href="https://www.instagram.com/botonhub/" target="_blank" class="text-gray-400 hover:text-white transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg"><i class="fa-brands fa-linkedin"></i></a>
-            </div>
+      </div>
+    </section>
+
+    <section class="section resource-stage">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow mono">Conoce más</div><h2>Explora cada solución.</h2></div>
+        <div class="feature-list">
+          <a class="feature reveal" href="https://bot-on.online/automatizacion-whatsapp-colombia.html"><div class="feature-num">↗</div><h3>Automatización de WhatsApp</h3><p>Conoce cómo funciona la atención comercial automatizada para empresas en Colombia.</p></a>
+          <a class="feature reveal" href="https://bot-on.online/como-funciona-bot-de-pagos.html"><div class="feature-num">↗</div><h3>Cómo funciona la gestión de comprobantes</h3><p>Conoce el flujo de recepción y revisión humana de comprobantes de pago.</p></a>
         </div>
-    </footer>
-    <!-- NAVBAR SCRIPT -->
-    <script>
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 20) {
-                nav.classList.add('shadow-md');
-                nav.classList.remove('py-4');
-                nav.classList.add('py-2');
-            } else {
-                nav.classList.remove('shadow-md');
-                nav.classList.remove('py-2');
-                nav.classList.add('py-4');
-            }
+      </div>
+    </section>
+
+    <section class="cta premium-cta" id="contacto">
+      <div class="wrap reveal">
+        <div class="eyebrow mono" style="justify-content:center">El siguiente paso empieza aquí</div>
+        <h2>Haz que tu operación <span class="accent">avance.</span></h2>
+        <p>Cuéntanos cómo funciona tu negocio y conversemos sobre las oportunidades para conectar tus procesos con Bot-On.</p>
+        <div class="cta-actions"><a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Hablemos por WhatsApp <span class="arrow">↗</span></a><a class="btn btn-ghost" href="https://www.instagram.com/botonhub/" target="_blank" rel="noopener">Instagram <span class="arrow">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#inicio"><img src="https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png" alt=""><span>Bot-On</span></a><p style="max-width:340px;margin-top:17px">Inteligencia artificial y herramientas digitales para conectar la experiencia de tus clientes con la operación de tu empresa.</p></div>
+        <div><h4>Explora</h4><div class="footer-links"><a href="#ecosistema">Ecosistema</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Sobre Bot-On</a></div></div>
+        <div><h4>Información legal</h4><div class="footer-links"><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_521dacf869e94e73a87ae8e5cb53f1fe.pdf" target="_blank" rel="noopener">Política de Tratamiento de Datos ↗</a><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_9c7dbfc52f0b459d9622d45696a116aa.pdf" target="_blank" rel="noopener">Términos de Contratación ↗</a><a href="https://d0ce5401-16f6-4c98-bcf5-035481449287.usrfiles.com/ugd/d0ce54_e930682687ec4d03ab0f2531f304912c.pdf" target="_blank" rel="noopener">Acuerdo de Nivel de Servicio ↗</a></div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Bot-On. Todos los derechos reservados.</span><span>Hecho para conectar lo que mueve tu negocio. · <a href="https://www.instagram.com/botonhub/" target="_blank" rel="noopener">@botonhub</a></span></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const nav=document.getElementById('navbar'),progress=document.getElementById('progress'),toggle=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
+      const onScroll=()=>{const y=window.scrollY,max=document.documentElement.scrollHeight-window.innerHeight;nav.classList.toggle('scrolled',y>24);progress.style.width=(max>0?y/max*100:0)+'%';};
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const closeMenu=()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Abrir menú');toggle.textContent='☰';};
+      toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');toggle.textContent=open?'×':'☰';});
+      links.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu();});
+      document.addEventListener('click',event=>{if(!event.target.closest('#navbar'))closeMenu();});
+      const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+      if(reduceMotion.matches){document.querySelectorAll('video[autoplay]').forEach(video=>{video.pause();video.removeAttribute('autoplay');});}
+      const items=document.querySelectorAll('.reveal');
+      if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'));}
+
+      const modules=document.querySelectorAll('.ecosystem-hotspot');
+      const closeModules=()=>modules.forEach(item=>{item.classList.remove('is-active');item.setAttribute('aria-expanded','false');});
+      modules.forEach(item=>{
+        item.setAttribute('aria-expanded','false');
+        item.addEventListener('click',event=>{
+          event.stopPropagation();
+          const shouldOpen=!item.classList.contains('is-active');
+          closeModules();
+          if(shouldOpen){item.classList.add('is-active');item.setAttribute('aria-expanded','true');}
         });
-    </script>
-    
-
-<section style="max-width:1000px;margin:50px auto 40px;padding:35px 20px;text-align:center;font-family:Arial,sans-serif;color:#1f2937;box-sizing:border-box;">
-  <h2 style="font-size:clamp(25px,4vw,34px);margin:0 0 14px;font-weight:800;">
-    Conoce cómo funciona Bot-On
-  </h2>
-
-  <p style="font-size:17px;line-height:1.7;max-width:720px;margin:0 auto 28px;color:#4b5563;">
-    Descubre cómo automatizar la atención al cliente por WhatsApp y gestionar tus pedidos con inteligencia artificial.
-  </p>
-
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;">
-    <a href="https://bot-on.online/automatizacion-whatsapp-colombia.html"
-       style="display:inline-block;box-sizing:border-box;background:#166534;color:#ffffff;text-decoration:none;padding:16px 24px;border-radius:10px;font-size:16px;font-weight:700;line-height:1.4;max-width:100%;">
-      Automatización de WhatsApp
-    </a>
-
-    <a href="https://bot-on.online/como-funciona-bot-de-pagos.html"
-       style="display:inline-block;box-sizing:border-box;background:#1d4ed8;color:#ffffff;text-decoration:none;padding:16px 24px;border-radius:10px;font-size:16px;font-weight:700;line-height:1.4;max-width:100%;">
-      Cómo funciona el bot de pagos
-    </a>
-  </div>
-</section>
+        item.addEventListener('keydown',event=>{
+          if(event.key==='Escape'){closeModules();item.blur();}
+        });
+      });
+      document.addEventListener('click',event=>{
+        if(!event.target.closest('.ecosystem-hotspot'))closeModules();
+      });
+    })();
+  </script>
 </body>
 </html>
