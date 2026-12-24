@@ -726,21 +726,22 @@ body:not(.dark) .spatial-label{
 }
 
 /* REFINAMIENTO GLOBAL — estabilidad visual, accesibilidad y movimiento intencional */
-/* Giro continuo con profundidad 3D: vuelta completa y oscilación suave sobre el eje vertical. */
+/* Profundidad 3D visible: balanceo sobre el eje vertical sin girar el arte ni invertir los textos. */
 .ecosystem-visual{perspective:1800px}
 .ecosystem-orbit{
   transform-style:preserve-3d;
   backface-visibility:visible;
-  animation:ecosystemTurnWithDepth 36s linear infinite!important;
+  animation:ecosystemYaw 8s ease-in-out infinite alternate!important;
   transform-origin:50% 50%;
   will-change:transform;
 }
-@keyframes ecosystemTurnWithDepth{
-  0%{transform:rotateY(-14deg) rotateZ(0deg)}
-  25%{transform:rotateY(0deg) rotateZ(90deg)}
-  50%{transform:rotateY(14deg) rotateZ(180deg)}
-  75%{transform:rotateY(0deg) rotateZ(270deg)}
-  100%{transform:rotateY(-14deg) rotateZ(360deg)}
+@keyframes ecosystemYaw{
+  0%{transform:perspective(1800px) rotateY(-16deg) rotateX(2deg) translateY(0) scale(1)}
+  50%{transform:perspective(1800px) rotateY(0deg) rotateX(0deg) translateY(-5px) scale(1.01)}
+  100%{transform:perspective(1800px) rotateY(16deg) rotateX(-2deg) translateY(0) scale(1)}
+}
+@media(prefers-reduced-motion:reduce){
+  .ecosystem-orbit{animation:none!important;transform:none!important}
 }
 /* Mantener el acento plateado también en los estados de teclado. */
 :where(a,button,[role="button"],input,select,textarea):focus-visible{
