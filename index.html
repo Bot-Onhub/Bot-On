@@ -860,6 +860,35 @@ html{scroll-padding-top:88px}
   .manifesto-stage .feature,.industry-stage .industry,.process-stage .step,
   .resource-stage .feature,.about>div:first-child>p:not(.about-note){transition:none!important;transform:none!important}
 }
+
+/* ETIQUETA DE LA DEMOSTRACIÓN: mantenerla en el flujo, nunca encima del vídeo */
+.experience-stage .show-card .show-tag{
+  position:relative!important;
+  inset:auto!important;
+  display:table;
+  width:fit-content;
+  max-width:100%;
+  margin:16px 0 0;
+  padding:7px 11px;
+  border:1px solid rgba(205,214,223,.2);
+  border-radius:999px;
+  background:rgba(18,25,33,.88);
+  color:#d7dde3;
+  font:10px/1.45 "DM Mono",monospace;
+  letter-spacing:.055em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  z-index:2;
+}
+@media(max-width:640px){
+  .experience-stage .show-card .show-tag{
+    margin-top:13px;
+    padding:6px 9px;
+    font-size:8px;
+    line-height:1.5;
+  }
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
