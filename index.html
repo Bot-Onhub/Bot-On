@@ -726,17 +726,17 @@ body:not(.dark) .spatial-label{
 }
 
 /* REFINAMIENTO GLOBAL — estabilidad visual, accesibilidad y movimiento intencional */
-/* Giro 3D de media vuelta: el contenido conserva la lectura horizontal. */
-.ecosystem-visual{perspective:1500px}
+/* Giro 3D suave: evita que la ilustración quede de canto o se invierta. */
+.ecosystem-visual{perspective:1800px}
 .ecosystem-orbit{
   transform-style:preserve-3d;
   backface-visibility:visible;
-  animation:ecosystemFlip 22s cubic-bezier(.45,0,.55,1) infinite alternate;
+  animation:ecosystemFloat 12s ease-in-out infinite alternate;
   will-change:transform;
 }
-@keyframes ecosystemFlip{
-  0%{transform:rotateY(0deg) scaleX(1)}
-  100%{transform:rotateY(180deg) scaleX(-1)}
+@keyframes ecosystemFloat{
+  0%{transform:rotateY(-3deg) rotateX(1deg) translateY(0) scale(1)}
+  100%{transform:rotateY(3deg) rotateX(-1deg) translateY(-7px) scale(1.015)}
 }
 /* Mantener el acento plateado también en los estados de teclado. */
 :where(a,button,[role="button"],input,select,textarea):focus-visible{
