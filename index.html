@@ -915,39 +915,6 @@ html{scroll-padding-top:88px}
 }
 
 
-/* Giro completo visible de la órbita 360°: los módulos acompañan la vuelta sin inclinarse. */
-.ecosystem-visual{perspective:none}
-.ecosystem-orbit{
-  animation:ecosystemFullTurn 36s linear infinite!important;
-  transform-origin:50% 50%;
-  will-change:transform;
-}
-@keyframes ecosystemFullTurn{
-  from{transform:rotate(0deg)}
-  to{transform:rotate(360deg)}
-}
-/* Mantener las tarjetas de interacción legibles mientras su posición gira con el ecosistema. */
-.ecosystem-hotspot{
-  animation:ecosystemHotspotCounterTurn 36s linear infinite;
-  transform-origin:center;
-}
-@keyframes ecosystemHotspotCounterTurn{
-  from{transform:translate(-50%,-50%) rotate(0deg)}
-  to{transform:translate(-50%,-50%) rotate(-360deg)}
-}
-.ecosystem-orbit:has(.ecosystem-hotspot:hover),
-.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible),
-.ecosystem-orbit:has(.ecosystem-hotspot.is-active) .ecosystem-hotspot{
-  animation-play-state:paused!important;
-}
-.ecosystem-orbit:has(.ecosystem-hotspot:hover) .ecosystem-hotspot,
-.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible) .ecosystem-hotspot{
-  animation-play-state:paused;
-}
-@media(prefers-reduced-motion:reduce){
-  .ecosystem-orbit,.ecosystem-hotspot{animation:none!important;transform:none!important}
-}
-
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
