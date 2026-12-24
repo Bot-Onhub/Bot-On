@@ -723,6 +723,45 @@ body:not(.dark) .spatial-label{
   .ecosystem-hotspot.hs-instagram:focus-visible span b,
   .ecosystem-hotspot.hs-instagram.is-active span b{font-size:13px}
 }
+
+/* REFINAMIENTO GLOBAL — estabilidad visual, accesibilidad y movimiento intencional */
+/* La ilustración y sus módulos permanecen alineados: no girar toda la composición. */
+.ecosystem-orbit{
+  animation:ecosystemDrift 9s ease-in-out infinite;
+  will-change:transform;
+}
+@keyframes ecosystemDrift{
+  0%,100%{transform:translate3d(0,0,0)}
+  50%{transform:translate3d(0,-5px,0)}
+}
+/* Mantener el acento plateado también en los estados de teclado. */
+:where(a,button,[role="button"],input,select,textarea):focus-visible{
+  outline:2px solid #9da6af;
+  outline-offset:4px;
+  box-shadow:0 0 0 3px rgba(157,166,175,.16);
+}
+/* Los destinos de navegación no quedan ocultos bajo la barra fija. */
+section[id],.cta[id]{scroll-margin-top:96px}
+html{scroll-padding-top:88px}
+.ecosystem-visual,.ecosystem-orbit{max-width:100%}
+.ecosystem-art{height:100%;object-position:center}
+.ecosystem-hotspot.hs-instagram{z-index:6}
+.ecosystem-hotspot.hs-instagram span{box-shadow:0 5px 16px rgba(24,30,38,.14),inset 0 1px 0 #fff}
+.ecosystem-hotspot.hs-instagram:hover span,
+.ecosystem-hotspot.hs-instagram:focus-visible span,
+.ecosystem-hotspot.hs-instagram.is-active span{box-shadow:0 18px 38px rgba(20,25,35,.22),inset 0 1px 0 #fff}
+.ticker:focus-within .ticker-track,.ticker:hover .ticker-track{animation-play-state:paused}
+@media(max-width:640px){
+  .ecosystem-visual{width:100%;margin-inline:0}
+  .ecosystem-orbit{animation-duration:11s}
+  .ecosystem-caption{padding-inline:10px;white-space:normal}
+  .ecosystem-hotspot.hs-instagram{left:54.5%;top:15.5%;width:17%;height:19%}
+}
+@media(prefers-reduced-motion:reduce){
+  .ecosystem-orbit{animation:none!important;transform:none!important;will-change:auto}
+  .ticker-track{animation:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-⏻n","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp con inteligencia artificial, CRM, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
