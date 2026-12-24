@@ -889,6 +889,26 @@ html{scroll-padding-top:88px}
   }
 }
 
+
+/* CONTRASTE EN TARJETAS CLARAS: plata legible en reposo, grafito al interactuar */
+.process-stage .step h3,
+.process-stage .step p{
+  transition:color .28s ease,text-shadow .28s ease;
+}
+.process-stage .step h3{color:#46515c!important}
+.process-stage .step p{color:#65717d!important}
+.process-stage .step:hover h3,
+.process-stage .step:focus-within h3{color:#111820!important}
+.process-stage .step:hover p,
+.process-stage .step:focus-within p{color:#303b46!important}
+@media(hover:none){
+  .process-stage .step h3{color:#35414c!important}
+  .process-stage .step p{color:#56626e!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .process-stage .step h3,.process-stage .step p{transition:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
