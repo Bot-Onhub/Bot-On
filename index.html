@@ -1158,6 +1158,89 @@ html{scroll-padding-top:88px}
   .industry-stage .industry:after{transition:none}
 }
 
+
+
+/* REFINAMIENTO FINAL — NOSOTROS, RECURSOS Y PIE DE PÁGINA */
+#nosotros{background:linear-gradient(180deg,#f0f2f4 0%,#e8ebef 100%);padding-block:clamp(76px,9vw,118px)}
+#nosotros .about{
+  position:relative;isolation:isolate;overflow:hidden;
+  grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);
+  gap:clamp(32px,5vw,76px);padding:clamp(30px,4.5vw,62px);
+  border:1px solid rgba(218,225,232,.17);border-radius:22px;
+  background:radial-gradient(ellipse at 82% 48%,rgba(170,184,199,.13),transparent 42%),linear-gradient(135deg,#111820 0%,#202832 58%,#121920 100%);
+  box-shadow:0 28px 75px rgba(28,37,48,.14),inset 0 1px 0 rgba(255,255,255,.08);
+}
+#nosotros .about:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.035),transparent 45%)}
+#nosotros .about>div:first-child{max-width:590px}
+#nosotros .about h2{max-width:560px;font-size:clamp(34px,4.2vw,56px);line-height:1.04;letter-spacing:-.065em}
+#nosotros .about p{max-width:560px;color:#c3cbd3;font-size:14px;line-height:1.8}
+#nosotros .about-visual{min-height:390px;isolation:isolate}
+#nosotros .about-emblem{position:relative;z-index:2;width:clamp(155px,18vw,220px);aspect-ratio:1;display:grid;place-items:center;border:1px solid rgba(225,231,237,.24);border-radius:50%;background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.16),rgba(255,255,255,.035) 55%,rgba(5,10,15,.28));box-shadow:0 24px 65px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.16)}
+#nosotros .about-emblem img{width:68%;height:auto;max-height:68%;object-fit:contain;border-radius:50%;filter:drop-shadow(0 12px 20px rgba(0,0,0,.22))}
+#nosotros .about-emblem>span{position:absolute;bottom:15px;font:9px "DM Mono",monospace;letter-spacing:.2em;color:#d7dde3}
+#nosotros .about-orbit-ring{border-color:rgba(211,220,229,.2)}
+#nosotros .about-orbit-ring.ring-b{border-color:rgba(211,220,229,.13)}
+#nosotros .about-chip{border-color:rgba(226,232,238,.34);background:linear-gradient(145deg,rgba(65,75,87,.96),rgba(26,33,42,.97));box-shadow:0 16px 36px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.15)}
+#nosotros .about-visual .core-label{bottom:2px;color:#c7ced6!important;-webkit-text-fill-color:#c7ced6!important}
+.resource-stage{background:linear-gradient(180deg,#f5f6f8,#e9edf1)}
+.resource-stage .feature{border-bottom-color:rgba(98,110,123,.22);border-radius:10px;padding:28px 18px;transition:transform .3s,background .3s,box-shadow .3s,padding .3s}
+.resource-stage .feature:hover{transform:translateY(-3px);padding-left:26px;background:#fff;box-shadow:0 15px 34px rgba(30,40,52,.07)}
+.resource-stage .feature-num{font-size:17px;color:#59636e!important;-webkit-text-fill-color:#59636e!important}
+.resource-stage .feature h3{color:#20262d}
+.premium-cta{border-top:1px solid rgba(210,218,226,.12);border-bottom:1px solid rgba(210,218,226,.12)}
+.premium-cta .wrap{z-index:1}
+.premium-cta .cta-actions{gap:14px}
+.premium-cta .btn{min-width:190px;min-height:52px;border-radius:12px}
+.premium-cta .btn-primary{border:1px solid rgba(255,255,255,.48)}
+.premium-cta .btn-ghost{backdrop-filter:blur(10px)}
+.footer{background:linear-gradient(145deg,#0d1319,#151d26);border-top:1px solid rgba(216,224,232,.15);padding-top:clamp(48px,6vw,76px)}
+.footer-grid{display:grid;grid-template-columns:minmax(260px,1.4fr) minmax(130px,.7fr) minmax(250px,1fr);gap:clamp(28px,5vw,76px);align-items:start}
+.footer-grid>div:first-child{grid-column:auto}
+.footer .brand{font-size:23px;letter-spacing:-.055em}
+.footer .brand img{width:38px;height:38px;object-fit:cover}
+.footer-grid>div:first-child p{max-width:390px!important;color:#b7c0c9;line-height:1.8}
+.footer h4{font:10px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase;color:#e6eaee;margin:6px 0 18px}
+.footer-links{gap:13px}
+.footer-links a{color:#b7c0c9;transition:color .2s,transform .2s}
+.footer-links a:hover{color:#f2f4f6;transform:translateX(3px)}
+.footer-bottom{border-top-color:rgba(221,228,235,.14);color:#aeb8c2;padding-top:22px;margin-top:48px}
+.footer-bottom a{color:#d0d6dc}
+@media(max-width:900px){
+ #nosotros .about{grid-template-columns:1fr;gap:18px}
+ #nosotros .about-visual{min-height:350px}
+ .footer-grid{grid-template-columns:1.2fr .8fr;gap:34px}
+ .footer-grid>div:last-child{grid-column:1/-1}
+}
+@media(max-width:640px){
+ #nosotros{padding-block:70px}
+ #nosotros .about{padding:27px 21px;gap:10px;border-radius:18px}
+ #nosotros .about h2{font-size:36px}
+ #nosotros .about p{font-size:13px}
+ #nosotros .about-visual{min-height:295px;margin-inline:-8px}
+ #nosotros .about-emblem{width:150px}
+ #nosotros .about-orbit-ring.ring-a{width:220px}
+ #nosotros .about-orbit-ring.ring-b{width:265px}
+ #nosotros .about-chip{font-size:9px;padding:9px 10px}
+ #nosotros .about-chip.chip-a{left:0;top:7%}
+ #nosotros .about-chip.chip-b{right:0;top:43%}
+ #nosotros .about-chip.chip-c{left:1%;bottom:8%}
+ #nosotros .about-visual .core-label{font-size:7px;letter-spacing:.1em}
+ .resource-stage .feature{grid-template-columns:38px 1fr;gap:9px;padding:22px 8px}
+ .resource-stage .feature p{grid-column:2}
+ .premium-cta{padding-block:82px}
+ .premium-cta h2{font-size:clamp(42px,12vw,58px)}
+ .premium-cta .cta-actions{flex-direction:column;align-items:stretch}
+ .premium-cta .btn{width:100%}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:28px 18px}
+ .footer-grid>div:first-child{grid-column:1/-1}
+ .footer-grid>div:last-child{grid-column:1/-1}
+ .footer-bottom{gap:12px;margin-top:32px}
+}
+@media(prefers-reduced-motion:reduce){
+ #nosotros .about-orbit-ring,#nosotros .about-chip{animation:none!important}
+ .resource-stage .feature,.footer-links a{transition:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
