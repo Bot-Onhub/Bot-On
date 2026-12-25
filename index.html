@@ -1241,6 +1241,58 @@ html{scroll-padding-top:88px}
  .resource-stage .feature,.footer-links a{transition:none!important}
 }
 
+
+
+/* MÓVIL — separar el contenido textual de las siete áreas visuales */
+@media(max-width:640px){
+  .experience-stage .showcase-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .experience-stage .show-card,
+  .experience-stage .show-card.wide,
+  .experience-stage .show-card.tall{
+    display:flex;flex-direction:column;align-items:stretch;
+    grid-column:1;min-width:0;min-height:0;height:auto;
+    padding:22px 20px 18px!important;
+    overflow:hidden;gap:0;
+  }
+  .experience-stage .show-card .card-index{
+    display:block;position:relative;z-index:1;
+    font-size:9px;line-height:1.5;margin:0 0 8px;
+  }
+  .experience-stage .show-card h3{
+    position:relative;z-index:1;
+    margin:0 0 9px;font-size:clamp(21px,6vw,25px);
+    line-height:1.14;max-width:none;
+  }
+  .experience-stage .show-card p{
+    position:relative;z-index:1;
+    margin:0;max-width:none;font-size:12px;line-height:1.55;
+  }
+  .experience-stage .show-card .card-visual,
+  .experience-stage .show-card .card-visual.visual-calendar,
+  .experience-stage .show-card .card-visual.visual-ownership{
+    position:relative;inset:auto;
+    display:block;flex:0 0 auto;
+    width:100%;height:clamp(142px,43vw,178px);
+    margin:17px 0 0;border-radius:11px;
+    overflow:hidden;
+  }
+  .experience-stage .show-card .card-visual video{
+    display:block;width:100%;height:100%;object-fit:cover;
+  }
+  .experience-stage .show-card .show-tag{
+    position:relative;inset:auto;align-self:flex-start;
+    display:inline-flex;max-width:100%;
+    margin:11px 0 0;font-size:8px;line-height:1.4;
+    white-space:normal;
+  }
+  .experience-stage .show-card:is(:hover,:focus-within,:active){
+    transform:none;
+  }
+  .experience-stage .show-card:is(:hover,:focus-within,:active) .card-visual video{
+    transform:none;
+  }
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
