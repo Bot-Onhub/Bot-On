@@ -1076,6 +1076,88 @@ html{scroll-padding-top:88px}
   .experience-stage .show-card:is(:hover,:focus-within,:active),.process-stage .step:is(:hover,:focus-within){transform:none}
 }
 
+
+/* SECTORES — tarjetas editoriales con profundidad y jerarquía */
+.industry-stage{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 8% 18%,rgba(174,183,192,.13),transparent 34%),
+    linear-gradient(180deg,#f7f8f9 0%,#fff 54%,#f5f6f7 100%);
+}
+.industry-stage:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:min(58vw,680px);
+  aspect-ratio:1;
+  right:-22%;
+  top:4%;
+  border:1px solid rgba(125,136,147,.09);
+  border-radius:50%;
+  box-shadow:0 0 0 42px rgba(125,136,147,.025),0 0 0 84px rgba(125,136,147,.018);
+  pointer-events:none;
+}
+.industry-stage .section-head{max-width:760px;margin-bottom:48px}
+.industry-stage .section-head h2{letter-spacing:-.065em}
+.industry-stage .section-head p{max-width:570px;line-height:1.7;color:#68717a}
+.industry-stage .industries{gap:16px}
+.industry-stage .industry{
+  min-height:205px;
+  padding:27px 28px 25px;
+  border-color:rgba(112,123,134,.17);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(247,248,249,.96));
+  box-shadow:0 8px 24px rgba(25,32,40,.035);
+}
+.industry-stage .industry:after{
+  content:"";
+  position:absolute;
+  width:116px;height:116px;
+  right:-42px;bottom:-52px;
+  border:1px solid rgba(139,149,159,.14);
+  border-radius:50%;
+  box-shadow:0 0 0 13px rgba(139,149,159,.025),0 0 0 27px rgba(139,149,159,.018);
+  transition:transform .5s cubic-bezier(.2,.75,.25,1),opacity .35s;
+  opacity:.65;
+  pointer-events:none;
+}
+.industry-stage .industry:hover:after{transform:scale(1.22);opacity:1}
+.industry-stage .industry .icon{
+  width:46px;height:46px;
+  border-radius:14px;
+  background:linear-gradient(145deg,#fff,#edf0f2);
+  box-shadow:0 5px 14px rgba(25,32,40,.045),inset 0 1px #fff;
+  font-size:20px;
+}
+.industry-stage .industry h3{
+  position:relative;z-index:1;
+  margin:19px 0 8px;
+  font-size:18px;
+  letter-spacing:-.035em;
+  color:#20262c;
+}
+.industry-stage .industry p{
+  position:relative;z-index:1;
+  max-width:36ch;
+  font-size:13px;line-height:1.65;
+  color:#68717a;
+}
+@media(max-width:900px){
+  .industry-stage .industries{gap:13px}
+  .industry-stage .industry{min-height:195px;padding:24px}
+}
+@media(max-width:640px){
+  .industry-stage .section-head{margin-bottom:30px}
+  .industry-stage .industries{grid-template-columns:1fr;gap:11px}
+  .industry-stage .industry{min-height:0;padding:21px}
+  .industry-stage .industry h3{margin-top:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  .industry-stage .industry:after{transition:none}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
