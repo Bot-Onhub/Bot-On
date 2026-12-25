@@ -943,6 +943,56 @@ html{scroll-padding-top:88px}
 @media(max-width:640px){.ecosystem-visual{width:100%;margin:0}.ecosystem-cards .ecosystem-hotspot{width:clamp(104px,25%,124px);height:66px}.ecosystem-cards .ecosystem-hotspot span{padding:8px 9px;gap:4px;border-radius:10px}.ecosystem-cards .ecosystem-hotspot b{font-size:10px}.ecosystem-cards .ecosystem-hotspot small{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.ecosystem-cards,.ecosystem-cards .ecosystem-hotspot{animation:none!important}}
 
+
+/* SHOWCASE PREMIUM — profundidad sutil, foco visual y movimiento contenido */
+.experience-stage .showcase-grid{align-items:stretch;gap:20px}
+.experience-stage .show-card{
+  isolation:isolate;min-height:365px;padding:30px;
+  border:1px solid rgba(105,115,126,.2);border-radius:18px;
+  background:linear-gradient(145deg,#fff 0%,#fbfcfd 58%,#f4f6f8 100%);
+  box-shadow:0 5px 18px rgba(22,29,37,.035),inset 0 1px 0 rgba(255,255,255,.95);
+  transition:transform .42s cubic-bezier(.2,.7,.2,1),border-color .35s ease,box-shadow .42s ease;
+}
+.experience-stage .show-card:before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 78% 8%,rgba(157,166,175,.15),transparent 48%);
+  opacity:.55;transition:opacity .4s ease;
+}
+.experience-stage .show-card>*:not(.card-visual){position:relative;z-index:2}
+.experience-stage .show-card .card-visual{z-index:1;left:22px;right:22px;bottom:20px;height:148px;border-radius:13px;border:1px solid rgba(91,102,114,.22);background:#101715;box-shadow:0 10px 26px rgba(10,18,24,.12);transform:translateZ(0)}
+.experience-stage .show-card .card-visual video{transition:transform .65s cubic-bezier(.2,.7,.2,1),opacity .4s ease;transform:scale(1.001)}
+.experience-stage .show-card:hover,
+.experience-stage .show-card:focus-within{
+  transform:translateY(-7px);border-color:rgba(111,124,138,.48);
+  box-shadow:0 20px 42px rgba(22,29,37,.105),0 3px 9px rgba(22,29,37,.035),inset 0 1px 0 #fff;
+}
+.experience-stage .show-card:hover:before,
+.experience-stage .show-card:focus-within:before{opacity:1}
+.experience-stage .show-card:hover .card-visual video,
+.experience-stage .show-card:focus-within .card-visual video{transform:scale(1.045);opacity:1}
+.experience-stage .show-card .card-index{color:#687480;letter-spacing:.105em}
+.experience-stage .show-card h3{color:#151b22;line-height:1.12;max-width:520px}
+.experience-stage .show-card p{color:#626d78;line-height:1.65}
+.experience-stage .show-card .show-tag{box-shadow:0 5px 16px rgba(10,18,24,.12)}
+@media(max-width:900px){
+  .experience-stage .showcase-grid{gap:16px}
+  .experience-stage .show-card{padding:24px;min-height:360px}
+  .experience-stage .show-card .card-visual{left:18px;right:18px;bottom:18px}
+}
+@media(max-width:640px){
+  .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{min-height:340px;padding:22px;border-radius:15px}
+  .experience-stage .show-card .card-visual{left:16px;right:16px;bottom:16px;height:138px}
+  .experience-stage .show-card:hover{transform:none;box-shadow:0 5px 18px rgba(22,29,37,.045)}
+}
+@media(hover:none){
+  .experience-stage .show-card:hover{transform:none}
+  .experience-stage .show-card:hover .card-visual video{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-stage .show-card,.experience-stage .show-card:before,.experience-stage .show-card .card-visual video{transition:none!important}
+  .experience-stage .show-card:hover,.experience-stage .show-card:focus-within{transform:none}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
