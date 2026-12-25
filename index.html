@@ -1508,6 +1508,29 @@ html{scroll-padding-top:88px}
   .process-stage .step p{font-size:13px}
 }
 
+
+/* ESCRITORIO: mantener el texto y la demostración en el flujo de la tarjeta.
+   Así el bloque visual baja automáticamente cuando una descripción ocupa más líneas. */
+@media(min-width:641px){
+  .experience-stage .show-card,
+  .experience-stage .show-card.wide,
+  .experience-stage .show-card.tall{
+    display:flex;
+    flex-direction:column;
+    padding-bottom:18px!important;
+  }
+  .experience-stage .show-card .card-visual{
+    position:relative!important;
+    inset:auto!important;
+    left:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    width:100%;
+    flex:0 0 auto;
+    margin-top:auto;
+  }
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
