@@ -27,7 +27,7 @@
   <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1527264716117584');fbq('track','PageView');</script>
   <style>
 :root{--bg:#f4f6f5;--panel:#fff;--panel2:#e9efec;--line:rgba(17,32,29,.12);--text:#14211e;--muted:#5d6c67;--mint:#7b858f;--mint2:#aeb6bf;--night:#091311;--night2:#101d1a;--nightText:#f2f7f5;--max:1200px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;background-image:linear-gradient(rgba(16,40,34,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(16,40,34,.04) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;background-image:linear-gradient(rgba(16,40,34,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(16,40,34,.04) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
 a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;font-size:11px;color:var(--mint)}.muted{color:var(--muted)}.accent{color:var(--mint)}.section{padding:112px 0;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:20px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--mint)}.section-head{max-width:720px;margin-bottom:48px}.section-head h2{font-size:clamp(34px,5vw,58px);line-height:1.06;letter-spacing:-.055em;margin:0 0 18px;font-weight:800}.section-head p{font-size:17px;max-width:600px;color:var(--muted);margin:0}
 .progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--mint2),#c1c7ce);z-index:1000}
 .nav{position:fixed;z-index:100;top:0;left:0;right:0;border-bottom:1px solid rgba(255,255,255,.12);transition:background .3s,border-color .3s,padding .3s;padding:18px 0;color:#f4faf7}.nav.scrolled{background:rgba(248,250,249,.94);backdrop-filter:blur(16px);border-color:var(--line);padding:12px 0;color:var(--text)}.nav-inner{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.06em}.brand img{width:34px;height:34px;border-radius:50%;border:1px solid rgba(178,186,194,.5)}.brand-mark{color:#b2bac2}.nav.scrolled .brand-mark{color:var(--mint)}.nav-links{display:flex;align-items:center;gap:32px;font-size:13px;color:inherit;opacity:.9}.nav-links a:not(.btn):hover{color:#bdc4cb}.nav.scrolled .nav-links a:not(.btn):hover{color:var(--mint)}.menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:12px;padding:9px 12px}.nav.scrolled .menu-toggle{border-color:var(--line)}
@@ -726,17 +726,22 @@ body:not(.dark) .spatial-label{
 }
 
 /* REFINAMIENTO GLOBAL — estabilidad visual, accesibilidad y movimiento intencional */
-/* Giro 3D de media vuelta: el contenido conserva la lectura horizontal. */
-.ecosystem-visual{perspective:1500px}
+/* Profundidad 3D visible: balanceo sobre el eje vertical sin girar el arte ni invertir los textos. */
+.ecosystem-visual{perspective:1800px}
 .ecosystem-orbit{
   transform-style:preserve-3d;
   backface-visibility:visible;
-  animation:ecosystemFlip 22s cubic-bezier(.45,0,.55,1) infinite alternate;
+  animation:ecosystemYaw 8s ease-in-out infinite alternate!important;
+  transform-origin:50% 50%;
   will-change:transform;
 }
-@keyframes ecosystemFlip{
-  0%{transform:rotateY(0deg) scaleX(1)}
-  100%{transform:rotateY(180deg) scaleX(-1)}
+@keyframes ecosystemYaw{
+  0%{transform:perspective(1800px) rotateY(-16deg) rotateX(2deg) translateY(0) scale(1)}
+  50%{transform:perspective(1800px) rotateY(0deg) rotateX(0deg) translateY(-5px) scale(1.01)}
+  100%{transform:perspective(1800px) rotateY(16deg) rotateX(-2deg) translateY(0) scale(1)}
+}
+@media(prefers-reduced-motion:reduce){
+  .ecosystem-orbit{animation:none!important;transform:none!important}
 }
 /* Mantener el acento plateado también en los estados de teclado. */
 :where(a,button,[role="button"],input,select,textarea):focus-visible{
@@ -909,6 +914,660 @@ html{scroll-padding-top:88px}
   .process-stage .step h3,.process-stage .step p{transition:none!important}
 }
 
+
+
+/* Órbita de módulos alrededor de la ilustración ORIGINAL, sin alterar cerebro ni logotipo. */
+.ecosystem-visual{max-width:900px;overflow:visible}
+.ecosystem-orbit{position:relative;width:100%;aspect-ratio:1578/941;overflow:visible;perspective:1200px;animation:none!important;transform:none!important}
+.ecosystem-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:1!important;filter:none!important;pointer-events:none}
+.ecosystem-cards{position:absolute;inset:0;z-index:5;transform-style:preserve-3d;animation:botonCardsOrbit 42s linear infinite;transform-origin:50% 50%}
+@keyframes botonCardsOrbit{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.ecosystem-cards .ecosystem-hotspot{position:absolute;left:var(--orbit-x);top:var(--orbit-y);width:clamp(142px,18%,166px);height:82px;transform:translate(-50%,-50%);animation:botonCardCounterOrbit 42s linear infinite;transform-origin:center;border:0;background:transparent}
+@keyframes botonCardCounterOrbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
+.ecosystem-cards .hs-whatsapp{--orbit-x:50%;--orbit-y:6%}
+.ecosystem-cards .hs-instagram{--orbit-x:70.6%;--orbit-y:16.3%}
+.ecosystem-cards .hs-calendar{--orbit-x:81.5%;--orbit-y:42.4%}
+.ecosystem-cards .hs-data{--orbit-x:77.7%;--orbit-y:72%}
+.ecosystem-cards .hs-orders{--orbit-x:60.9%;--orbit-y:91.3%}
+.ecosystem-cards .hs-erp{--orbit-x:39.1%;--orbit-y:91.3%}
+.ecosystem-cards .hs-crm{--orbit-x:22.3%;--orbit-y:72%}
+.ecosystem-cards .hs-pqr{--orbit-x:18.5%;--orbit-y:42.4%}
+.ecosystem-cards .hs-payments{--orbit-x:29.4%;--orbit-y:16.3%}
+.ecosystem-cards .ecosystem-hotspot span{transition:scale .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease;position:absolute;inset:0;box-sizing:border-box;width:100%;height:100%;min-height:0;max-height:none;padding:12px 13px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;white-space:normal;text-align:left;border:1px solid rgba(255,255,255,.98);border-radius:14px;background:linear-gradient(145deg,rgba(255,255,255,.99),rgba(222,227,233,.97));box-shadow:0 9px 24px rgba(35,43,53,.16),inset 0 1px 0 #fff;opacity:1;pointer-events:auto;overflow:visible;transform:none}
+.ecosystem-cards .ecosystem-hotspot b{display:block;font-size:12px;line-height:1.25;color:#303740;white-space:normal;overflow-wrap:anywhere}
+.ecosystem-cards .ecosystem-hotspot small{display:block;font-size:9px;line-height:1.35;color:#68717c;white-space:normal;overflow-wrap:anywhere}
+.ecosystem-cards .ecosystem-hotspot .instagram-glyph{width:16px;height:16px;margin:0}
+.ecosystem-cards .ecosystem-hotspot:hover,.ecosystem-cards .ecosystem-hotspot:focus-visible,.ecosystem-cards .ecosystem-hotspot.is-active{z-index:30}
+.ecosystem-cards .ecosystem-hotspot:hover span,.ecosystem-cards .ecosystem-hotspot:focus-visible span,.ecosystem-cards .ecosystem-hotspot.is-active span{scale:1.22;box-shadow:0 22px 44px rgba(25,32,42,.28),inset 0 1px 0 #fff}
+.ecosystem-orbit:has(.ecosystem-hotspot:hover) .ecosystem-cards,.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible) .ecosystem-cards,.ecosystem-orbit:has(.ecosystem-hotspot.is-active) .ecosystem-cards,.ecosystem-orbit:has(.ecosystem-hotspot:hover) .ecosystem-hotspot,.ecosystem-orbit:has(.ecosystem-hotspot:focus-visible) .ecosystem-hotspot,.ecosystem-orbit:has(.ecosystem-hotspot.is-active) .ecosystem-hotspot{animation-play-state:paused}
+@media(max-width:640px){.ecosystem-visual{width:100%;margin:0}.ecosystem-cards .ecosystem-hotspot{width:clamp(104px,25%,124px);height:66px}.ecosystem-cards .ecosystem-hotspot span{padding:8px 9px;gap:4px;border-radius:10px}.ecosystem-cards .ecosystem-hotspot b{font-size:10px}.ecosystem-cards .ecosystem-hotspot small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.ecosystem-cards,.ecosystem-cards .ecosystem-hotspot{animation:none!important}}
+
+
+/* SHOWCASE PREMIUM — profundidad sutil, foco visual y movimiento contenido */
+.experience-stage .showcase-grid{align-items:stretch;gap:20px}
+.experience-stage .show-card{
+  isolation:isolate;min-height:365px;padding:30px;
+  border:1px solid rgba(105,115,126,.2);border-radius:18px;
+  background:linear-gradient(145deg,#fff 0%,#fbfcfd 58%,#f4f6f8 100%);
+  box-shadow:0 5px 18px rgba(22,29,37,.035),inset 0 1px 0 rgba(255,255,255,.95);
+  transition:transform .42s cubic-bezier(.2,.7,.2,1),border-color .35s ease,box-shadow .42s ease;
+}
+.experience-stage .show-card:before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 78% 8%,rgba(157,166,175,.15),transparent 48%);
+  opacity:.55;transition:opacity .4s ease;
+}
+.experience-stage .show-card>*:not(.card-visual){position:relative;z-index:2}
+.experience-stage .show-card .card-visual{z-index:1;left:22px;right:22px;bottom:20px;height:148px;border-radius:13px;border:1px solid rgba(91,102,114,.22);background:#101715;box-shadow:0 10px 26px rgba(10,18,24,.12);transform:translateZ(0)}
+.experience-stage .show-card .card-visual video{transition:transform .65s cubic-bezier(.2,.7,.2,1),opacity .4s ease;transform:scale(1.001)}
+.experience-stage .show-card:hover,
+.experience-stage .show-card:focus-within{
+  transform:translateY(-7px);border-color:rgba(111,124,138,.48);
+  box-shadow:0 20px 42px rgba(22,29,37,.105),0 3px 9px rgba(22,29,37,.035),inset 0 1px 0 #fff;
+}
+.experience-stage .show-card:hover:before,
+.experience-stage .show-card:focus-within:before{opacity:1}
+.experience-stage .show-card:hover .card-visual video,
+.experience-stage .show-card:focus-within .card-visual video{transform:scale(1.045);opacity:1}
+.experience-stage .show-card .card-index{color:#687480;letter-spacing:.105em}
+.experience-stage .show-card h3{color:#151b22;line-height:1.12;max-width:520px}
+.experience-stage .show-card p{color:#626d78;line-height:1.65}
+.experience-stage .show-card .show-tag{box-shadow:0 5px 16px rgba(10,18,24,.12)}
+@media(max-width:900px){
+  .experience-stage .showcase-grid{gap:16px}
+  .experience-stage .show-card{padding:24px;min-height:360px}
+  .experience-stage .show-card .card-visual{left:18px;right:18px;bottom:18px}
+}
+@media(max-width:640px){
+  .experience-stage .show-card,.experience-stage .show-card.wide,.experience-stage .show-card.tall{min-height:340px;padding:22px;border-radius:15px}
+  .experience-stage .show-card .card-visual{left:16px;right:16px;bottom:16px;height:138px}
+  .experience-stage .show-card:hover{transform:none;box-shadow:0 5px 18px rgba(22,29,37,.045)}
+}
+@media(hover:none){
+  .experience-stage .show-card:hover{transform:none}
+  .experience-stage .show-card:hover .card-visual video{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-stage .show-card,.experience-stage .show-card:before,.experience-stage .show-card .card-visual video{transition:none!important}
+  .experience-stage .show-card:hover,.experience-stage .show-card:focus-within{transform:none}
+}
+
+
+/* UNIFICAR INTERACCIÓN EN LAS SIETE TARJETAS DE SOLUCIONES */
+.experience-stage .show-card,
+.experience-stage .show-card.wide,
+.experience-stage .show-card.tall{
+  transform:translateY(0);
+  border-color:rgba(105,115,126,.2);
+  box-shadow:0 5px 18px rgba(22,29,37,.045),inset 0 1px 0 rgba(255,255,255,.95);
+}
+.experience-stage .show-card:is(:hover,:focus-within,:active){
+  transform:translateY(-7px);
+  border-color:rgba(111,124,138,.48);
+  box-shadow:0 20px 42px rgba(22,29,37,.105),0 3px 9px rgba(22,29,37,.035),inset 0 1px 0 #fff;
+}
+.experience-stage .show-card:is(:hover,:focus-within,:active):before{opacity:1}
+.experience-stage .show-card:is(:hover,:focus-within,:active) .card-visual video{transform:scale(1.045);opacity:1}
+.experience-stage .show-card .card-visual{transition:border-color .35s ease,box-shadow .4s ease}
+.experience-stage .show-card:is(:hover,:focus-within,:active) .card-visual{border-color:rgba(190,198,207,.48);box-shadow:0 14px 30px rgba(10,18,24,.2)}
+@media(hover:none){
+  .experience-stage .show-card:active{transform:translateY(-3px);box-shadow:0 12px 28px rgba(22,29,37,.09)}
+  .experience-stage .show-card:active .card-visual video{transform:scale(1.025)}
+}
+/* CÓMO FUNCIONA — cuatro etapas conectadas como una ruta visual */
+.process-stage .workflow{
+  gap:16px;align-items:stretch;position:relative;
+}
+.process-stage .workflow:before{
+  top:43px;left:9%;right:9%;height:2px;
+  background:linear-gradient(90deg,rgba(140,149,159,.12),rgba(117,129,142,.55),rgba(140,149,159,.12));
+  opacity:1;
+}
+.process-stage .step{
+  min-width:0;min-height:248px;padding:22px 20px 24px;
+  border:1px solid rgba(112,123,135,.2);border-radius:17px;
+  background:linear-gradient(150deg,#fff 0%,#fafbfc 70%,#f2f4f6 100%);
+  box-shadow:0 7px 22px rgba(22,29,37,.045),inset 0 1px 0 #fff;
+  transition:transform .38s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .38s;
+}
+.process-stage .step:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(circle at 50% 16%,rgba(157,166,175,.16),transparent 58%);
+  opacity:.5;transition:opacity .35s;
+}
+.process-stage .step-dot{
+  width:58px;height:58px;margin:0 auto 25px;
+  display:grid;place-items:center;border-radius:17px;
+  border:1px solid rgba(112,123,135,.32);
+  background:linear-gradient(145deg,#fff,#e9edf1);
+  color:#4f5b67;font-size:13px;font-weight:600;
+  box-shadow:0 7px 17px rgba(22,29,37,.08),inset 0 1px 0 #fff;
+  transition:transform .35s,border-color .35s,box-shadow .35s;
+}
+.process-stage .step h3,.process-stage .step p{position:relative;z-index:1;text-align:center}
+.process-stage .step h3{margin:0 0 10px;color:#26313b!important;font-size:18px;line-height:1.25}
+.process-stage .step p{max-width:250px;margin:0 auto;color:#65717d!important;line-height:1.65}
+.process-stage .step:is(:hover,:focus-within){
+  transform:translateY(-7px);border-color:rgba(111,124,138,.48);
+  box-shadow:0 18px 38px rgba(22,29,37,.095),inset 0 1px 0 #fff;
+}
+.process-stage .step:is(:hover,:focus-within):before{opacity:1}
+.process-stage .step:is(:hover,:focus-within) .step-dot{
+  transform:translateY(-3px) scale(1.04);border-color:rgba(94,108,123,.55);
+  box-shadow:0 12px 24px rgba(22,29,37,.13),inset 0 1px 0 #fff;
+}
+@media(max-width:900px){
+  .process-stage .workflow{gap:14px}
+  .process-stage .workflow:before{display:none}
+  .process-stage .step{min-height:225px}
+}
+@media(max-width:640px){
+  .process-stage .workflow{grid-template-columns:1fr 1fr;gap:12px}
+  .process-stage .step{min-height:220px;padding:18px 14px}
+  .process-stage .step-dot{width:48px;height:48px;margin-bottom:18px;border-radius:14px}
+  .process-stage .step h3{font-size:16px}
+  .process-stage .step p{font-size:12px}
+  .process-stage .step:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-stage .show-card,.experience-stage .show-card:before,.experience-stage .show-card .card-visual,.experience-stage .show-card .card-visual video,
+  .process-stage .step,.process-stage .step:before,.process-stage .step-dot{transition:none!important}
+  .experience-stage .show-card:is(:hover,:focus-within,:active),.process-stage .step:is(:hover,:focus-within){transform:none}
+}
+
+
+/* SECTORES — tarjetas editoriales con profundidad y jerarquía */
+.industry-stage{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 8% 18%,rgba(174,183,192,.13),transparent 34%),
+    linear-gradient(180deg,#f7f8f9 0%,#fff 54%,#f5f6f7 100%);
+}
+.industry-stage:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:min(58vw,680px);
+  aspect-ratio:1;
+  right:-22%;
+  top:4%;
+  border:1px solid rgba(125,136,147,.09);
+  border-radius:50%;
+  box-shadow:0 0 0 42px rgba(125,136,147,.025),0 0 0 84px rgba(125,136,147,.018);
+  pointer-events:none;
+}
+.industry-stage .section-head{max-width:760px;margin-bottom:48px}
+.industry-stage .section-head h2{letter-spacing:-.065em}
+.industry-stage .section-head p{max-width:570px;line-height:1.7;color:#68717a}
+.industry-stage .industries{gap:16px}
+.industry-stage .industry{
+  min-height:205px;
+  padding:27px 28px 25px;
+  border-color:rgba(112,123,134,.17);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(247,248,249,.96));
+  box-shadow:0 8px 24px rgba(25,32,40,.035);
+}
+.industry-stage .industry:after{
+  content:"";
+  position:absolute;
+  width:116px;height:116px;
+  right:-42px;bottom:-52px;
+  border:1px solid rgba(139,149,159,.14);
+  border-radius:50%;
+  box-shadow:0 0 0 13px rgba(139,149,159,.025),0 0 0 27px rgba(139,149,159,.018);
+  transition:transform .5s cubic-bezier(.2,.75,.25,1),opacity .35s;
+  opacity:.65;
+  pointer-events:none;
+}
+.industry-stage .industry:hover:after{transform:scale(1.22);opacity:1}
+.industry-stage .industry .icon{
+  width:46px;height:46px;
+  border-radius:14px;
+  background:linear-gradient(145deg,#fff,#edf0f2);
+  box-shadow:0 5px 14px rgba(25,32,40,.045),inset 0 1px #fff;
+  font-size:20px;
+}
+.industry-stage .industry h3{
+  position:relative;z-index:1;
+  margin:19px 0 8px;
+  font-size:18px;
+  letter-spacing:-.035em;
+  color:#20262c;
+}
+.industry-stage .industry p{
+  position:relative;z-index:1;
+  max-width:36ch;
+  font-size:13px;line-height:1.65;
+  color:#68717a;
+}
+@media(max-width:900px){
+  .industry-stage .industries{gap:13px}
+  .industry-stage .industry{min-height:195px;padding:24px}
+}
+@media(max-width:640px){
+  .industry-stage .section-head{margin-bottom:30px}
+  .industry-stage .industries{grid-template-columns:1fr;gap:11px}
+  .industry-stage .industry{min-height:0;padding:21px}
+  .industry-stage .industry h3{margin-top:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  .industry-stage .industry:after{transition:none}
+}
+
+
+
+/* REFINAMIENTO FINAL — NOSOTROS, RECURSOS Y PIE DE PÁGINA */
+#nosotros{background:linear-gradient(180deg,#f0f2f4 0%,#e8ebef 100%);padding-block:clamp(76px,9vw,118px)}
+#nosotros .about{
+  position:relative;isolation:isolate;overflow:hidden;
+  grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);
+  gap:clamp(32px,5vw,76px);padding:clamp(30px,4.5vw,62px);
+  border:1px solid rgba(218,225,232,.17);border-radius:22px;
+  background:radial-gradient(ellipse at 82% 48%,rgba(170,184,199,.13),transparent 42%),linear-gradient(135deg,#111820 0%,#202832 58%,#121920 100%);
+  box-shadow:0 28px 75px rgba(28,37,48,.14),inset 0 1px 0 rgba(255,255,255,.08);
+}
+#nosotros .about:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.035),transparent 45%)}
+#nosotros .about>div:first-child{max-width:590px}
+#nosotros .about h2{max-width:560px;font-size:clamp(34px,4.2vw,56px);line-height:1.04;letter-spacing:-.065em}
+#nosotros .about p{max-width:560px;color:#c3cbd3;font-size:14px;line-height:1.8}
+#nosotros .about-visual{min-height:390px;isolation:isolate}
+#nosotros .about-emblem{position:relative;z-index:2;width:clamp(155px,18vw,220px);aspect-ratio:1;display:grid;place-items:center;border:1px solid rgba(225,231,237,.24);border-radius:50%;background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.16),rgba(255,255,255,.035) 55%,rgba(5,10,15,.28));box-shadow:0 24px 65px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.16)}
+#nosotros .about-emblem img{width:68%;height:auto;max-height:68%;object-fit:contain;border-radius:50%;filter:drop-shadow(0 12px 20px rgba(0,0,0,.22))}
+#nosotros .about-emblem>span{position:absolute;bottom:15px;font:9px "DM Mono",monospace;letter-spacing:.2em;color:#d7dde3}
+#nosotros .about-orbit-ring{border-color:rgba(211,220,229,.2)}
+#nosotros .about-orbit-ring.ring-b{border-color:rgba(211,220,229,.13)}
+#nosotros .about-chip{border-color:rgba(226,232,238,.34);background:linear-gradient(145deg,rgba(65,75,87,.96),rgba(26,33,42,.97));box-shadow:0 16px 36px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.15)}
+#nosotros .about-visual .core-label{bottom:2px;color:#c7ced6!important;-webkit-text-fill-color:#c7ced6!important}
+.resource-stage{background:linear-gradient(180deg,#f5f6f8,#e9edf1)}
+.resource-stage .feature{border-bottom-color:rgba(98,110,123,.22);border-radius:10px;padding:28px 18px;transition:transform .3s,background .3s,box-shadow .3s,padding .3s}
+.resource-stage .feature:hover{transform:translateY(-3px);padding-left:26px;background:#fff;box-shadow:0 15px 34px rgba(30,40,52,.07)}
+.resource-stage .feature-num{font-size:17px;color:#59636e!important;-webkit-text-fill-color:#59636e!important}
+.resource-stage .feature h3{color:#20262d}
+.premium-cta{border-top:1px solid rgba(210,218,226,.12);border-bottom:1px solid rgba(210,218,226,.12)}
+.premium-cta .wrap{z-index:1}
+.premium-cta .cta-actions{gap:14px}
+.premium-cta .btn{min-width:190px;min-height:52px;border-radius:12px}
+.premium-cta .btn-primary{border:1px solid rgba(255,255,255,.48)}
+.premium-cta .btn-ghost{backdrop-filter:blur(10px)}
+.footer{background:linear-gradient(145deg,#0d1319,#151d26);border-top:1px solid rgba(216,224,232,.15);padding-top:clamp(48px,6vw,76px)}
+.footer-grid{display:grid;grid-template-columns:minmax(260px,1.4fr) minmax(130px,.7fr) minmax(250px,1fr);gap:clamp(28px,5vw,76px);align-items:start}
+.footer-grid>div:first-child{grid-column:auto}
+.footer .brand{font-size:23px;letter-spacing:-.055em}
+.footer .brand img{width:38px;height:38px;object-fit:cover}
+.footer-grid>div:first-child p{max-width:390px!important;color:#b7c0c9;line-height:1.8}
+.footer h4{font:10px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase;color:#e6eaee;margin:6px 0 18px}
+.footer-links{gap:13px}
+.footer-links a{color:#b7c0c9;transition:color .2s,transform .2s}
+.footer-links a:hover{color:#f2f4f6;transform:translateX(3px)}
+.footer-bottom{border-top-color:rgba(221,228,235,.14);color:#aeb8c2;padding-top:22px;margin-top:48px}
+.footer-bottom a{color:#d0d6dc}
+@media(max-width:900px){
+ #nosotros .about{grid-template-columns:1fr;gap:18px}
+ #nosotros .about-visual{min-height:350px}
+ .footer-grid{grid-template-columns:1.2fr .8fr;gap:34px}
+ .footer-grid>div:last-child{grid-column:1/-1}
+}
+@media(max-width:640px){
+ #nosotros{padding-block:70px}
+ #nosotros .about{padding:27px 21px;gap:10px;border-radius:18px}
+ #nosotros .about h2{font-size:36px}
+ #nosotros .about p{font-size:13px}
+ #nosotros .about-visual{min-height:295px;margin-inline:-8px}
+ #nosotros .about-emblem{width:150px}
+ #nosotros .about-orbit-ring.ring-a{width:220px}
+ #nosotros .about-orbit-ring.ring-b{width:265px}
+ #nosotros .about-chip{font-size:9px;padding:9px 10px}
+ #nosotros .about-chip.chip-a{left:0;top:7%}
+ #nosotros .about-chip.chip-b{right:0;top:43%}
+ #nosotros .about-chip.chip-c{left:1%;bottom:8%}
+ #nosotros .about-visual .core-label{font-size:7px;letter-spacing:.1em}
+ .resource-stage .feature{grid-template-columns:38px 1fr;gap:9px;padding:22px 8px}
+ .resource-stage .feature p{grid-column:2}
+ .premium-cta{padding-block:82px}
+ .premium-cta h2{font-size:clamp(42px,12vw,58px)}
+ .premium-cta .cta-actions{flex-direction:column;align-items:stretch}
+ .premium-cta .btn{width:100%}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:28px 18px}
+ .footer-grid>div:first-child{grid-column:1/-1}
+ .footer-grid>div:last-child{grid-column:1/-1}
+ .footer-bottom{gap:12px;margin-top:32px}
+}
+@media(prefers-reduced-motion:reduce){
+ #nosotros .about-orbit-ring,#nosotros .about-chip{animation:none!important}
+ .resource-stage .feature,.footer-links a{transition:none!important}
+}
+
+
+
+/* MÓVIL — separar el contenido textual de las siete áreas visuales */
+@media(max-width:640px){
+  .experience-stage .showcase-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .experience-stage .show-card,
+  .experience-stage .show-card.wide,
+  .experience-stage .show-card.tall{
+    display:flex;flex-direction:column;align-items:stretch;
+    grid-column:1;min-width:0;min-height:0;height:auto;
+    padding:22px 20px 18px!important;
+    overflow:hidden;gap:0;
+  }
+  .experience-stage .show-card .card-index{
+    display:block;position:relative;z-index:1;
+    font-size:9px;line-height:1.5;margin:0 0 8px;
+  }
+  .experience-stage .show-card h3{
+    position:relative;z-index:1;
+    margin:0 0 9px;font-size:clamp(21px,6vw,25px);
+    line-height:1.14;max-width:none;
+  }
+  .experience-stage .show-card p{
+    position:relative;z-index:1;
+    margin:0;max-width:none;font-size:12px;line-height:1.55;
+  }
+  .experience-stage .show-card .card-visual,
+  .experience-stage .show-card .card-visual.visual-calendar,
+  .experience-stage .show-card .card-visual.visual-ownership{
+    position:relative;inset:auto;
+    display:block;flex:0 0 auto;
+    width:100%;height:clamp(142px,43vw,178px);
+    margin:17px 0 0;border-radius:11px;
+    overflow:hidden;
+  }
+  .experience-stage .show-card .card-visual video{
+    display:block;width:100%;height:100%;object-fit:cover;
+  }
+  .experience-stage .show-card .show-tag{
+    position:relative;inset:auto;align-self:flex-start;
+    display:inline-flex;max-width:100%;
+    margin:11px 0 0;font-size:8px;line-height:1.4;
+    white-space:normal;
+  }
+  .experience-stage .show-card:is(:hover,:focus-within,:active){
+    transform:none;
+  }
+  .experience-stage .show-card:is(:hover,:focus-within,:active) .card-visual video{
+    transform:none;
+  }
+}
+
+
+/* REVELADO CINEMATOGRÁFICO — profundidad suave al entrar en escena */
+.reveal{
+  filter:blur(7px);
+  transition:
+    opacity .86s cubic-bezier(.2,.7,.2,1),
+    transform .86s cubic-bezier(.2,.7,.2,1),
+    filter .86s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.visible{filter:blur(0)}
+@media(max-width:640px){
+  .reveal{filter:blur(5px);transition-duration:.72s}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal,.reveal.visible{filter:none!important;transition:none!important}
+}
+
+
+/* ATMÓSFERA ENTRE ESCENAS — luz ambiental plateada, sin imágenes ni librerías externas */
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage){
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  width:clamp(420px,68vw,900px);
+  aspect-ratio:1;
+  right:-24%;
+  top:-32%;
+  border-radius:50%;
+  opacity:0;
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(190,198,207,.22),transparent 55%),
+    radial-gradient(ellipse at 65% 65%,rgba(129,143,158,.10),transparent 62%);
+  transform:translate3d(-3%,0,0) scale(.94);
+}
+:where(.manifesto-stage,.resource-stage)::after{
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(177,187,198,.26),transparent 56%),
+    radial-gradient(ellipse at 65% 65%,rgba(130,143,157,.10),transparent 64%);
+}
+:where(.experience-stage,.process-stage)::after{
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(155,170,187,.17),transparent 56%),
+    radial-gradient(ellipse at 65% 65%,rgba(112,130,150,.12),transparent 64%);
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage) > .wrap{
+  position:relative;
+  z-index:1;
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage).scene-active::after{
+  opacity:1;
+  animation:scene-drift 26s ease-in-out infinite alternate;
+  will-change:transform,opacity;
+}
+@keyframes scene-drift{
+  0%{transform:translate3d(-3%,0,0) scale(.94);opacity:.45}
+  50%{transform:translate3d(1%,4%,0) scale(1.02);opacity:.78}
+  100%{transform:translate3d(-5%,7%,0) scale(.97);opacity:.55}
+}
+@media(max-width:640px){
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+    width:115vw;right:-48%;top:-16%;opacity:.65;
+  }
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage).scene-active::after{
+    animation-duration:34s;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+    animation:none!important;transform:none!important;opacity:.35;
+  }
+}
+
+
+
+  /* PROFUNDIDAD INTERACTIVA — microrelieve inspirado en React Bits / Aceternity,
+     sin JavaScript adicional, sin alterar contenido ni comportamiento táctil. */
+  @media (hover:hover) and (pointer:fine){
+    .experience-stage .show-card{
+      transform:perspective(1200px) translateY(0) translateZ(0);
+      transform-style:preserve-3d;
+    }
+    .experience-stage .show-card::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:3;
+      pointer-events:none;
+      border-radius:inherit;
+      background:linear-gradient(112deg,transparent 28%,rgba(255,255,255,.34) 46%,rgba(190,199,208,.12) 52%,transparent 68%);
+      transform:translateX(-115%);
+      opacity:0;
+      transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .25s ease;
+    }
+    .experience-stage .show-card:is(:hover,:focus-within){
+      transform:perspective(1200px) translateY(-7px) rotateX(.65deg) scale(1.008);
+    }
+    .experience-stage .show-card:is(:hover,:focus-within)::after{
+      transform:translateX(115%);
+      opacity:1;
+    }
+    .experience-stage .show-card h3,
+    .experience-stage .show-card p,
+    .experience-stage .show-card .card-index,
+    .experience-stage .show-card .show-tag{
+      transform:translateZ(8px);
+    }
+    .experience-stage .show-card .card-visual{
+      transform:translateZ(13px);
+    }
+    .industry-stage .industry{
+      transform:perspective(1100px) translateY(0) rotateX(0);
+      transform-style:preserve-3d;
+    }
+    .industry-stage .industry:is(:hover,:focus-within){
+      transform:perspective(1100px) translateY(-6px) rotateX(.7deg);
+      box-shadow:0 20px 38px rgba(25,34,44,.09),inset 0 1px 0 rgba(255,255,255,.96);
+    }
+    .industry-stage .industry .icon,
+    .industry-stage .industry h3,
+    .industry-stage .industry p{
+      transform:translateZ(9px);
+    }
+  }
+  @media(prefers-reduced-motion:reduce){
+    .experience-stage .show-card,
+    .experience-stage .show-card::after,
+    .experience-stage .show-card h3,
+    .experience-stage .show-card p,
+    .experience-stage .show-card .card-index,
+    .experience-stage .show-card .show-tag,
+    .experience-stage .show-card .card-visual,
+    .industry-stage .industry,
+    .industry-stage .industry .icon,
+    .industry-stage .industry h3,
+    .industry-stage .industry p{
+      transform:none!important;
+      transition:none!important;
+    }
+    .experience-stage .show-card::after{display:none}
+  }
+
+
+/* AJUSTE PUNTUAL: dar aire al título del paso 03 sin alterar las demás tarjetas */
+.process-stage .step:nth-child(3) h3{
+  display:block;
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  padding-right:6px;
+  overflow:visible;
+  overflow-wrap:normal;
+  word-break:normal;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+@media(max-width:640px){
+  .process-stage .step:nth-child(3) h3{
+    font-size:16px;
+    letter-spacing:-.02em;
+    line-height:1.3;
+    padding-right:8px;
+  }
+}
+
+
+/* TABLET Y MÓVIL: evitar dos columnas estrechas en el flujo de pasos */
+@media(max-width:760px){
+  .process-stage .workflow{grid-template-columns:minmax(0,1fr)!important;gap:14px}
+  .process-stage .step{
+    display:grid;
+    grid-template-columns:58px minmax(0,1fr);
+    column-gap:16px;
+    min-width:0;
+    min-height:0;
+    padding:20px 22px;
+  }
+  .process-stage .step-dot{grid-column:1;grid-row:1 / span 2}
+  .process-stage .step h3{
+    grid-column:2;
+    min-width:0;
+    width:100%;
+    max-width:none;
+    margin:3px 0 7px;
+    padding:0;
+    font-size:18px;
+    line-height:1.3;
+    letter-spacing:-.02em;
+    overflow:visible;
+    overflow-wrap:normal;
+    word-break:normal;
+  }
+  .process-stage .step p{
+    grid-column:2;
+    min-width:0;
+    width:100%;
+    max-width:58ch;
+    margin:0;
+    font-size:14px;
+    line-height:1.6;
+    overflow-wrap:break-word;
+  }
+}
+@media(max-width:380px){
+  .process-stage .step{grid-template-columns:50px minmax(0,1fr);column-gap:12px;padding:18px}
+  .process-stage .step-dot{width:44px;height:44px}
+  .process-stage .step h3{font-size:16px}
+  .process-stage .step p{font-size:13px}
+}
+
+
+/* ESCRITORIO: mantener el texto y la demostración en el flujo de la tarjeta.
+   Así el bloque visual baja automáticamente cuando una descripción ocupa más líneas. */
+@media(min-width:641px){
+  .experience-stage .show-card,
+  .experience-stage .show-card.wide,
+  .experience-stage .show-card.tall{
+    display:flex;
+    flex-direction:column;
+    padding-bottom:18px!important;
+  }
+  .experience-stage .show-card .card-visual{
+    position:relative!important;
+    inset:auto!important;
+    left:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    width:100%;
+    flex:0 0 auto;
+    margin-top:auto;
+  }
+}
+
+
+/* ILUSTRACIONES ANIMADAS POR INDUSTRIA — SVG ligero, sin recursos externos */
+.industry-stage .industry{isolation:isolate}
+.industry-stage .industry .industry-art{
+  position:absolute;z-index:0;top:25px;right:9%;width:clamp(145px,19vw,220px);
+  height:150px;display:grid;place-items:center;pointer-events:none;
+  opacity:.9;transform-origin:50% 60%;
+}
+.industry-stage .industry-art svg{width:100%;height:100%;overflow:visible}
+.industry-stage .industry-art .art-line{
+  fill:none;stroke:#7f8993;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
+}
+.industry-stage .industry-art .art-accent{
+  fill:rgba(174,181,188,.16);stroke:#a4adb6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+.industry-stage .industry-art .art-orbit{fill:none;stroke:#c0c7ce;stroke-width:1.6}
+.industry-stage .industry-art.art-shop{animation:industryFloat 5.8s ease-in-out infinite}
+.industry-stage .industry-art.art-food{animation:industryFloat 6.4s ease-in-out infinite reverse}
+.industry-stage .industry-art.art-fashion{animation:industryFloat 5.5s ease-in-out infinite}
+.industry-stage .industry-art.art-calendar{animation:industryFloat 6.1s ease-in-out infinite reverse}
+.industry-stage .industry-art.art-shop .art-accent{animation:industryPulse 3.8s ease-in-out infinite}
+.industry-stage .industry-art.art-food .art-accent{transform-origin:111px 76px;animation:industryPulse 4.2s ease-in-out infinite}
+.industry-stage .industry-art.art-fashion .art-accent{animation:industryPulse 3.6s ease-in-out infinite}
+.industry-stage .industry-art.art-calendar .art-orbit{transform-origin:157px 104px;animation:industryPulse 3.9s ease-in-out infinite}
+@keyframes industryFloat{0%,100%{translate:0 0;rotate:-1deg}50%{translate:0 -8px;rotate:1deg}}
+@keyframes industryPulse{0%,100%{opacity:.65}50%{opacity:1}}
+.industry-stage .industry h3,.industry-stage .industry p,.industry-stage .industry>.icon{z-index:1}
+@media(max-width:900px){
+ .industry-stage .industry .industry-art{width:clamp(135px,25vw,190px);right:7%;top:24px}
+}
+@media(max-width:640px){
+ .industry-stage .industry .industry-art{width:145px;height:112px;right:8%;top:17px;opacity:.65}
+}
+@media(prefers-reduced-motion:reduce){
+ .industry-stage .industry .industry-art,.industry-stage .industry .industry-art *{animation:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -926,7 +1585,7 @@ html{scroll-padding-top:88px}
         <a href="#ecosistema">Ecosistema</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Nosotros</a>
         <a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Agendar demo <span class="arrow">↗</span></a>
       </nav>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </header>
 
@@ -944,20 +1603,20 @@ html{scroll-padding-top:88px}
           <div class="hero-note"><span class="pulse"></span><span>Atención asistida por IA · Personas al control de las decisiones clave</span></div>
         </div>
         <div class="ecosystem-visual" aria-label="Ecosistema Bot-On: imagen original con módulos interactivos">
-          <div class="ecosystem-orbit">
-            <img class="ecosystem-art" src="ecosistema-boton.webp.png" alt="Ilustración del ecosistema de inteligencia artificial de Bot-On con módulos de WhatsApp, Instagram, citas, pedidos, CRM, ERP, PQR y lectura de pagos" width="1578" height="941" fetchpriority="high">
-            
-            <button class="ecosystem-hotspot hs-whatsapp" type="button" aria-label="WhatsApp con IA"><span><b>WhatsApp con IA</b><small>Atención multimodal 24/7: texto, notas de voz e imágenes.</small></span></button>
-            <button class="ecosystem-hotspot hs-instagram" type="button" aria-label="Instagram con IA"><span><svg class="instagram-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><b>Instagram con IA</b><small>Atención inteligente para mensajes y consultas que llegan por Instagram.</small></span></button>
-            <button class="ecosystem-hotspot hs-calendar" type="button" aria-label="Citas y calendario"><span><b>Citas y calendario</b><small>Agenda conectada con Google Calendar, cambios y recordatorios.</small></span></button>
-            <button class="ecosystem-hotspot hs-data" type="button" aria-label="Información segura"><span><b>Datos bajo tu control</b><small>La información vive en las cuentas de Google Sheets y Drive del cliente.</small></span></button>
-            <button class="ecosystem-hotspot hs-orders" type="button" aria-label="Pedidos y despachos"><span><b>Pedidos y despachos</b><small>Catálogo, fotos de productos, envíos y pagos contraentrega.</small></span></button>
-            <button class="ecosystem-hotspot hs-erp" type="button" aria-label="ERP"><span><b>ERP empresarial</b><small>Herramientas web para administrar y conectar la operación.</small></span></button>
-            <button class="ecosystem-hotspot hs-crm" type="button" aria-label="CRM"><span><b>CRM comercial</b><small>Clientes, ventas, pedidos y seguimiento desde un panel web.</small></span></button>
-            <button class="ecosystem-hotspot hs-pqr" type="button" aria-label="PQR y Habeas Data"><span><b>PQR + Habeas Data</b><small>Registro de solicitudes y alertas al negocio, con enfoque en Ley 1581.</small></span></button>
-            <button class="ecosystem-hotspot hs-payments" type="button" aria-label="Lectura de pagos"><span><b>Comprobantes y abonos</b><small>Lectura de soportes, control de abonos y revisión del pago.</small></span></button>
-          </div>
-          <p class="ecosystem-caption">Pasa el cursor o selecciona cada módulo para explorar · Ecosistema Bot-On</p>
+          <div class="ecosystem-orbit" aria-label="Núcleo central Bot-On con módulos orbitales">
+            <img class="ecosystem-art" src="ecosistema-boton.webp.png" alt="Ilustración original del ecosistema Bot-On" width="1578" height="941" fetchpriority="high">
+            <div class="ecosystem-cards">
+              <button class="ecosystem-hotspot hs-whatsapp" type="button" aria-label="WhatsApp con IA"><span><b>WhatsApp con IA</b><small>Atención multimodal 24/7: texto, notas de voz e imágenes.</small></span></button>
+              <button class="ecosystem-hotspot hs-instagram" type="button" aria-label="Instagram con IA"><span><svg class="instagram-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><b>Instagram con IA</b><small>Atención inteligente para mensajes y consultas que llegan por Instagram.</small></span></button>
+              <button class="ecosystem-hotspot hs-calendar" type="button" aria-label="Citas y calendario"><span><b>Citas y calendario</b><small>Agenda conectada con Google Calendar, cambios y recordatorios.</small></span></button>
+              <button class="ecosystem-hotspot hs-data" type="button" aria-label="Información segura"><span><b>Datos bajo tu control</b><small>La información vive en las cuentas de Google Sheets y Drive del cliente.</small></span></button>
+              <button class="ecosystem-hotspot hs-orders" type="button" aria-label="Pedidos y despachos"><span><b>Pedidos y despachos</b><small>Catálogo, fotos de productos, envíos y pagos contraentrega.</small></span></button>
+              <button class="ecosystem-hotspot hs-erp" type="button" aria-label="ERP"><span><b>ERP empresarial</b><small>Herramientas web para administrar y conectar la operación.</small></span></button>
+              <button class="ecosystem-hotspot hs-crm" type="button" aria-label="CRM"><span><b>CRM comercial</b><small>Clientes, ventas, pedidos y seguimiento desde un panel web.</small></span></button>
+              <button class="ecosystem-hotspot hs-pqr" type="button" aria-label="PQR y Habeas Data"><span><b>PQR + Habeas Data</b><small>Registro de solicitudes y alertas al negocio, con enfoque en Ley 1581.</small></span></button>
+              <button class="ecosystem-hotspot hs-payments" type="button" aria-label="Lectura de pagos"><span><b>Comprobantes y abonos</b><small>Lectura de soportes, control de abonos y revisión del pago.</small></span></button>
+            </div>
+          </div>         <p class="ecosystem-caption">Pasa el cursor o selecciona cada módulo para explorar · Ecosistema Bot-On</p>
         </div>
       </div>
     </section>
@@ -1022,10 +1681,10 @@ html{scroll-padding-top:88px}
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Diseñado para tu realidad</div><h2>La tecnología se adapta<br><span class="accent">a tu negocio.</span></h2><p>Desde comercios que venden por redes sociales hasta equipos que necesitan ordenar sus procesos.</p></div>
         <div class="industries">
-          <article class="industry reveal"><div class="icon">◈</div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
-          <article class="industry reveal delay-1"><div class="icon">⌁</div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
-          <article class="industry reveal delay-2"><div class="icon">✳</div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
-          <article class="industry reveal delay-3"><div class="icon">◷</div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
+          <article class="industry reveal"><div class="icon">◈</div><div class="industry-art art-shop" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M72 58h76l-7 70H79z"/><path class="art-line" d="M91 59c0-17 7-27 19-27s19 10 19 27"/><path class="art-accent" d="M92 82h36v30H92z"/><path class="art-line" d="M101 96h18M110 87v18"/><circle class="art-orbit" cx="163" cy="40" r="13"/><path class="art-line" d="M157 40h12m-6-6v12"/></svg></div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
+          <article class="industry reveal delay-1"><div class="icon">⌁</div><div class="industry-art art-food" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M55 91h112c-5 24-23 36-56 36S60 115 55 91z"/><path class="art-line" d="M73 89c4-28 17-43 38-43s34 15 38 43"/><path class="art-line" d="M111 34v-8"/><circle class="art-orbit" cx="111" cy="23" r="5"/><path class="art-accent" d="M91 76c6-8 14-12 20-12s14 4 20 12"/><path class="art-line" d="M83 137h56"/></svg></div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
+          <article class="industry reveal delay-2"><div class="icon">✳</div><div class="industry-art art-fashion" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M110 37c-10-10-22-4-22 5 0 5 4 8 9 8h26c5 0 9-3 9-8 0-9-12-15-22-5z"/><path class="art-line" d="M97 50 61 81l12 15 37-25 37 25 12-15-36-31"/><path class="art-accent" d="M76 98h68l-7 30H83z"/><path class="art-line" d="M89 110h42"/></svg></div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
+          <article class="industry reveal delay-3"><div class="icon">◷</div><div class="industry-art art-calendar" aria-hidden="true"><svg viewBox="0 0 220 150"><rect class="art-line" x="64" y="38" width="92" height="88" rx="12"/><path class="art-line" d="M64 61h92M87 30v17m46-17v17"/><path class="art-accent" d="M82 78h15v14H82zM106 78h15v14h-15zM82 101h15v14H82z"/><circle class="art-orbit" cx="157" cy="104" r="19"/><path class="art-line" d="M157 93v12l8 5"/></svg></div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
         </div>
       </div>
     </section>
@@ -1046,7 +1705,7 @@ html{scroll-padding-top:88px}
       <div class="wrap">
         <div class="about reveal">
           <div><div class="eyebrow mono">Tecnología con propósito</div><h2>Construimos herramientas para que tu empresa avance.</h2><p>Bot-On es una solución colombiana de automatización comercial por WhatsApp e Instagram. Integra inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas web para ayudar a las empresas a organizar su operación.</p><p>Trabajamos para acercar tecnología útil a negocios que quieren atender mejor y gestionar sus procesos con más claridad.</p><div class="about-note"><strong>Transparencia:</strong> Bot-On recibe imágenes de comprobantes y las asocia a los pedidos. La revisión del documento y la confirmación del pago las realiza una persona responsable.</div></div>
-          <div class="about-visual"><div class="about-orbit-ring ring-a"></div><div class="about-orbit-ring ring-b"></div><div class="about-emblem"><img src="ecosistema-boton.webp.png" alt="Identidad visual del ecosistema Bot-On"><span>BOT-ON</span></div><div class="about-chip chip-a"><i>✳</i><span>IA multimodal 24/7</span></div><div class="about-chip chip-b"><i>⌘</i><span>CRM + ERP</span></div><div class="about-chip chip-c"><i>↗</i><span>Operación conectada</span></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
+          <div class="about-visual"><div class="about-orbit-ring ring-a"></div><div class="about-orbit-ring ring-b"></div><div class="about-emblem"><img src="ecosistema-boton.webp.png" alt="Identidad visual del ecosistema Bot-On" width="1578" height="941" loading="lazy" decoding="async"><span>BOT-ON</span></div><div class="about-chip chip-a"><i>✳</i><span>IA multimodal 24/7</span></div><div class="about-chip chip-b"><i>⌘</i><span>CRM + ERP</span></div><div class="about-chip chip-c"><i>↗</i><span>Operación conectada</span></div><div class="core-label">INTELIGENCIA · OPERACIÓN · CRECIMIENTO</div></div>
         </div>
       </div>
     </section>
@@ -1066,6 +1725,7 @@ html{scroll-padding-top:88px}
         <div class="eyebrow mono" style="justify-content:center">El siguiente paso empieza aquí</div>
         <h2>Haz que tu operación <span class="accent">avance.</span></h2>
         <p>Cuéntanos cómo funciona tu negocio y conversemos sobre las oportunidades para conectar tus procesos con Bot-On.</p>
+        <p class="implementation-note" style="font-size:12px;max-width:650px;margin:16px auto 0">Implementación en un plazo de 3 a 5 días hábiles, una vez confirmado el pago y recibida toda la información requerida. Sujeto a los tiempos de revisión y aprobación de perfiles por parte de Meta.</p>
         <div class="cta-actions"><a class="btn btn-primary" href="https://wa.me/573052926015?text=Hola%2C%20quiero%20conocer%20Bot-On%20y%20agendar%20una%20demo." target="_blank" rel="noopener">Hablemos por WhatsApp <span class="arrow">↗</span></a><a class="btn btn-ghost" href="https://www.instagram.com/botonhub/" target="_blank" rel="noopener">Instagram <span class="arrow">↗</span></a></div>
       </div>
     </section>
@@ -1097,6 +1757,19 @@ html{scroll-padding-top:88px}
       const items=document.querySelectorAll('.reveal');
       if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'));}
+
+      /* Activar la luz ambiental solo mientras cada escena está cerca de la pantalla. */
+      const ambientScenes=document.querySelectorAll('.manifesto-stage,.experience-stage,.process-stage,.resource-stage');
+      if(!reduceMotion.matches){
+        if('IntersectionObserver' in window){
+          const sceneObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+            entry.target.classList.toggle('scene-active',entry.isIntersecting);
+          }),{rootMargin:'120px 0px 120px 0px',threshold:0});
+          ambientScenes.forEach(scene=>sceneObserver.observe(scene));
+        }else{
+          ambientScenes.forEach(scene=>scene.classList.add('scene-active'));
+        }
+      }
 
       const modules=document.querySelectorAll('.ecosystem-hotspot');
       const closeModules=()=>modules.forEach(item=>{item.classList.remove('is-active');item.setAttribute('aria-expanded','false');});
