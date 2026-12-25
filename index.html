@@ -1371,6 +1371,75 @@ html{scroll-padding-top:88px}
   }
 }
 
+
+
+  /* PROFUNDIDAD INTERACTIVA — microrelieve inspirado en React Bits / Aceternity,
+     sin JavaScript adicional, sin alterar contenido ni comportamiento táctil. */
+  @media (hover:hover) and (pointer:fine){
+    .experience-stage .show-card{
+      transform:perspective(1200px) translateY(0) translateZ(0);
+      transform-style:preserve-3d;
+    }
+    .experience-stage .show-card::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:3;
+      pointer-events:none;
+      border-radius:inherit;
+      background:linear-gradient(112deg,transparent 28%,rgba(255,255,255,.34) 46%,rgba(190,199,208,.12) 52%,transparent 68%);
+      transform:translateX(-115%);
+      opacity:0;
+      transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .25s ease;
+    }
+    .experience-stage .show-card:is(:hover,:focus-within){
+      transform:perspective(1200px) translateY(-7px) rotateX(.65deg) scale(1.008);
+    }
+    .experience-stage .show-card:is(:hover,:focus-within)::after{
+      transform:translateX(115%);
+      opacity:1;
+    }
+    .experience-stage .show-card h3,
+    .experience-stage .show-card p,
+    .experience-stage .show-card .card-index,
+    .experience-stage .show-card .show-tag{
+      transform:translateZ(8px);
+    }
+    .experience-stage .show-card .card-visual{
+      transform:translateZ(13px);
+    }
+    .industry-stage .industry{
+      transform:perspective(1100px) translateY(0) rotateX(0);
+      transform-style:preserve-3d;
+    }
+    .industry-stage .industry:is(:hover,:focus-within){
+      transform:perspective(1100px) translateY(-6px) rotateX(.7deg);
+      box-shadow:0 20px 38px rgba(25,34,44,.09),inset 0 1px 0 rgba(255,255,255,.96);
+    }
+    .industry-stage .industry .icon,
+    .industry-stage .industry h3,
+    .industry-stage .industry p{
+      transform:translateZ(9px);
+    }
+  }
+  @media(prefers-reduced-motion:reduce){
+    .experience-stage .show-card,
+    .experience-stage .show-card::after,
+    .experience-stage .show-card h3,
+    .experience-stage .show-card p,
+    .experience-stage .show-card .card-index,
+    .experience-stage .show-card .show-tag,
+    .experience-stage .show-card .card-visual,
+    .industry-stage .industry,
+    .industry-stage .industry .icon,
+    .industry-stage .industry h3,
+    .industry-stage .industry p{
+      transform:none!important;
+      transition:none!important;
+    }
+    .experience-stage .show-card::after{display:none}
+  }
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
