@@ -1310,6 +1310,67 @@ html{scroll-padding-top:88px}
   .reveal,.reveal.visible{filter:none!important;transition:none!important}
 }
 
+
+/* ATMÓSFERA ENTRE ESCENAS — luz ambiental plateada, sin imágenes ni librerías externas */
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage){
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  width:clamp(420px,68vw,900px);
+  aspect-ratio:1;
+  right:-24%;
+  top:-32%;
+  border-radius:50%;
+  opacity:0;
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(190,198,207,.22),transparent 55%),
+    radial-gradient(ellipse at 65% 65%,rgba(129,143,158,.10),transparent 62%);
+  transform:translate3d(-3%,0,0) scale(.94);
+}
+:where(.manifesto-stage,.resource-stage)::after{
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(177,187,198,.26),transparent 56%),
+    radial-gradient(ellipse at 65% 65%,rgba(130,143,157,.10),transparent 64%);
+}
+:where(.experience-stage,.process-stage)::after{
+  background:
+    radial-gradient(ellipse at 38% 42%,rgba(155,170,187,.17),transparent 56%),
+    radial-gradient(ellipse at 65% 65%,rgba(112,130,150,.12),transparent 64%);
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage) > .wrap{
+  position:relative;
+  z-index:1;
+}
+:where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage).scene-active::after{
+  opacity:1;
+  animation:scene-drift 26s ease-in-out infinite alternate;
+  will-change:transform,opacity;
+}
+@keyframes scene-drift{
+  0%{transform:translate3d(-3%,0,0) scale(.94);opacity:.45}
+  50%{transform:translate3d(1%,4%,0) scale(1.02);opacity:.78}
+  100%{transform:translate3d(-5%,7%,0) scale(.97);opacity:.55}
+}
+@media(max-width:640px){
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+    width:115vw;right:-48%;top:-16%;opacity:.65;
+  }
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage).scene-active::after{
+    animation-duration:34s;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  :where(.manifesto-stage,.experience-stage,.process-stage,.resource-stage)::after{
+    animation:none!important;transform:none!important;opacity:.35;
+  }
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -1498,6 +1559,19 @@ html{scroll-padding-top:88px}
       const items=document.querySelectorAll('.reveal');
       if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'));}
+
+      /* Activar la luz ambiental solo mientras cada escena está cerca de la pantalla. */
+      const ambientScenes=document.querySelectorAll('.manifesto-stage,.experience-stage,.process-stage,.resource-stage');
+      if(!reduceMotion.matches){
+        if('IntersectionObserver' in window){
+          const sceneObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+            entry.target.classList.toggle('scene-active',entry.isIntersecting);
+          }),{rootMargin:'120px 0px 120px 0px',threshold:0});
+          ambientScenes.forEach(scene=>sceneObserver.observe(scene));
+        }else{
+          ambientScenes.forEach(scene=>scene.classList.add('scene-active'));
+        }
+      }
 
       const modules=document.querySelectorAll('.ecosystem-hotspot');
       const closeModules=()=>modules.forEach(item=>{item.classList.remove('is-active');item.setAttribute('aria-expanded','false');});
