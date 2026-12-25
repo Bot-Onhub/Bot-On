@@ -1293,6 +1293,23 @@ html{scroll-padding-top:88px}
   }
 }
 
+
+/* REVELADO CINEMATOGRÁFICO — profundidad suave al entrar en escena */
+.reveal{
+  filter:blur(7px);
+  transition:
+    opacity .86s cubic-bezier(.2,.7,.2,1),
+    transform .86s cubic-bezier(.2,.7,.2,1),
+    filter .86s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.visible{filter:blur(0)}
+@media(max-width:640px){
+  .reveal{filter:blur(5px);transition-duration:.72s}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal,.reveal.visible{filter:none!important;transition:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
