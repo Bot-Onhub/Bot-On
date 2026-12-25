@@ -1531,6 +1531,43 @@ html{scroll-padding-top:88px}
   }
 }
 
+
+/* ILUSTRACIONES ANIMADAS POR INDUSTRIA — SVG ligero, sin recursos externos */
+.industry-stage .industry{isolation:isolate}
+.industry-stage .industry .industry-art{
+  position:absolute;z-index:0;top:25px;right:9%;width:clamp(145px,19vw,220px);
+  height:150px;display:grid;place-items:center;pointer-events:none;
+  opacity:.9;transform-origin:50% 60%;
+}
+.industry-stage .industry-art svg{width:100%;height:100%;overflow:visible}
+.industry-stage .industry-art .art-line{
+  fill:none;stroke:#7f8993;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
+}
+.industry-stage .industry-art .art-accent{
+  fill:rgba(174,181,188,.16);stroke:#a4adb6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+.industry-stage .industry-art .art-orbit{fill:none;stroke:#c0c7ce;stroke-width:1.6}
+.industry-stage .industry-art.art-shop{animation:industryFloat 5.8s ease-in-out infinite}
+.industry-stage .industry-art.art-food{animation:industryFloat 6.4s ease-in-out infinite reverse}
+.industry-stage .industry-art.art-fashion{animation:industryFloat 5.5s ease-in-out infinite}
+.industry-stage .industry-art.art-calendar{animation:industryFloat 6.1s ease-in-out infinite reverse}
+.industry-stage .industry-art.art-shop .art-accent{animation:industryPulse 3.8s ease-in-out infinite}
+.industry-stage .industry-art.art-food .art-accent{transform-origin:111px 76px;animation:industryPulse 4.2s ease-in-out infinite}
+.industry-stage .industry-art.art-fashion .art-accent{animation:industryPulse 3.6s ease-in-out infinite}
+.industry-stage .industry-art.art-calendar .art-orbit{transform-origin:157px 104px;animation:industryPulse 3.9s ease-in-out infinite}
+@keyframes industryFloat{0%,100%{translate:0 0;rotate:-1deg}50%{translate:0 -8px;rotate:1deg}}
+@keyframes industryPulse{0%,100%{opacity:.65}50%{opacity:1}}
+.industry-stage .industry h3,.industry-stage .industry p,.industry-stage .industry>.icon{z-index:1}
+@media(max-width:900px){
+ .industry-stage .industry .industry-art{width:clamp(135px,25vw,190px);right:7%;top:24px}
+}
+@media(max-width:640px){
+ .industry-stage .industry .industry-art{width:145px;height:112px;right:8%;top:17px;opacity:.65}
+}
+@media(prefers-reduced-motion:reduce){
+ .industry-stage .industry .industry-art,.industry-stage .industry .industry-art *{animation:none!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://bot-on.online/#organization","name":"Bot-On","url":"https://bot-on.online/","logo":"https://static.wixstatic.com/media/d0ce54_be38c6945e9b4076a0c659ffaa864d84~mv2.png","description":"Solución colombiana de automatización comercial por WhatsApp e Instagram con inteligencia artificial, CRM, ERP, gestión de pedidos y herramientas para empresas.","sameAs":["https://www.instagram.com/botonhub/"]}
@@ -1644,10 +1681,10 @@ html{scroll-padding-top:88px}
       <div class="wrap">
         <div class="section-head reveal"><div class="eyebrow mono">Diseñado para tu realidad</div><h2>La tecnología se adapta<br><span class="accent">a tu negocio.</span></h2><p>Desde comercios que venden por redes sociales hasta equipos que necesitan ordenar sus procesos.</p></div>
         <div class="industries">
-          <article class="industry reveal"><div class="icon">◈</div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
-          <article class="industry reveal delay-1"><div class="icon">⌁</div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
-          <article class="industry reveal delay-2"><div class="icon">✳</div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
-          <article class="industry reveal delay-3"><div class="icon">◷</div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
+          <article class="industry reveal"><div class="icon">◈</div><div class="industry-art art-shop" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M72 58h76l-7 70H79z"/><path class="art-line" d="M91 59c0-17 7-27 19-27s19 10 19 27"/><path class="art-accent" d="M92 82h36v30H92z"/><path class="art-line" d="M101 96h18M110 87v18"/><circle class="art-orbit" cx="163" cy="40" r="13"/><path class="art-line" d="M157 40h12m-6-6v12"/></svg></div><h3>Tiendas digitales</h3><p>Atiende consultas de catálogo y acompaña las ventas que llegan desde redes sociales.</p></article>
+          <article class="industry reveal delay-1"><div class="icon">⌁</div><div class="industry-art art-food" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M55 91h112c-5 24-23 36-56 36S60 115 55 91z"/><path class="art-line" d="M73 89c4-28 17-43 38-43s34 15 38 43"/><path class="art-line" d="M111 34v-8"/><circle class="art-orbit" cx="111" cy="23" r="5"/><path class="art-accent" d="M91 76c6-8 14-12 20-12s14 4 20 12"/><path class="art-line" d="M83 137h56"/></svg></div><h3>Restaurantes</h3><p>Organiza solicitudes, datos de entrega y pedidos recibidos por WhatsApp.</p></article>
+          <article class="industry reveal delay-2"><div class="icon">✳</div><div class="industry-art art-fashion" aria-hidden="true"><svg viewBox="0 0 220 150"><path class="art-line" d="M110 37c-10-10-22-4-22 5 0 5 4 8 9 8h26c5 0 9-3 9-8 0-9-12-15-22-5z"/><path class="art-line" d="M97 50 61 81l12 15 37-25 37 25 12-15-36-31"/><path class="art-accent" d="M76 98h68l-7 30H83z"/><path class="art-line" d="M89 110h42"/></svg></div><h3>Moda y calzado</h3><p>Orienta a clientes sobre productos, opciones y disponibilidad de tu catálogo.</p></article>
+          <article class="industry reveal delay-3"><div class="icon">◷</div><div class="industry-art art-calendar" aria-hidden="true"><svg viewBox="0 0 220 150"><rect class="art-line" x="64" y="38" width="92" height="88" rx="12"/><path class="art-line" d="M64 61h92M87 30v17m46-17v17"/><path class="art-accent" d="M82 78h15v14H82zM106 78h15v14h-15zM82 101h15v14H82z"/><circle class="art-orbit" cx="157" cy="104" r="19"/><path class="art-line" d="M157 93v12l8 5"/></svg></div><h3>Servicios y citas</h3><p>Responde preguntas frecuentes y facilita la recepción de solicitudes.</p></article>
         </div>
       </div>
     </section>
